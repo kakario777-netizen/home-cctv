@@ -16,13 +16,20 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import org.json.JSONObject
 import org.webrtc.*
+import java.util.concurrent.CountDownLatch
 import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
 
-/** 카메라 폰: 화면이 꺼져도 대기하다가 뷰어가 접속하면 영상·소리를 보낸다. */
+/**
+ * 카메라 폰: 화면이 꺼져도 대기.
+ * - 목록에서 확인 신호(ping)가 오면 사진 한 장을 찍어 썸네일로 올린다.
+ * - 보는 폰이 접속하면 영상·소리를 보낸다. 동시에 두 명까지.
+ */
 class CameraService : Service() {
 
     companion object {
         const val CHANNEL = "camera"
+        const val MAX_VIEWERS = 2
         @Volatile var status: String = "꺼짐"
         @Volatile var running = false
 
@@ -32,17 +39,21 @@ class CameraService : Service() {
         }
 
         fun stop(ctx: Context) {
+            Prefs.init(ctx)
+            Prefs.cameraRunning = false
             ctx.stopService(Intent(ctx, CameraService::class.java))
         }
     }
 
     private val worker = Executors.newSingleThreadExecutor()
-    private var listener: Rtdb.Listener? = null
+    private var callListener: Rtdb.Listener? = null
+    private var pingListener: Rtdb.Listener? = null
     private var heartbeat: Thread? = null
     private var wakeLock: PowerManager.WakeLock? = null
 
-    private var pc: PeerConnection? = null
-    private var currentSid: String? = null
+    // 모든 상태 변경은 worker 스레드에서만
+    private val sessions = HashMap<String, PeerConnection>()
+    private var lastPing = 0L
     private var capturer: CameraVideoCapturer? = null
     private var texHelper: SurfaceTextureHelper? = null
     private var videoSource: VideoSource? = null
@@ -71,27 +82,26 @@ class CameraService : Service() {
         heartbeat = Thread({
             while (running) {
                 try {
-                    Rtdb.put(
-                        camPath, JSONObject()
-                            .put("name", Prefs.cameraName ?: Build.MODEL)
-                            .put("lastSeen", JSONObject().put(".sv", "timestamp"))
-                    )
+                    Rtdb.patch(camPath, JSONObject()
+                        .put("name", Prefs.cameraName ?: Build.MODEL)
+                        .put("lastSeen", JSONObject().put(".sv", "timestamp")))
                 } catch (_: Exception) {}
                 try { Thread.sleep(60_000) } catch (_: InterruptedException) { break }
             }
         }, "heartbeat").apply { start() }
 
-        listener = Rtdb.Listener(callPath) { worker.execute { checkCall() } }.start()
+        callListener = Rtdb.Listener(callPath) { worker.execute { checkCalls() } }.start()
+        pingListener = Rtdb.Listener("ping") { worker.execute { checkPing() } }.start()
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int = START_STICKY
 
     override fun onDestroy() {
         running = false
-        Prefs.cameraRunning = false
-        listener?.stop()
+        callListener?.stop()
+        pingListener?.stop()
         heartbeat?.interrupt()
-        worker.execute { closeCall() }
+        worker.execute { for (sid in sessions.keys.toList()) closeSession(sid, false); stopMedia() }
         worker.shutdown()
         Thread {
             try { Rtdb.patch(camPath, JSONObject().put("lastSeen", 0)) } catch (_: Exception) {}
@@ -101,48 +111,88 @@ class CameraService : Service() {
         super.onDestroy()
     }
 
-    private fun checkCall() {
+    // ---------- 목록 썸네일 ----------
+
+    private fun checkPing() {
+        val ping = try { Rtdb.get("ping") as? JSONObject } catch (_: Exception) { null } ?: return
+        val t = ping.optLong("t", 0)
+        if (t <= lastPing) return
+        lastPing = t
+        val thumb = try { captureThumb() } catch (_: Throwable) { null }
+        val data = JSONObject()
+            .put("name", Prefs.cameraName ?: Build.MODEL)
+            .put("lastSeen", JSONObject().put(".sv", "timestamp"))
+            .put("viewers", sessions.size)
+        if (thumb != null) data.put("thumb", thumb).put("thumbAt", JSONObject().put(".sv", "timestamp"))
+        try { Rtdb.patch(camPath, data) } catch (_: Exception) {}
+    }
+
+    private fun captureThumb(): String? {
+        ensureMedia()
+        val track = videoTrack ?: return null
+        val latch = CountDownLatch(1)
+        var result: String? = null
+        var frames = 0
+        val sink = object : VideoSink {
+            override fun onFrame(frame: VideoFrame) {
+                if (latch.count == 0L) return
+                frames++
+                // 처음 몇 장은 노출이 덜 맞으니 건너뜀 (이미 보는 중이면 바로)
+                if (sessions.isEmpty() && frames < 8) return
+                try { result = Thumb.toBase64Jpeg(frame) } catch (_: Throwable) {}
+                latch.countDown()
+            }
+        }
+        track.addSink(sink)
+        latch.await(4, TimeUnit.SECONDS)
+        track.removeSink(sink)
+        if (sessions.isEmpty()) stopMedia()
+        return result
+    }
+
+    // ---------- 영상 연결 (최대 두 명) ----------
+
+    private fun checkCalls() {
         val node = try { Rtdb.get(callPath) as? JSONObject } catch (_: Exception) { return }
-        if (node == null) {
-            if (pc != null) { closeCall(); setStatus("대기 중") }
-            return
+        val present = HashSet<String>()
+        if (node != null) for (sid in node.keys()) {
+            present += sid
+            val s = node.optJSONObject(sid) ?: continue
+            if (sid in sessions || s.has("answer")) continue
+            val offer = s.optJSONObject("offer") ?: continue
+            if (sessions.size >= MAX_VIEWERS) {
+                try { Rtdb.patch("$callPath/$sid", JSONObject().put("answer", JSONObject().put("busy", true))) } catch (_: Exception) {}
+                continue
+            }
+            try { answer(sid, offer) } catch (_: Throwable) { closeSession(sid, true) }
         }
-        val sid = node.optString("sid")
-        val offer = node.optJSONObject("offer") ?: return
-        if (sid.isEmpty() || sid == currentSid || node.has("answer")) return
-        try {
-            answer(sid, offer)
-        } catch (e: Exception) {
-            closeCall()
-            setStatus("대기 중")
-        }
+        // 보는 폰이 나간 연결 정리
+        for (sid in sessions.keys.toList()) if (sid !in present) closeSession(sid, false)
+        updateStatus()
     }
 
     private fun answer(sid: String, offer: JSONObject) {
-        closeCall()
-        currentSid = sid
-        setStatus("연결하는 중")
+        ensureMedia()
         val conn = Rtc.factory.createPeerConnection(Rtc.config(), object : Rtc.Observer() {
             override fun onIceConnectionChange(s: PeerConnection.IceConnectionState?) {
                 when (s) {
-                    PeerConnection.IceConnectionState.CONNECTED -> setStatus("보는 중")
+                    PeerConnection.IceConnectionState.CONNECTED -> worker.execute { updateStatus() }
                     PeerConnection.IceConnectionState.FAILED,
-                    PeerConnection.IceConnectionState.CLOSED -> worker.execute {
-                        if (currentSid == sid) { closeCall(); setStatus("대기 중") }
-                    }
-                    PeerConnection.IceConnectionState.DISCONNECTED -> worker.execute {
-                        Thread.sleep(8000)
-                        val p = pc
-                        if (currentSid == sid && p != null &&
-                            p.iceConnectionState() != PeerConnection.IceConnectionState.CONNECTED
-                        ) { closeCall(); setStatus("대기 중") }
-                    }
+                    PeerConnection.IceConnectionState.CLOSED -> worker.execute { closeSession(sid, true) }
+                    PeerConnection.IceConnectionState.DISCONNECTED -> Thread {
+                        Thread.sleep(10_000)
+                        worker.execute {
+                            val p = sessions[sid]
+                            if (p != null && p.iceConnectionState() != PeerConnection.IceConnectionState.CONNECTED &&
+                                p.iceConnectionState() != PeerConnection.IceConnectionState.COMPLETED
+                            ) closeSession(sid, true)
+                        }
+                    }.start()
                     else -> {}
                 }
             }
         }) ?: throw Exception("pc")
-        pc = conn
-        startMedia()
+        sessions[sid] = conn
         Rtc.setRemote(conn, Rtc.fromJson(offer))
         for (t in conn.transceivers) {
             when (t.mediaType) {
@@ -160,13 +210,29 @@ class CameraService : Service() {
         speaker(true)
         Rtc.setLocal(conn, Rtc.createAnswer(conn))
         val local = Rtc.gatheredLocal(conn)
-        Rtdb.patch(callPath, JSONObject().put("answer", Rtc.toJson(local)))
+        Rtdb.patch("$callPath/$sid", JSONObject().put("answer", Rtc.toJson(local)))
+        setStatus("연결하는 중")
     }
 
-    private fun startMedia() {
+    private fun closeSession(sid: String, removeNode: Boolean) {
+        val p = sessions.remove(sid)
+        try { p?.dispose() } catch (_: Exception) {}
+        if (removeNode) Thread { try { Rtdb.delete("$callPath/$sid") } catch (_: Exception) {} }.start()
+        if (sessions.isEmpty()) { stopMedia(); speaker(false) }
+        updateStatus()
+    }
+
+    private fun updateStatus() {
+        setStatus(if (sessions.isEmpty()) "대기 중" else "${sessions.size}명이 보는 중")
+    }
+
+    // ---------- 카메라·마이크 ----------
+
+    private fun ensureMedia() {
         if (capturer == null) {
             val enumerator: CameraEnumerator =
-                if (Camera2Enumerator.isSupported(this)) Camera2Enumerator(this) else Camera1Enumerator(true)
+                if (Build.VERSION.SDK_INT >= 21 && Camera2Enumerator.isSupported(this)) Camera2Enumerator(this)
+                else Camera1Enumerator(true)
             val names = enumerator.deviceNames
             val name = names.firstOrNull { enumerator.isBackFacing(it) } ?: names.firstOrNull()
                 ?: throw Exception("no camera")
@@ -184,10 +250,7 @@ class CameraService : Service() {
         }
     }
 
-    private fun closeCall() {
-        currentSid = null
-        try { pc?.dispose() } catch (_: Exception) {}
-        pc = null
+    private fun stopMedia() {
         try { capturer?.stopCapture() } catch (_: Exception) {}
         try { capturer?.dispose() } catch (_: Exception) {}
         capturer = null
@@ -201,7 +264,6 @@ class CameraService : Service() {
         audioTrack = null
         try { audioSource?.dispose() } catch (_: Exception) {}
         audioSource = null
-        speaker(false)
     }
 
     @Suppress("DEPRECATION")

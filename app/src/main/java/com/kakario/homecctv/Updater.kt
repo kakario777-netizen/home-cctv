@@ -4,7 +4,6 @@ import android.app.Activity
 import android.app.AlertDialog
 import android.app.PendingIntent
 import android.content.Intent
-import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
@@ -35,7 +34,9 @@ object Updater {
                 }
                 val u = url ?: return@Thread
                 if (!u.startsWith("https://github.com/kakario777-netizen/home-cctv/releases/download/")) return@Thread
-                val file = File(act.cacheDir, "update.apk")
+                // 안드로이드 4.4는 설치 화면이 앱 내부 폴더를 못 읽어서 외부 캐시에 받는다
+                val dir = if (Build.VERSION.SDK_INT < 21) (act.externalCacheDir ?: act.cacheDir) else act.cacheDir
+                val file = File(dir, "update.apk")
                 download(u, file)
                 if (!verify(act, file)) { file.delete(); return@Thread }
                 act.runOnUiThread { install(act, file, tag) }
@@ -88,6 +89,15 @@ object Updater {
     }
 
     private fun install(act: Activity, file: File, tag: String) {
+        if (Build.VERSION.SDK_INT < 21) {
+            // 오래된 안드로이드: 설치 화면을 띄워 확인만 누르면 됨
+            try {
+                act.startActivity(Intent(Intent.ACTION_VIEW)
+                    .setDataAndType(Uri.fromFile(file), "application/vnd.android.package-archive")
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            } catch (_: Exception) {}
+            return
+        }
         if (Build.VERSION.SDK_INT >= 26 && !act.packageManager.canRequestPackageInstalls()) {
             AlertDialog.Builder(act)
                 .setTitle("새 버전 $tag")
@@ -101,26 +111,6 @@ object Updater {
             return
         }
         Toast.makeText(act, "새 버전 $tag 설치 중... 잠시 후 앱이 다시 시작돼요.", Toast.LENGTH_LONG).show()
-        Thread {
-            try {
-                val installer = act.packageManager.packageInstaller
-                val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL)
-                if (Build.VERSION.SDK_INT >= 31) {
-                    params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
-                }
-                val id = installer.createSession(params)
-                installer.openSession(id).use { s ->
-                    s.openWrite("app", 0, file.length()).use { o ->
-                        file.inputStream().use { it.copyTo(o) }
-                        s.fsync(o)
-                    }
-                    val flags = PendingIntent.FLAG_UPDATE_CURRENT or
-                        (if (Build.VERSION.SDK_INT >= 31) PendingIntent.FLAG_MUTABLE else 0)
-                    val pi = PendingIntent.getBroadcast(act, 7, Intent(act, InstallReceiver::class.java), flags)
-                    s.commit(pi.intentSender)
-                }
-            } catch (_: Exception) {
-            }
-        }.start()
+        Thread { try { SessionInstaller.install(act, file) } catch (_: Throwable) {} }.start()
     }
 }

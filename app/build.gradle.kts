@@ -14,7 +14,8 @@ android {
 
     defaultConfig {
         applicationId = "com.kakario.homecctv"
-        minSdk = 21
+        minSdk = 19
+        multiDexEnabled = true
         targetSdk = 34
         versionCode = vCode
         versionName = vName
@@ -48,8 +49,10 @@ android {
 }
 
 dependencies {
-    implementation("androidx.core:core-ktx:1.13.1")
-    implementation("androidx.appcompat:appcompat:1.7.0")
-    implementation("androidx.security:security-crypto:1.1.0-alpha06")
-    implementation("io.getstream:stream-webrtc-android:1.3.8")
+    implementation("androidx.core:core-ktx:1.12.0")
+    implementation("androidx.multidex:multidex:2.0.1")
+    // 안드로이드 4.4 지원용 WebRTC (영상은 P2P만, 중계 없음)
+    implementation("org.webrtc:google-webrtc:1.0.32006")
+    // 오래된 폰에서도 최신 보안 연결(TLS 1.2+)이 되도록
+    implementation("org.conscrypt:conscrypt-android:2.5.2")
 }
