@@ -53,6 +53,7 @@ object Rtc {
         override fun onRemoveStream(s: MediaStream?) {}
         override fun onDataChannel(d: DataChannel?) {}
         override fun onRenegotiationNeeded() {}
+        override fun onAddTrack(r: RtpReceiver?, s: Array<out MediaStream>?) {}
     }
 
     private class Sdp : SdpObserver {
