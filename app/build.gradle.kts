@@ -52,7 +52,7 @@ dependencies {
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.multidex:multidex:2.0.1")
     // 안드로이드 4.4 지원용 WebRTC (영상은 P2P만, 중계 없음)
-    implementation("org.webrtc:google-webrtc:1.0.32006")
+    implementation("org.webrtc:google-webrtc:1.0.28513")
     // 오래된 폰에서도 최신 보안 연결(TLS 1.2+)이 되도록
     implementation("org.conscrypt:conscrypt-android:2.5.2")
 }
