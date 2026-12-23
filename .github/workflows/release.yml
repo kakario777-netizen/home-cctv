@@ -68,7 +68,12 @@ jobs:
           VER="${{ steps.ver.outputs.ver }}"
           TAG="${{ steps.ver.outputs.tag }}"
           set -o pipefail
-          gradle :app:assembleRelease -PversionName="$VER" --no-daemon --stacktrace 2>&1 | tee build.log
+          for n in 1 2 3; do
+            if gradle :app:assembleRelease -PversionName="$VER" --no-daemon --stacktrace 2>&1 | tee build.log; then break; fi
+            # 라이브러리 서버가 잠깐 막은 경우(429 등)만 쉬었다가 다시 시도
+            [ $n -lt 3 ] && grep -qE "status code (429|5..)|timed out" build.log || exit 1
+            sleep 90
+          done
           cp app/build/outputs/apk/release/app-release.apk "home-cctv-$TAG.apk"
 
       - name: 릴리스 올리기
