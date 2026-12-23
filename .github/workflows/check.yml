@@ -51,6 +51,7 @@ jobs:
           target: ${{ matrix.target }}
           profile: pixel
           ram-size: 3072M
+          sdcard-path-or-size: 512M
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
           script: python3 check/run.py
       - if: always()

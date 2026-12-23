@@ -78,6 +78,7 @@ fun Context.button(s: String, primary: Boolean = true, onClick: () -> Unit): Tex
 fun Context.field(hint: String, value: String, type: Int): EditText = EditText(this).apply {
     this.hint = hint
     inputType = type
+    typeface = Typeface.DEFAULT
     setText(value)
     textSize = 16f
     setTextColor(C.ink)

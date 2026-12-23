@@ -86,7 +86,7 @@ class CameraService : Service() {
 
     /** 서비스가 끝난 뒤 늦게 오는 신호는 버린다 */
     private fun post(f: () -> Unit) {
-        try { worker.execute { try { f() } catch (_: Throwable) {} } } catch (_: Exception) {}
+        try { worker.execute { try { f() } catch (e: Throwable) { if (BuildConfig.DEBUG) android.util.Log.w("cctv", "작업 실패", e) } } } catch (_: Exception) {}
     }
 
     override fun onCreate() {
