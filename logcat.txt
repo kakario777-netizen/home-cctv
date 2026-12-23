@@ -1,0 +1,1500 @@
+12-23 16:53:14.333 I/CarrierServices( 3633): [35] inq.e: hasDialerThatSupportsNewEc: false
+12-23 16:53:14.334 W/dex2oat ( 5684): Verification of void aqdm.a(android.content.Context) took 131.495ms
+12-23 16:53:14.335 I/CarrierServices( 3633): [35] jsn.connect: shouldUseCarrierServicesJibeService: true, CarrierServices rcs service found: true
+12-23 16:53:14.335 I/CarrierServices( 3633): [35] jsn.connect: Binding to JibeService in CarrierServices.
+12-23 16:53:14.364 D/RcsClientLib( 3633): Service com.google.android.rcs.client.businessinfo.BusinessInfoService connected. Will notify listeners: true
+12-23 16:53:14.364 V/BugleRcs( 3633): com.google.android.rcs.client.businessinfo.BusinessInfoService RCS service connected
+12-23 16:53:14.369 V/BugleRcs( 3633): kicking off RCS sending/receiving
+12-23 16:53:14.370 V/BugleAction( 3633): no RCS because we're not registered
+12-23 16:53:14.370 W/CarrierServices( 3811): [74] bmc.a: No config URL. RCS will be disabled!
+12-23 16:53:14.372 I/BugleRcs( 3633): RcsAvailability ACS url: null
+12-23 16:53:14.377 W/RcsProvisioning( 3633): Failed to read configuration: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): java.io.FileNotFoundException: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at java.io.FileInputStream.open0(Native Method)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at java.io.FileInputStream.open(FileInputStream.java:231)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at ion.a(SourceFile:2)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at idl.a(SourceFile:4)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at idm.a(SourceFile:7)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at com.google.android.apps.messaging.rcsmigration.RcsStateProvider.onMigrationComplete(SourceFile:27)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:14)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-23 16:53:14.377 W/RcsProvisioning( 3633): 	at android.os.Binder.execTransact(Binder.java:731)
+12-23 16:53:14.377 D/RcsProvisioning( 3633): Retrieving backup token
+12-23 16:53:14.377 D/RcsProvisioning( 3633): Exception while getting subscriber Id. Using default
+12-23 16:53:14.490 I/Icing   ( 2525): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-23 16:53:14.517 D/RcsProvisioning( 3633): No backup token found
+12-23 16:53:14.517 D/RcsProvisioning( 3633): Clearing backup token
+12-23 16:53:14.518 D/RcsProvisioning( 3633): Exception while getting subscriber Id. Using default
+12-23 16:53:14.523 W/dex2oat ( 5684): Verification of bvgi aqgv.a() took 104.734ms
+12-23 16:53:14.558 W/Icing   ( 2525): No valid account for uploading user actions
+12-23 16:53:14.560 I/CarrierServices( 3633): [35] RcsStateProvider.onMigrationComplete: Deleted transfers file: false
+12-23 16:53:14.561 W/RcsProvisioning( 3633): Failed to read configuration: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): java.io.FileNotFoundException: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at java.io.FileInputStream.open0(Native Method)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at java.io.FileInputStream.open(FileInputStream.java:231)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at java.io.FileInputStream.<init>(FileInputStream.java:165)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at android.app.ContextImpl.openFileInput(ContextImpl.java:560)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:202)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at ion.a(SourceFile:2)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at idl.a(SourceFile:4)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at idm.a(SourceFile:7)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at iez.buildConferencesFileName(SourceFile:30)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at com.google.android.apps.messaging.rcsmigration.RcsStateProvider.onMigrationComplete(SourceFile:48)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at com.google.android.ims.rcsmigration.IRcsStateProvider$Stub.dispatchTransaction(SourceFile:14)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at com.google.android.aidl.BaseStub.onTransact(SourceFile:18)
+12-23 16:53:14.561 W/RcsProvisioning( 3633): 	at android.os.Binder.execTransact(Binder.java:731)
+12-23 16:53:14.561 D/RcsProvisioning( 3633): Retrieving backup token
+12-23 16:53:14.561 D/RcsProvisioning( 3633): Exception while getting subscriber Id. Using default
+12-23 16:53:14.593 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : Reporting frame resolution changed to 960x540 with rotation 270
+12-23 16:53:14.594 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 540x960, requested surface size: 540x865, old surface size: 720x1154
+12-23 16:53:14.605 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : onMeasure(). New size: 1080x1731
+12-23 16:53:14.620 I/Icing   ( 2525): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-23 16:53:14.624 I/Icing   ( 2525): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-23 16:53:14.624 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 540x865
+12-23 16:53:14.625 I/org.webrtc.Logging( 4302): EglRenderer: setLayoutAspectRatio: 0.6239168
+12-23 16:53:14.625 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 540x960, requested surface size: 540x865, old surface size: 540x865
+12-23 16:53:14.701 D/RcsProvisioning( 3633): No backup token found
+12-23 16:53:14.707 I/CarrierServices( 3811): [2] aww.a: Unbinding RcsMigrationService
+12-23 16:53:14.711 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 1871872
+12-23 16:53:14.754 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 1871872
+12-23 16:53:14.766 W/dex2oat ( 5684): Verification of void aqmv.<init>(com.google.android.gms.romanesco.service.ContactsLoggerUploadService) took 182.338ms
+12-23 16:53:14.800 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 1871872
+12-23 16:53:14.843 D/ProtoStore( 2875): deleting smartspace_current
+12-23 16:53:14.843 D/ProtoStore( 2875): no cached data
+12-23 16:53:14.843 D/ProtoStore( 2875): no cached data
+12-23 16:53:14.903 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d588f1f)
+12-23 16:53:14.903 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d588f1f)
+12-23 16:53:14.914 W/Icing   ( 2525): No valid account for uploading user actions
+12-23 16:53:15.036 I/Icing   ( 2525): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-23 16:53:15.053 I/AccessibilityNodeInfoDumper( 5942): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10e70; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 112 - 1038, 161); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 16:53:15.090 W/AccessibilityNodeInfoDumper( 5942): Fetch time: 77ms
+12-23 16:53:15.091 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1df1386
+12-23 16:53:15.092 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:15.096 D/AndroidRuntime( 5942): Shutting down VM
+12-23 16:53:15.151 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 13.
+12-23 16:53:15.160 W/app_process( 5942): Suspending all threads took: 11.607ms
+12-23 16:53:15.438 I/Icing   ( 2525): Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-23 16:53:15.482 W/dex2oat ( 5684): Verification of java.lang.Object arba.a() took 325.873ms
+12-23 16:53:15.489 W/d.process.medi( 3450): Suspending all threads took: 49.633ms
+12-23 16:53:15.671 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(2)
+12-23 16:53:15.926 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2e57035)
+12-23 16:53:15.926 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2e57035)
+12-23 16:53:15.934 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:53:15.935 I/Vision  ( 2525): Checking for download completion for 183209 -- ocr
+12-23 16:53:16.034 D/AndroidRuntime( 5981): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:16.156 W/oid.apps.photo( 3524): Suspending all threads took: 11.926ms
+12-23 16:53:16.175 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:16.442 W/gle.android.gm( 2525): Long monitor contention with owner lowpool[0] (2563) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:544) waiters=0 in android.os.Message android.os.MessageQueue.next() for 268ms
+12-23 16:53:16.444 I/Icing   ( 2525): Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-23 16:53:16.556 W/app_process( 5981): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:16.561 I/app_process( 5981): The ClassLoaderContext is a special shared library.
+12-23 16:53:16.561 I/Icing   ( 2525): Indexing com.google.android.gms-apps from com.google.android.gms
+12-23 16:53:16.613 D/AndroidRuntime( 5981): Calling main entry com.android.commands.input.Input
+12-23 16:53:16.616 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4122 ms. Frames received: 57. Dropped: 7. Rendered: 49. Render fps: 11.9. Average render time: 39303 us. Average swapBuffer time: 33050 us.
+12-23 16:53:16.659 W/dex2oat ( 5684): Verification of java.lang.Object arqd.a(avlx) took 147.773ms
+12-23 16:53:16.676 W/dex2oat ( 5684): Verification of java.lang.Object arqi.a(avlx) took 115.753ms
+12-23 16:53:16.690 I/Input   ( 5981): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=173889, downTime=173889, deviceId=0, source=0x1002 }
+12-23 16:53:16.691 I/Input   ( 5981): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=173889, downTime=173889, deviceId=0, source=0x1002 }
+12-23 16:53:16.729 D/AndroidRuntime( 5981): Shutting down VM
+12-23 16:53:16.743 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : Reporting frame resolution changed to 960x540 with rotation 0
+12-23 16:53:16.766 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 960x540, requested surface size: 336x540, old surface size: 540x865
+12-23 16:53:16.782 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : onMeasure(). New size: 1080x1731
+12-23 16:53:16.800 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 336x540
+12-23 16:53:16.801 I/org.webrtc.Logging( 4302): EglRenderer: setLayoutAspectRatio: 0.6239168
+12-23 16:53:16.801 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 960x540, requested surface size: 336x540, old surface size: 336x540
+12-23 16:53:16.829 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 729088
+12-23 16:53:16.865 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(12)
+12-23 16:53:16.897 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(5)
+12-23 16:53:16.899 W/dex2oat ( 5684): Verification of bkxo arqt.c() took 238.025ms
+12-23 16:53:16.902 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@500fe3b)
+12-23 16:53:16.902 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@500fe3b)
+12-23 16:53:16.956 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 729088
+12-23 16:53:16.958 I/Icing   ( 2525): Indexing done com.google.android.gms-apps
+12-23 16:53:17.049 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 729088
+12-23 16:53:17.154 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 15.
+12-23 16:53:17.325 D/AndroidRuntime( 5991): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:17.422 W/app_process( 5991): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:17.459 I/app_process( 5991): The ClassLoaderContext is a special shared library.
+12-23 16:53:17.460 I/app_process( 5991): The ClassLoaderContext is a special shared library.
+12-23 16:53:17.499 D/AndroidRuntime( 5991): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:17.714 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(6)
+12-23 16:53:17.909 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e3a3b96)
+12-23 16:53:17.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e3a3b96)
+12-23 16:53:17.991 W/dex2oat ( 5684): Verification of void atnu.a(rky, qyb, qyy, ccst, boolean, java.util.List, boolean, boolean, boolean) took 106.320ms
+12-23 16:53:18.469 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:18.469 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:18.572 I/AccessibilityNodeInfoDumper( 5991): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10e78; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 112 - 1038, 161); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 16:53:18.611 W/AccessibilityNodeInfoDumper( 5991): Fetch time: 47ms
+12-23 16:53:17.504 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:18.612 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@b846958
+12-23 16:53:18.618 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:18.617 W/dex2oat ( 5684): Verification of void auar.a(ccxt) took 111.684ms
+12-23 16:53:18.697 D/AndroidRuntime( 5991): Shutting down VM
+12-23 16:53:18.769 W/dex2oat ( 5684): Verification of void aubm.<init>(aubn) took 150.384ms
+12-23 16:53:18.772 W/ChimeraConfigurator( 2525): Error syncing flags: qoq: COMMIT_TIMEOUT
+12-23 16:53:18.772 I/ChmraDebugLogger( 2525): [79] COMMIT_TIMEOUT
+12-23 16:53:18.779 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:18.779 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:18.783 I/ChmraDebugLogger( 2525): [52] null
+12-23 16:53:18.795 W/dex2oat ( 5684): Verification of byte[] aubn.a(java.lang.String) took 283.863ms
+12-23 16:53:18.799 I/ChimeraConfigService( 2525): Scheduling checkin for one-off execution between [3300,43200] seconds from now (1798044798799)
+12-23 16:53:18.809 W/gle.android.gm( 2525): Long monitor contention with owner [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] processing qlx for action com.google.android.chimera.container.REQUESTED_FEATURES_CHANGED (5571) at void java.lang.Thread.sleep(java.lang.Object, long, int)(Thread.java:-2) waiters=0 in boolean qmo.a(int, qmh, java.util.List, qmn) for 7.265s
+12-23 16:53:18.810 I/ChimeraConfigurator( 2525): Starting update, reason: 1 urgentFeatures: 
+12-23 16:53:18.867 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(12)
+12-23 16:53:18.906 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f302ee9)
+12-23 16:53:18.917 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f302ee9)
+12-23 16:53:19.055 I/ChmraDebugLogger( 2525): [52] null
+12-23 16:53:19.074 W/ChimeraConfigService( 2525): Retry attempt was throttled.
+12-23 16:53:19.125 I/ChimeraConfigService( 2525): Scheduling checkin every 43200 seconds, with flex of 1800 seconds
+12-23 16:53:19.158 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 16.
+12-23 16:53:19.190 D/AndroidRuntime( 6005): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:19.255 W/app_process( 6005): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:19.256 I/app_process( 6005): The ClassLoaderContext is a special shared library.
+12-23 16:53:19.299 D/AndroidRuntime( 6005): Calling main entry com.android.commands.input.Input
+12-23 16:53:19.301 I/Input   ( 6005): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=176574, downTime=176574, deviceId=0, source=0x1002 }
+12-23 16:53:19.304 I/Input   ( 6005): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=176574, downTime=176574, deviceId=0, source=0x1002 }
+12-23 16:53:19.310 D/AndroidRuntime( 6005): Shutting down VM
+12-23 16:53:19.325 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : Reporting frame resolution changed to 960x540 with rotation 90
+12-23 16:53:19.327 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 540x960, requested surface size: 540x865, old surface size: 336x540
+12-23 16:53:19.327 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(2)
+12-23 16:53:19.329 W/dex2oat ( 5684): Verification of void auee.a(aby, int) took 106.408ms
+12-23 16:53:19.390 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : onMeasure(). New size: 1080x1731
+12-23 16:53:19.437 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 540x865
+12-23 16:53:19.438 I/org.webrtc.Logging( 4302): EglRenderer: setLayoutAspectRatio: 0.6239168
+12-23 16:53:19.438 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 540x960, requested surface size: 540x865, old surface size: 540x865
+12-23 16:53:19.484 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 1871872
+12-23 16:53:19.557 I/chatty  ( 1607): uid=1000(system) HwBinder:1607_2 identical 1 line
+12-23 16:53:19.604 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 1871872
+12-23 16:53:19.884 D/AndroidRuntime( 6014): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:19.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e4d6e9c)
+12-23 16:53:19.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e4d6e9c)
+12-23 16:53:20.122 W/app_process( 6014): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:20.124 I/app_process( 6014): The ClassLoaderContext is a special shared library.
+12-23 16:53:20.124 I/app_process( 6014): The ClassLoaderContext is a special shared library.
+12-23 16:53:20.185 D/AndroidRuntime( 6014): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:20.346 W/dex2oat ( 5684): Verification of void com.google.android.gms.tapandpay.quickaccesswallet.CardIconMessage.writeToParcel(android.os.Parcel, int) took 157.049ms
+12-23 16:53:20.352 W/dex2oat ( 5684): Verification of java.lang.Object aunm.a(int, java.lang.Object) took 258.078ms
+12-23 16:53:20.619 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4002 ms. Frames received: 56. Dropped: 5. Rendered: 52. Render fps: 13.0. Average render time: 37891 us. Average swapBuffer time: 29158 us.
+12-23 16:53:20.689 W/native  ( 3524): jpeg_io.cc:108 File's first two bytes does not match the sequence �216
+12-23 16:53:20.927 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e24c82a)
+12-23 16:53:20.928 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e24c82a)
+12-23 16:53:21.219 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 14.
+12-23 16:53:21.290 I/AccessibilityNodeInfoDumper( 6014): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10e81; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 112 - 1038, 161); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 16:53:21.295 W/AccessibilityNodeInfoDumper( 6014): Fetch time: 6ms
+12-23 16:53:20.257 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:21.296 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@753d0a5
+12-23 16:53:21.297 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:21.304 D/AndroidRuntime( 6014): Shutting down VM
+12-23 16:53:21.778 W/dex2oat ( 5684): Verification of boolean awdx.e(java.lang.String) took 136.518ms
+12-23 16:53:21.891 D/AndroidRuntime( 6030): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:21.907 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fef73b8)
+12-23 16:53:21.908 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fef73b8)
+12-23 16:53:21.933 W/dex2oat ( 5684): Verification of void com.google.android.gms.trustlet.face.internal.FaceUnlockTrustletChimeraService.D() took 151.632ms
+12-23 16:53:21.963 W/app_process( 6030): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:21.963 I/app_process( 6030): The ClassLoaderContext is a special shared library.
+12-23 16:53:21.997 D/AndroidRuntime( 6030): Calling main entry com.android.commands.input.Input
+12-23 16:53:21.999 I/Input   ( 6030): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=539.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=179272, downTime=179272, deviceId=0, source=0x1002 }
+12-23 16:53:22.009 I/Input   ( 6030): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=539.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=179272, downTime=179272, deviceId=0, source=0x1002 }
+12-23 16:53:22.011 D/AndroidRuntime( 6030): Shutting down VM
+12-23 16:53:22.081 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(3)
+12-23 16:53:22.233 D/skia    ( 4302): onFlyCompress
+12-23 16:53:22.419 W/dex2oat ( 5684): Verification of void com.google.android.gms.trustlet.place.ui.TrustedPlacesSettingsChimeraActivity.onResume() took 137.936ms
+12-23 16:53:22.499 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 212992
+12-23 16:53:22.502 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 212992
+12-23 16:53:22.503 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 212992
+12-23 16:53:22.547 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:22.591 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:22.612 W/dex2oat ( 5684): Verification of void com.google.android.gms.udc.SettingDisplayInfo.<init>() took 176.759ms
+12-23 16:53:22.677 I/akario.homecct( 4302): Background concurrent copying GC freed 39581(1445KB) AllocSpace objects, 2(56KB) LOS objects, 49% free, 3MB/6MB, paused 514us total 436.975ms
+12-23 16:53:22.929 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9dc6afc)
+12-23 16:53:22.931 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9dc6afc)
+12-23 16:53:23.061 W/dex2oat ( 5684): Verification of boolean axfn.a(com.google.android.gms.usagereporting.ConsentInformation$AccountConsentInformation, int, boolean, boolean) took 160.189ms
+12-23 16:53:23.220 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 15.
+12-23 16:53:23.246 W/dex2oat ( 5684): Verification of void axlz.<init>() took 184.351ms
+12-23 16:53:23.466 W/dex2oat ( 5684): Verification of void axmu.c(boolean) took 134.021ms
+12-23 16:53:23.606 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:23.606 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:23.891 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:23.904 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@65a8585)
+12-23 16:53:23.905 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@65a8585)
+12-23 16:53:24.001 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:24.001 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(7)
+12-23 16:53:24.016 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:24.061 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:24.309 W/dex2oat ( 5684): Verification of com.google.android.gms.wallet.service.ib.ProcessBuyFlowResultResponse aydm.a() took 196.084ms
+12-23 16:53:24.386 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:24.467 W/NotificationService( 2016): Toast already killed. pkg=com.kakario.homecctv callback=android.app.ITransientNotification$Stub$Proxy@66ecfa6
+12-23 16:53:24.548 W/dex2oat ( 5684): Verification of void ayfj.<init>(aygu, com.google.android.gms.wallet.shared.BuyFlowConfig, android.accounts.Account, bork, com.google.android.gms.wallet.service.orchestration.PaymentMethodsSubmitRequest) took 167.372ms
+12-23 16:53:24.571 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(7)
+12-23 16:53:24.599 W/dex2oat ( 5684): Verification of com.google.android.gms.wallet.service.orchestration.BuyflowResponse aygu.a(com.google.android.gms.wallet.shared.BuyFlowConfig, com.google.android.gms.wallet.service.orchestration.BuyflowRefreshRequest) took 217.219ms
+12-23 16:53:24.659 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4029 ms. Frames received: 59. Dropped: 8. Rendered: 51. Render fps: 12.7. Average render time: 29938 us. Average swapBuffer time: 25978 us.
+12-23 16:53:24.905 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7e8e03d)
+12-23 16:53:24.906 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7e8e03d)
+12-23 16:53:25.246 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 15.
+12-23 16:53:25.570 I/dex2oat ( 5684): Explicit concurrent copying GC freed 76402(12MB) AllocSpace objects, 0(0B) LOS objects, 94% free, 86KB/1622KB, paused 1.495ms total 72.711ms
+12-23 16:53:25.668 D/AndroidRuntime( 6042): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:25.785 W/app_process( 6042): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:25.827 I/app_process( 6042): The ClassLoaderContext is a special shared library.
+12-23 16:53:25.857 W/WindowManager( 2016): Unable to start animation, surface is null or no children.
+12-23 16:53:25.828 I/app_process( 6042): The ClassLoaderContext is a special shared library.
+12-23 16:53:25.905 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9dec183)
+12-23 16:53:25.905 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9dec183)
+12-23 16:53:25.918 D/AndroidRuntime( 6042): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:25.946 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:25.946 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:53:25.946 I/Vision  ( 2525): Exceeded maximum feature download tries for ocr
+12-23 16:53:25.946 W/Vision  ( 2525): Request of optional module download of ocr failed.
+12-23 16:53:25.946 I/Vision  ( 2525): Checking for download completion for 193221 -- ocr
+12-23 16:53:26.043 W/dex2oat ( 5684): Verification of void bael.a(java.lang.String, cliw) took 100.385ms
+12-23 16:53:26.126 I/gle.android.gm( 2525): Background concurrent copying GC freed 31232(1630KB) AllocSpace objects, 16(768KB) LOS objects, 35% free, 10MB/16MB, paused 495us total 177.542ms
+12-23 16:53:26.771 W/dex2oat ( 5684): Verification of android.database.Cursor com.google.android.libraries.matchstick.provider.AppDataProvider.query(android.net.Uri, java.lang.String[], java.lang.String, java.lang.String[], java.lang.String) took 234.860ms
+12-23 16:53:26.855 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(3)
+12-23 16:53:26.906 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@341f2df)
+12-23 16:53:26.906 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@341f2df)
+12-23 16:53:27.135 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@b884339
+12-23 16:53:27.137 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:27.140 D/AndroidRuntime( 6042): Shutting down VM
+12-23 16:53:27.141 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(8)
+12-23 16:53:27.331 W/dex2oat ( 5684): Verification of java.lang.Object bbha.apply(java.lang.Object) took 111.017ms
+12-23 16:53:27.342 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 15.
+12-23 16:53:27.743 D/AndroidRuntime( 6057): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:27.905 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@520d9f5)
+12-23 16:53:27.905 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@520d9f5)
+12-23 16:53:28.016 W/app_process( 6057): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:28.017 I/app_process( 6057): The ClassLoaderContext is a special shared library.
+12-23 16:53:28.060 D/AndroidRuntime( 6057): Calling main entry com.android.commands.input.Input
+12-23 16:53:28.064 I/Input   ( 6057): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=185335, downTime=185335, deviceId=0, source=0x1002 }
+12-23 16:53:28.072 I/Input   ( 6057): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=185335, downTime=185335, deviceId=0, source=0x1002 }
+12-23 16:53:28.077 D/AndroidRuntime( 6057): Shutting down VM
+12-23 16:53:28.122 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:28.164 I/OMXClient( 4302): IOmx service obtained
+12-23 16:53:28.172 I/OMXMaster( 1772): makeComponentInstance(OMX.google.h264.encoder) in omx@1.0-service process
+12-23 16:53:28.224 W/OMXUtils( 4302): do not know color format 0x7f000789 = 2130708361
+12-23 16:53:28.224 I/ACodec  ( 4302): setupAVCEncoderParameters with [profile: Baseline] [level: Level41]
+12-23 16:53:28.225 I/ACodec  ( 4302): [OMX.google.h264.encoder] cannot encode color aspects. Ignoring.
+12-23 16:53:28.225 I/ACodec  ( 4302): [OMX.google.h264.encoder] cannot encode HDR static metadata. Ignoring.
+12-23 16:53:28.225 I/ACodec  ( 4302): setupVideoEncoder succeeded
+12-23 16:53:28.225 W/OMXUtils( 4302): do not know color format 0x7f000789 = 2130708361
+12-23 16:53:28.225 E/OMXNodeInstance( 1772): getConfig(0xf4ea71a0:google.h264.encoder, ConfigLatency(0x6f800005)) ERROR: Undefined(0x80001001)
+12-23 16:53:28.225 E/OMXNodeInstance( 1772): getConfig(0xf4ea71a0:google.h264.encoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+12-23 16:53:28.229 D/GraphicBufferSource( 1772): setting dataspace: 0x104, acquired=0
+12-23 16:53:28.229 D/GraphicBufferSource( 1772): requesting color aspects (R:2(Limited), P:1(BT709_5), M:1(BT709_5), T:3(SMPTE170M))
+12-23 16:53:28.229 D/HostConnection( 4302): HostConnection::get() New Host Connection established 0x7237741b2780, tid 6068
+12-23 16:53:28.250 D/HostConnection( 4302): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:53:28.250 I/org.webrtc.Logging( 4302): EglBase14Impl: Using OpenGL ES version 2
+12-23 16:53:28.251 D/eglCodecCommon( 4302): setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 16:53:28.252 D/EGL_emulation( 4302): eglCreateContext: 0x7237741b2820: maj 3 min 0 rcv 3
+12-23 16:53:28.263 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 2031616
+12-23 16:53:28.292 D/HostConnection( 1772): createUnique: call
+12-23 16:53:28.292 D/HostConnection( 1772): HostConnection::get() New Host Connection established 0xf4ea1af0, tid 2399
+12-23 16:53:28.295 D/HostConnection( 1772): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:53:28.295 E/eglCodecCommon( 1772): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:53:28.299 D/EGL_emulation( 4302): eglMakeCurrent: 0x7237741b2820: ver 3 0 (tinfo 0x7237740fe9e0)
+12-23 16:53:28.306 W/AshmemAllocator( 1595): ashmem_create_region(12) returning hidl_memory(0x7132f622c100, 12)
+12-23 16:53:28.323 W/AshmemAllocator( 1595): ashmem_create_region(12) returning hidl_memory(0x7132f622c100, 12)
+12-23 16:53:28.325 W/AshmemAllocator( 1595): ashmem_create_region(380160) returning hidl_memory(0x7132f622c100, 380160)
+12-23 16:53:28.325 W/AshmemAllocator( 1595): ashmem_create_region(380160) returning hidl_memory(0x7132f622c100, 380160)
+12-23 16:53:28.326 D/SoftAVCEnc( 1772): Params width 528 height 960 level 41 colorFormat 0
+12-23 16:53:28.585 D/GraphicBufferSource( 1772): got buffer with new dataSpace #104
+12-23 16:53:28.586 D/ACodec  ( 4302): dataspace changed to 0x10c10000 (R:2(Limited), P:1(BT709_5), M:1(BT709_5), T:3(SMPTE170M)) (R:2(Limited), S:1(BT709), T:3(SMPTE_170M))
+12-23 16:53:28.586 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 2031616
+12-23 16:53:28.590 W/akario.homecct( 4302): Long monitor contention with owner recorder (6068) at void org.webrtc.EglBase14Impl.swapBuffers()(EglBase14Impl.java:213) waiters=0 in void org.webrtc.SurfaceTextureHelper.updateTexImage() for 227ms
+12-23 16:53:28.592 I/MPEG4Writer( 4302): limits: 4294967295/0 bytes/us, bit rate: -1 bps and the estimated moov size 3191 bytes
+12-23 16:53:28.725 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 2031616
+12-23 16:53:28.747 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4091 ms. Frames received: 54. Dropped: 5. Rendered: 49. Render fps: 12.0. Average render time: 39905 us. Average swapBuffer time: 28394 us.
+12-23 16:53:28.750 I/MPEG4Writer( 4302): setStartTimestampUs: 0
+12-23 16:53:28.750 I/MPEG4Writer( 4302): Earliest track starting time: 0
+12-23 16:53:28.825 W/dex2oat ( 5684): Verification of bsgi bdxh.a(java.lang.Object) took 208.807ms
+12-23 16:53:28.841 W/dex2oat ( 5684): Verification of void bdxx.<init>(bdyk, bsgi, java.util.UUID, int, beci, boolean, bsgi, com.google.android.libraries.messaging.lighter.model.ContactId, bede, bedw, bsgi) took 224.737ms
+12-23 16:53:28.905 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9e3a38a)
+12-23 16:53:28.906 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9e3a38a)
+12-23 16:53:29.220 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(18)
+12-23 16:53:29.481 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 12.
+12-23 16:53:29.795 W/dex2oat ( 5684): Verification of java.lang.Object bfrx.a(java.lang.Object) took 100.641ms
+12-23 16:53:29.910 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@87cddfb)
+12-23 16:53:29.911 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@87cddfb)
+12-23 16:53:30.547 W/dex2oat ( 5684): Verification of java.util.List bgsp.a(com.google.android.gms.location.ActivityRecognitionResult, boolean, boolean) took 206.595ms
+12-23 16:53:30.736 W/dex2oat ( 5684): Verification of void bgtk.run() took 188.342ms
+12-23 16:53:30.911 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3ef2e18)
+12-23 16:53:30.911 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3ef2e18)
+12-23 16:53:30.950 W/dex2oat ( 5684): Verification of void bgtx.a(bhfx) took 479.962ms
+12-23 16:53:31.063 W/dex2oat ( 5684): Verification of double bgxj.b() took 112.565ms
+12-23 16:53:31.260 W/dex2oat ( 5684): Verification of void bgxy.s() took 247.956ms
+12-23 16:53:31.266 I/system_server( 2016): Background concurrent copying GC freed 71025(3MB) AllocSpace objects, 80(2MB) LOS objects, 40% free, 8MB/14MB, paused 464us total 324.124ms
+12-23 16:53:31.545 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 13.
+12-23 16:53:31.731 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:31.905 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b722071)
+12-23 16:53:31.906 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b722071)
+12-23 16:53:32.195 W/dex2oat ( 5684): Verification of bhwy bhys.a(android.app.PendingIntent, boolean, biyb, java.lang.String, biii) took 113.212ms
+12-23 16:53:32.418 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(12)
+12-23 16:53:32.450 W/akario.homecct( 4302): Long monitor contention with owner EglRenderer (5332) at void org.webrtc.EglBase14Impl.swapBuffers()(EglBase14Impl.java:213) waiters=1 in void org.webrtc.SurfaceTextureHelper.updateTexImage() for 101ms
+12-23 16:53:32.798 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4057 ms. Frames received: 46. Dropped: 8. Rendered: 37. Render fps: 9.1. Average render time: 68031 us. Average swapBuffer time: 45385 us.
+12-23 16:53:32.864 W/dex2oat ( 5684): Verification of void bisp.a(com.google.android.location.reporting.state.update.ReportingConfig, long) took 122.106ms
+12-23 16:53:32.885 W/ActivityManager( 2016): Slow operation: 62ms so far, now at getContentProviderImpl: getProviderByName
+12-23 16:53:32.886 W/ActivityManager( 2016): Slow operation: 62ms so far, now at getContentProviderImpl: before checkContentProviderPermission
+12-23 16:53:32.886 W/ActivityManager( 2016): Slow operation: 62ms so far, now at getContentProviderImpl: after checkContentProviderPermission
+12-23 16:53:32.886 W/ActivityManager( 2016): Slow operation: 62ms so far, now at getContentProviderImpl: incProviderCountLocked
+12-23 16:53:32.886 W/ActivityManager( 2016): Slow operation: 63ms so far, now at getContentProviderImpl: before updateLruProcess
+12-23 16:53:32.886 W/ActivityManager( 2016): Slow operation: 63ms so far, now at getContentProviderImpl: after updateLruProcess
+12-23 16:53:32.886 W/ActivityManager( 2016): Slow operation: 63ms so far, now at getContentProviderImpl: before updateOomAdj
+12-23 16:53:32.906 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@43351cf)
+12-23 16:53:32.906 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@43351cf)
+12-23 16:53:32.909 W/ActivityManager( 2016): Slow operation: 64ms so far, now at getContentProviderImpl: after updateOomAdj
+12-23 16:53:32.909 W/ActivityManager( 2016): Slow operation: 86ms so far, now at getContentProviderImpl: done!
+12-23 16:53:33.071 W/dex2oat ( 5684): Verification of void bitc.a(android.content.Intent) took 150.976ms
+12-23 16:53:33.075 W/dex2oat ( 5684): Verification of void biti.a(java.lang.Exception) took 141.767ms
+12-23 16:53:33.226 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:33.237 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:33.237 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:33.241 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:33.265 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:33.265 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:33.315 W/dex2oat ( 5684): Verification of java.lang.Object biul.a(avlx) took 168.995ms
+12-23 16:53:33.329 W/dex2oat ( 5684): Verification of bxxu biur.a(com.google.android.ulr.ApiActivityReading) took 192.468ms
+12-23 16:53:33.546 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 11.
+12-23 16:53:33.854 W/dex2oat ( 5684): Verification of void com.google.android.material.bottomnavigation.BottomNavigationPresenter$SavedState.<init>(android.os.Parcel) took 157.062ms
+12-23 16:53:33.868 W/dex2oat ( 5684): Verification of void bizz.a() took 258.007ms
+12-23 16:53:33.908 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1e1175c)
+12-23 16:53:33.908 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1e1175c)
+12-23 16:53:34.283 W/dex2oat ( 5684): Verification of void bjfn.c(android.content.Context, android.util.AttributeSet, int[], int, int, int[]) took 117.837ms
+12-23 16:53:34.301 W/dex2oat ( 5684): Verification of void com.google.android.material.navigation.NavigationView.<init>(android.content.Context, android.util.AttributeSet, int) took 128.081ms
+12-23 16:53:34.501 W/ActivityManager( 2016): Background start not allowed: service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.ActionExecutorImpl$EmptyService (has extras) } to com.google.android.apps.messaging/.shared.datamodel.action.ActionExecutorImpl$EmptyService from pid=3633 uid=10076 pkg=com.google.android.apps.messaging startFg?=false
+12-23 16:53:34.505 W/BugleDataModel( 3633): service started without protection. DataModel.startActionUnsafe is deprecated. class com.google.android.apps.messaging.shared.datamodel.action.SelfParticipantsRefreshAction-SelfParticipantsRefreshAction:1798044694250007
+12-23 16:53:34.505 W/BugleDataModel( 3633): java.lang.IllegalStateException: Not allowed to start service Intent { cmp=com.google.android.apps.messaging/.shared.datamodel.action.ActionExecutorImpl$EmptyService (has extras) }: app is in background uid UidRecord{385c33 u0a76 SVC  bg:+1m44s267ms idle change:uncached procs:2 seq(0,0,0)}
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1577)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.app.ContextImpl.startService(ContextImpl.java:1532)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.content.ContextWrapper.startService(ContextWrapper.java:664)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at com.google.android.apps.messaging.shared.datamodel.action.ActionExecutorImpl.a(SourceFile:25)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at cau.a(SourceFile:92)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at cav.run(Unknown Source:2)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.os.Handler.handleCallback(Handler.java:873)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.os.Looper.loop(Looper.java:193)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at android.app.ActivityThread.main(ActivityThread.java:6669)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at java.lang.reflect.Method.invoke(Native Method)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:493)
+12-23 16:53:34.505 W/BugleDataModel( 3633): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:858)
+12-23 16:53:34.577 W/dex2oat ( 5684): Verification of boolean bjmc.equals(java.lang.Object) took 188.209ms
+12-23 16:53:34.848 W/dex2oat ( 5684): Verification of void bjpk.<clinit>() took 312.367ms
+12-23 16:53:34.852 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(4)
+12-23 16:53:34.907 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3d3beb)
+12-23 16:53:34.907 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3d3beb)
+12-23 16:53:35.050 W/dex2oat ( 5684): Verification of void bjvl.a(bjvm) took 122.596ms
+12-23 16:53:35.296 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:35.296 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:35.387 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@6041364
+12-23 16:53:35.487 E/FirebaseInstanceId( 5066): Token retrieval failed: INVALID_SENDER
+12-23 16:53:35.592 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 11.
+12-23 16:53:35.908 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@af3bf92)
+12-23 16:53:35.909 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@af3bf92)
+12-23 16:53:36.044 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:53:36.087 I/ChimeraConfigurator( 2525): Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-23 16:53:36.093 I/Vision  ( 2525): Checking for download completion for 203368 -- ocr
+12-23 16:53:36.126 W/dex2oat ( 5684): Verification of void blgi.run() took 148.554ms
+12-23 16:53:36.149 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:36.206 W/dex2oat ( 5684): Verification of boolean bljk.onTouchEvent(android.widget.TextView, android.text.Spannable, android.view.MotionEvent) took 104.437ms
+12-23 16:53:36.245 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(4)
+12-23 16:53:36.278 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:53:36.278 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:53:36.309 D/HostConnection( 6165): createUnique: call
+12-23 16:53:36.310 D/HostConnection( 6165): HostConnection::get() New Host Connection established 0x7d145da41640, tid 6165
+12-23 16:53:36.315 D/HostConnection( 6165): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:53:36.315 E/eglCodecCommon( 6165): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:53:36.315 W/dex2oat ( 5684): Verification of void bljo.a(android.view.View, java.lang.Object) took 188.295ms
+12-23 16:53:36.450 W/dex2oat ( 5684): Verification of void bljq.<init>(android.view.View) took 155.664ms
+12-23 16:53:36.512 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(2)
+12-23 16:53:36.739 W/dex2oat ( 5684): Verification of void blkg.L() took 129.037ms
+12-23 16:53:36.816 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4018 ms. Frames received: 42. Dropped: 2. Rendered: 41. Render fps: 10.2. Average render time: 49883 us. Average swapBuffer time: 40836 us.
+12-23 16:53:36.900 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:53:36.907 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@888f5db)
+12-23 16:53:36.908 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@888f5db)
+12-23 16:53:37.099 W/dex2oat ( 5684): Verification of cact bllb.b() took 190.245ms
+12-23 16:53:37.311 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:37.344 D/AndroidRuntime( 6183): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:37.379 W/app_process( 6183): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:37.380 I/app_process( 6183): The ClassLoaderContext is a special shared library.
+12-23 16:53:37.380 I/app_process( 6183): The ClassLoaderContext is a special shared library.
+12-23 16:53:37.381 W/dex2oat ( 5684): Verification of cact blpo.b() took 186.106ms
+12-23 16:53:37.476 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(12)
+12-23 16:53:37.491 W/dex2oat ( 5684): Verification of void blra.<init>(bleq) took 110.084ms
+12-23 16:53:37.537 D/AndroidRuntime( 6183): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:37.606 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 11.
+12-23 16:53:37.790 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:37.908 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@55cfb6)
+12-23 16:53:37.909 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@55cfb6)
+12-23 16:53:38.260 W/dex2oat ( 5684): Verification of void com.google.android.wallet.ui.creditcard.CreditCardNumberEditText.onGlobalLayout() took 120.502ms
+12-23 16:53:38.477 I/WebRtcAudioManager( 3811): [120:300] [3963] WebRtcAudioManager: VOICE_CALL stream volume: 4 (max=5)
+12-23 16:53:38.528 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(2)
+12-23 16:53:38.907 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@417ab8d)
+12-23 16:53:38.908 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@417ab8d)
+12-23 16:53:39.046 I/org.webrtc.Logging( 4302): VolumeLogger: VOICE_CALL stream volume: 4 (max=5)
+12-23 16:53:39.155 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:39.448 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : Reporting frame resolution changed to 640x360 with rotation 90
+12-23 16:53:39.448 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 360x640, requested surface size: 360x577, old surface size: 540x865
+12-23 16:53:39.460 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : onMeasure(). New size: 1080x1731
+12-23 16:53:39.475 W/dex2oat ( 5684): Verification of void bnua.<init>(badm, android.bluetooth.BluetoothGattCharacteristic, int) took 104.672ms
+12-23 16:53:39.478 I/org.webrtc.Logging( 4302): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 360x577
+12-23 16:53:39.508 I/org.webrtc.Logging( 4302): EglRenderer: setLayoutAspectRatio: 0.6239168
+12-23 16:53:39.508 I/org.webrtc.Logging( 4302): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1731, frame size: 360x640, requested surface size: 360x577, old surface size: 360x577
+12-23 16:53:39.574 W/akario.homecct( 4302): Long monitor contention with owner recorder (6068) at void org.webrtc.EglBase14Impl.swapBuffers()(EglBase14Impl.java:213) waiters=1 in void org.webrtc.SurfaceTextureHelper.updateTexImage() for 114ms
+12-23 16:53:39.615 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 11.
+12-23 16:53:39.701 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 831488
+12-23 16:53:39.810 I/chatty  ( 1607): uid=1000(system) HwBinder:1607_2 identical 1 line
+12-23 16:53:39.855 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 831488
+12-23 16:53:39.869 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(11)
+12-23 16:53:39.908 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@673142)
+12-23 16:53:39.908 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@673142)
+12-23 16:53:40.017 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(12)
+12-23 16:53:40.069 I/dex2oat ( 5684): Explicit concurrent copying GC freed 72627(9MB) AllocSpace objects, 0(0B) LOS objects, 94% free, 95KB/1631KB, paused 925us total 149.973ms
+12-23 16:53:40.406 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:40.406 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:40.917 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7fe4553)
+12-23 16:53:40.917 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7fe4553)
+12-23 16:53:40.967 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4151 ms. Frames received: 47. Dropped: 6. Rendered: 40. Render fps: 9.6. Average render time: 44622 us. Average swapBuffer time: 34478 us.
+12-23 16:53:41.259 W/dex2oat ( 5684): Verification of boolean bsaj.a(int) took 147.721ms
+12-23 16:53:41.401 W/dex2oat ( 5684): Verification of boolean bsba.a(int) took 104.810ms
+12-23 16:53:41.413 W/dex2oat ( 5684): Verification of void bsbb.<clinit>() took 151.290ms
+12-23 16:53:41.634 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 13.
+12-23 16:53:41.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@194fe90)
+12-23 16:53:41.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@194fe90)
+12-23 16:53:42.106 W/dex2oat ( 5684): Verification of java.lang.Object bslw.a(int, java.lang.Object) took 182.465ms
+12-23 16:53:42.263 W/dex2oat ( 5684): Verification of cact bstl.b(cact) took 124.218ms
+12-23 16:53:42.269 W/akario.homecct( 4302): Long monitor contention with owner EglRenderer (5332) at void org.webrtc.EglBase14Impl.swapBuffers()(EglBase14Impl.java:213) waiters=1 in void org.webrtc.EglBase14Impl.swapBuffers() for 108ms
+12-23 16:53:42.299 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(3)
+12-23 16:53:42.557 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(7)
+12-23 16:53:42.656 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(12)
+12-23 16:53:42.910 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5607389)
+12-23 16:53:42.911 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5607389)
+12-23 16:53:43.282 W/dex2oat ( 5684): Verification of java.lang.Object bunc.a(int, java.lang.Object) took 101.233ms
+12-23 16:53:43.507 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(5)
+12-23 16:53:43.593 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:43.657 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 13.
+12-23 16:53:43.785 W/dex2oat ( 5684): Verification of void bvjq.<init>() took 112.323ms
+12-23 16:53:43.912 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@23b1f8e)
+12-23 16:53:43.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@23b1f8e)
+12-23 16:53:44.432 W/dex2oat ( 5684): Verification of int bwct.h() took 228.389ms
+12-23 16:53:44.541 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:44.541 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:44.807 W/audio_hw_generic( 1947): Hardware backing HAL too slow, could only write 0 of 720 frames
+12-23 16:53:44.809 W/dex2oat ( 5684): Verification of java.util.Set bwcg.entrySet() took 123.234ms
+12-23 16:53:44.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c9de3af)
+12-23 16:53:44.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c9de3af)
+12-23 16:53:44.968 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4000 ms. Frames received: 47. Dropped: 5. Rendered: 43. Render fps: 10.7. Average render time: 48955 us. Average swapBuffer time: 33189 us.
+12-23 16:53:45.094 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(3)
+12-23 16:53:45.138 W/dex2oat ( 5684): Verification of void bwxu.a(bxct, bxfa) took 109.244ms
+12-23 16:53:45.667 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 12.
+12-23 16:53:45.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2f373bc)
+12-23 16:53:45.917 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2f373bc)
+12-23 16:53:46.158 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:53:46.159 I/Vision  ( 2525): Checking for download completion for 213433 -- ocr
+12-23 16:53:46.254 I/Dialer  ( 3283): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-23 16:53:46.255 I/Dialer  ( 3283): RetryPolicy - discarding deferred status: configuration_state=4
+12-23 16:53:46.284 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:46.289 I/Dialer  ( 3283): VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-23 16:53:46.312 W/dex2oat ( 5684): Verification of void bygf.a(java.lang.Iterable) took 101.893ms
+12-23 16:53:46.461 I/Dialer  ( 3283): VvmTaskReceiver - task received
+12-23 16:53:46.462 I/Dialer  ( 3283): VvmTaskReceiver - TaskExecutor already running
+12-23 16:53:46.462 I/Dialer  ( 3283): Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-23 16:53:46.462 I/Dialer  ( 3283): RetryPolicy - retry #2 for com.android.voicemail.impl.ActivationTask@63b665f queued, executing in 5000
+12-23 16:53:46.462 I/Dialer  ( 3283): VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@63b665f added
+12-23 16:53:46.463 I/Dialer  ( 3283): VvmTaskExecutor - minimal wait time:5000
+12-23 16:53:46.463 I/Dialer  ( 3283): VvmTaskExecutor - sleep for 5000 millis
+12-23 16:53:46.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e6d2bc0)
+12-23 16:53:46.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e6d2bc0)
+12-23 16:53:47.524 W/dex2oat ( 5684): Verification of void bzob.<init>() took 307.953ms
+12-23 16:53:47.668 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 11.
+12-23 16:53:47.765 W/native  ( 3524): jpeg_io.cc:108 File's first two bytes does not match the sequence �216
+12-23 16:53:47.793 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(4)
+12-23 16:53:47.914 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d5d284c)
+12-23 16:53:47.915 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d5d284c)
+12-23 16:53:47.939 W/GLSUser ( 2175): [AppCertManager] Failed to get security token.
+12-23 16:53:47.939 W/GLSUser ( 2175): java.io.IOException: Invalid scope
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at adiw.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):23)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at adiw.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):18)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at adiw.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):11)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at hwy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):17)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at hww.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):45)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at hwr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at hwu.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at gbi.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-23 16:53:47.939 W/GLSUser ( 2175): 	at java.lang.Thread.run(Thread.java:764)
+12-23 16:53:47.971 W/GLSUser ( 2175): [AppCertManager] IOException while requesting key: 
+12-23 16:53:47.971 W/GLSUser ( 2175): java.io.IOException: Invalid device key response.
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at hwy.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):49)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at hww.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):45)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at hwr.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at hwu.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):10)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at gbi.call(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-23 16:53:47.971 W/GLSUser ( 2175): 	at java.lang.Thread.run(Thread.java:764)
+12-23 16:53:48.194 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@f9b9878
+12-23 16:53:48.194 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:48.198 D/AndroidRuntime( 6183): Shutting down VM
+12-23 16:53:48.383 D/AndroidRuntime( 6331): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:48.422 W/app_process( 6331): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:48.423 I/app_process( 6331): The ClassLoaderContext is a special shared library.
+12-23 16:53:48.453 D/AndroidRuntime( 6331): Calling main entry com.android.commands.input.Input
+12-23 16:53:48.455 I/Input   ( 6331): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=205728, downTime=205728, deviceId=0, source=0x1002 }
+12-23 16:53:48.459 I/Input   ( 6331): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=205728, downTime=205728, deviceId=0, source=0x1002 }
+12-23 16:53:48.460 D/AndroidRuntime( 6331): Shutting down VM
+12-23 16:53:48.462 D/MPEG4Writer( 4302): Video track stopping. Stop source
+12-23 16:53:48.462 D/MPEG4Writer( 4302): Video track source stopping
+12-23 16:53:48.462 D/MPEG4Writer( 4302): Video track source stopped
+12-23 16:53:48.462 I/MPEG4Writer( 4302): Received total/0-length (210/0) buffers and encoded 210 frames. - Video
+12-23 16:53:48.463 D/MPEG4Writer( 4302): Video track stopped. Stop source
+12-23 16:53:48.463 D/MPEG4Writer( 4302): Stopping writer thread
+12-23 16:53:48.463 D/MPEG4Writer( 4302): 0 chunks are written in the last batch
+12-23 16:53:48.463 D/MPEG4Writer( 4302): Writer thread stopped
+12-23 16:53:48.463 I/MPEG4Writer( 4302): Ajust the moov start time from 0 us -> 0 us
+12-23 16:53:48.463 I/MPEG4Writer( 4302): The mp4 file will not be streamable.
+12-23 16:53:48.463 D/MPEG4Writer( 4302): Video track stopping. Stop source
+12-23 16:53:48.469 I/org.webrtc.Logging( 4302): GlShader: Deleting shader.
+12-23 16:53:48.470 E/Surface ( 4302): getSlotFromBufferLocked: unknown buffer: 0x0
+12-23 16:53:48.472 W/cctv    ( 4302): 녹화 끝: 받음 221, 그림 210, 저장 210, 크기 528x960
+12-23 16:53:48.647 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 212992
+12-23 16:53:48.677 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 212992
+12-23 16:53:48.695 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 212992
+12-23 16:53:48.722 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:48.912 I/dex2oat ( 5684): Explicit concurrent copying GC freed 76259(7MB) AllocSpace objects, 0(0B) LOS objects, 94% free, 97KB/1633KB, paused 460us total 20.473ms
+12-23 16:53:48.914 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3f95149)
+12-23 16:53:48.914 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3f95149)
+12-23 16:53:48.969 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4001 ms. Frames received: 34. Dropped: 4. Rendered: 30. Render fps: 7.5. Average render time: 36346 us. Average swapBuffer time: 31454 us.
+12-23 16:53:49.333 I/dex2oat ( 5684): Explicit concurrent copying GC freed 11520(1168KB) AllocSpace objects, 0(0B) LOS objects, 93% free, 99KB/1635KB, paused 462us total 3.535ms
+12-23 16:53:49.362 I/dex2oat ( 5684): dex2oat took 69.952s (15.929s cpu) (threads: 2) arena alloc=0B (0B) java alloc=99KB (102384B) native alloc=8MB (9416184B) free=3MB (3166728B) swap=16MB (16777216B)
+12-23 16:53:49.373 V/installed( 1758): DexInv: --- END '/system/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk' (success) ---
+12-23 16:53:49.376 I/system_server( 2016): The ClassLoaderContext is a special shared library.
+12-23 16:53:49.424 I/chatty  ( 2016): uid=1000 system_server identical 43 lines
+12-23 16:53:49.424 I/system_server( 2016): The ClassLoaderContext is a special shared library.
+12-23 16:53:49.424 I/BackgroundDexOptService( 2016): Pinning optimized code {com.kakario.homecctv, com.google.android.gms}
+12-23 16:53:49.669 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 0.
+12-23 16:53:49.914 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@236576f)
+12-23 16:53:49.915 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@236576f)
+12-23 16:53:50.568 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:50.573 W/NotificationService( 2016): Toast already killed. pkg=com.kakario.homecctv callback=android.app.ITransientNotification$Stub$Proxy@efcb905
+12-23 16:53:50.598 D/hwcomposer( 1828): hw_composer sent 73 syncs in 118s
+12-23 16:53:50.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f03a468)
+12-23 16:53:50.915 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f03a468)
+12-23 16:53:51.022 E/netmgr  ( 1857): Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-23 16:53:51.032 E/netmgr  ( 1857): WifiForwarder unable to open QEMU pipe: Invalid argument
+12-23 16:53:51.497 I/Dialer  ( 3283): VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@63b665f
+12-23 16:53:51.497 I/Dialer  ( 3283): PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-23 16:53:51.528 I/VoicemailNotifier( 3145): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-23 16:53:51.530 I/Dialer  ( 3283): VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-23 16:53:51.530 I/Dialer  ( 3283): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-23 16:53:51.536 I/VoicemailNotifier( 3145): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-23 16:53:51.671 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 0.
+12-23 16:53:51.671 E/org.webrtc.Logging( 4302): CameraStatistics: Camera freezed.
+12-23 16:53:51.914 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9955103)
+12-23 16:53:51.915 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9955103)
+12-23 16:53:52.078 W/WindowManager( 2016): Unable to start animation, surface is null or no children.
+12-23 16:53:52.611 D/AndroidRuntime( 6343): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:52.643 W/app_process( 6343): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:52.644 I/app_process( 6343): The ClassLoaderContext is a special shared library.
+12-23 16:53:52.644 I/app_process( 6343): The ClassLoaderContext is a special shared library.
+12-23 16:53:52.657 D/AndroidRuntime( 6343): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:52.664 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:52.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c91fa5f)
+12-23 16:53:52.915 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c91fa5f)
+12-23 16:53:52.972 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4002 ms. Frames received: 0. Dropped: 0. Rendered: 0. Render fps: .0. Average render time: NA. Average swapBuffer time: NA.
+12-23 16:53:53.678 I/AccessibilityNodeInfoDumper( 6343): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10e9b; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 112 - 1038, 161); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 16:53:53.682 W/AccessibilityNodeInfoDumper( 6343): Fetch time: 4ms
+12-23 16:53:53.688 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@ebc1eb9
+12-23 16:53:53.689 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:53.701 D/AndroidRuntime( 6343): Shutting down VM
+12-23 16:53:53.819 D/AndroidRuntime( 6357): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:53.846 W/app_process( 6357): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:53.848 I/app_process( 6357): The ClassLoaderContext is a special shared library.
+12-23 16:53:53.859 D/AndroidRuntime( 6357): Calling main entry com.android.commands.input.Input
+12-23 16:53:53.862 I/Input   ( 6357): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=116.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=211134, downTime=211134, deviceId=0, source=0x1002 }
+12-23 16:53:53.864 I/Input   ( 6357): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=116.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=211134, downTime=211134, deviceId=0, source=0x1002 }
+12-23 16:53:53.867 D/AndroidRuntime( 6357): Shutting down VM
+12-23 16:53:53.867 E/JavaBinder( 2016): *** Uncaught remote exception!  (Exceptions are not yet supported across processes.)
+12-23 16:53:53.867 E/JavaBinder( 2016): java.util.NoSuchElementException: Death link does not exist
+12-23 16:53:53.867 E/JavaBinder( 2016): 	at android.os.BinderProxy.unlinkToDeath(Native Method)
+12-23 16:53:53.867 E/JavaBinder( 2016): 	at com.android.server.audio.AudioService.setModeInt(AudioService.java:2877)
+12-23 16:53:53.867 E/JavaBinder( 2016): 	at com.android.server.audio.AudioService.setMode(AudioService.java:2848)
+12-23 16:53:53.867 E/JavaBinder( 2016): 	at android.media.IAudioService$Stub.onTransact(IAudioService.java:328)
+12-23 16:53:53.867 E/JavaBinder( 2016): 	at android.os.Binder.execTransact(Binder.java:731)
+12-23 16:53:53.881 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:53.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e7af10a)
+12-23 16:53:53.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e7af10a)
+12-23 16:53:54.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@785dd7b)
+12-23 16:53:54.915 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@785dd7b)
+12-23 16:53:54.966 D/AndroidRuntime( 6368): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:54.995 W/app_process( 6368): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:54.996 I/app_process( 6368): The ClassLoaderContext is a special shared library.
+12-23 16:53:54.996 I/app_process( 6368): The ClassLoaderContext is a special shared library.
+12-23 16:53:55.009 D/AndroidRuntime( 6368): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:55.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c5f13d6)
+12-23 16:53:55.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c5f13d6)
+12-23 16:53:56.028 I/AccessibilityNodeInfoDumper( 6368): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10ea6; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 112 - 1038, 161); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 16:53:56.031 W/AccessibilityNodeInfoDumper( 6368): Fetch time: 4ms
+12-23 16:53:55.016 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:56.033 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@59cf798
+12-23 16:53:56.034 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:56.039 D/AndroidRuntime( 6368): Shutting down VM
+12-23 16:53:56.104 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(1)
+12-23 16:53:56.156 D/AndroidRuntime( 6382): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:56.162 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:53:56.162 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:53:56.178 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:53:56.178 I/Vision  ( 2525): Checking for download completion for 223453 -- ocr
+12-23 16:53:56.183 W/app_process( 6382): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:56.184 I/app_process( 6382): The ClassLoaderContext is a special shared library.
+12-23 16:53:56.198 D/AndroidRuntime( 6382): Calling main entry com.android.commands.input.Input
+12-23 16:53:56.200 I/Input   ( 6382): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=327.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=213473, downTime=213473, deviceId=0, source=0x1002 }
+12-23 16:53:56.202 I/Input   ( 6382): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=327.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=213473, downTime=213473, deviceId=0, source=0x1002 }
+12-23 16:53:56.203 D/AndroidRuntime( 6382): Shutting down VM
+12-23 16:53:56.915 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@84c562d)
+12-23 16:53:56.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@84c562d)
+12-23 16:53:56.929 E/storaged( 1766): getDiskStats failed with result NOT_SUPPORTED and size 0
+12-23 16:53:56.976 I/org.webrtc.Logging( 4302): EglRenderer: Duration: 4004 ms. Frames received: 0. Dropped: 0. Rendered: 0. Render fps: .0. Average render time: NA. Average swapBuffer time: NA.
+12-23 16:53:57.266 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:53:57.266 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:53:57.291 D/HostConnection( 6393): createUnique: call
+12-23 16:53:57.291 D/HostConnection( 6393): HostConnection::get() New Host Connection established 0x70ff72841640, tid 6393
+12-23 16:53:57.293 D/HostConnection( 6393): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:53:57.294 E/eglCodecCommon( 6393): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:53:57.490 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:53:57.575 D/AndroidRuntime( 6402): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:57.604 W/app_process( 6402): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:57.605 I/app_process( 6402): The ClassLoaderContext is a special shared library.
+12-23 16:53:57.606 I/app_process( 6402): The ClassLoaderContext is a special shared library.
+12-23 16:53:57.620 D/AndroidRuntime( 6402): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:57.627 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:57.820 E/EmulatedCamera_FakeCamera3( 1599): waitForReadout: Timed out waiting for in-flight queue to shrink
+12-23 16:53:57.820 E/EmulatedCamera_FakeCamera3( 1599): processCaptureRequest: Timeout waiting for previous requests to complete!
+12-23 16:53:57.820 E/CamDevSession@3.2-impl( 1599): processOneCaptureRequest: HAL process_capture_request call failed!
+12-23 16:53:57.821 E/Camera3-Device( 1973): Camera 1: sendRequestsBatch: RequestThread: Unable to submit capture request 1152 to HAL device: Function not implemented (-38)
+12-23 16:53:57.823 W/Camera3-Device( 1973): processCaptureResult: received capture result in error state.
+12-23 16:53:57.825 W/Camera3-Device( 1973): processCaptureResult: received capture result in error state.
+12-23 16:53:57.830 E/org.webrtc.Logging( 4302): Camera2Session: Error: Camera device has encountered a fatal error.
+12-23 16:53:57.830 I/org.webrtc.Logging( 4302): Camera2Session: Stop internal
+12-23 16:53:57.830 I/org.webrtc.Logging( 4302): SurfaceTextureHelper: stopListening()
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): Session 0: Exception while stopping repeating: 
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): android.hardware.camera2.CameraAccessException: CAMERA_ERROR (3): The camera device has encountered a serious error
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl.checkIfCameraClosedOrInError(CameraDeviceImpl.java:2406)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl.stopRepeating(CameraDeviceImpl.java:1104)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraCaptureSessionImpl.close(CameraCaptureSessionImpl.java:526)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session.stopInternal(Camera2Session.java:380)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session.reportError(Camera2Session.java:401)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session.access$600(Camera2Session.java:35)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session$CameraStateCallback.onError(Camera2Session.java:114)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.notifyError(CameraDeviceImpl.java:1900)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.lambda$Sm85frAzwGZVMAK-NE_gwckYXVQ(Unknown Source:0)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.-$$Lambda$CameraDeviceImpl$CameraDeviceCallbacks$Sm85frAzwGZVMAK-NE_gwckYXVQ.accept(Unknown Source:8)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke(PooledLambdaImpl.java:258)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at com.android.internal.util.function.pooled.PooledLambdaImpl.invoke(PooledLambdaImpl.java:182)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at com.android.internal.util.function.pooled.OmniFunction.run(OmniFunction.java:77)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.os.Handler.handleCallback(Handler.java:873)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.os.Looper.loop(Looper.java:193)
+12-23 16:53:57.833 E/CameraCaptureSession( 4302): 	at android.os.HandlerThread.run(HandlerThread.java:65)
+12-23 16:53:57.839 W/CallStack( 1973): update: Failed to unwind callstack.
+12-23 16:53:57.839 E/ProcessCallStack( 1973): getThreadName: Failed to open /proc/self/task/5817/comm
+12-23 16:53:57.839 D/CameraTraces( 1973): Process trace saved. Use dumpsys media.camera to view.
+12-23 16:53:57.839 W/Camera3-OutputStream( 1973): returnBufferCheckedLocked: A frame is dropped for stream 0 due to buffer error.
+12-23 16:53:57.840 E/Camera3-Device( 1973): Camera 1: clearStreamingRequest: Device has encountered a serious error
+12-23 16:53:57.840 I/Camera3-Device( 1973): disconnect: E
+12-23 16:53:57.840 E/Camera3-Device( 1973): Camera 1: disconnect: Shutting down in an error state
+12-23 16:53:57.840 I/CameraLatencyHistogram( 1973): ProcessCaptureRequest latency histogram (1153) samples:
+12-23 16:53:57.840 I/CameraLatencyHistogram( 1973):        40     80    120    160    200    240    280    320    360    inf (max ms)
+12-23 16:53:57.840 I/CameraLatencyHistogram( 1973):      66.70   26.45   5.12   1.13   0.35   0.09   0.09   0.00   0.00   0.09 (%)
+12-23 16:53:57.861 E/Camera3-Stream( 1973): returnBuffer: Stream 0: Returning an unknown buffer.
+12-23 16:53:57.861 E/Camera3-Device( 1973): Can't return buffer to its stream: Invalid argument (-22)
+12-23 16:53:57.863 I/CameraLatencyHistogram( 1973): Stream 0 dequeueBuffer latency histogram (1153) samples:
+12-23 16:53:57.863 I/CameraLatencyHistogram( 1973):         5     10     15     20     25     30     35     40     45    inf (max ms)
+12-23 16:53:57.863 I/CameraLatencyHistogram( 1973):      82.22   9.54   3.38   1.56   1.56   0.61   0.78   0.26   0.00   0.09 (%)
+12-23 16:53:57.863 I/Camera3-Device( 1973): disconnect: X
+12-23 16:53:57.863 I/Camera3-Device( 1973): disconnect: E
+12-23 16:53:57.865 I/CameraService( 1973): disconnect: Disconnected client for camera 1 for PID 4302
+12-23 16:53:57.867 I/org.webrtc.Logging( 4302): Camera2Session: Stop done
+12-23 16:53:57.867 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture
+12-23 16:53:57.867 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture: Nulling session
+12-23 16:53:57.867 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture done
+12-23 16:53:57.882 I/org.webrtc.Logging( 4302): Camera2Session: Camera device closed.
+12-23 16:53:57.882 I/org.webrtc.Logging( 4302): Camera2Session: Stop camera2 session on camera 1
+12-23 16:53:57.916 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@164c7ae)
+12-23 16:53:57.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@164c7ae)
+12-23 16:53:58.661 I/AccessibilityNodeInfoDumper( 6402): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10eab; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 112 - 1038, 161); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-23 16:53:58.665 W/AccessibilityNodeInfoDumper( 6402): Fetch time: 5ms
+12-23 16:53:58.665 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@83f21b0
+12-23 16:53:58.666 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:53:58.672 D/AndroidRuntime( 6402): Shutting down VM
+12-23 16:53:58.793 D/AndroidRuntime( 6416): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:53:58.821 W/app_process( 6416): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:53:58.822 I/app_process( 6416): The ClassLoaderContext is a special shared library.
+12-23 16:53:58.838 D/AndroidRuntime( 6416): Calling main entry com.android.commands.input.Input
+12-23 16:53:58.840 I/Input   ( 6416): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=74.0, y[0]=137.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=216112, downTime=216112, deviceId=0, source=0x1002 }
+12-23 16:53:58.842 I/Input   ( 6416): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=74.0, y[0]=137.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=216112, downTime=216112, deviceId=0, source=0x1002 }
+12-23 16:53:58.843 D/AndroidRuntime( 6416): Shutting down VM
+12-23 16:53:58.916 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f39b0ba)
+12-23 16:53:58.935 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f39b0ba)
+12-23 16:53:58.940 I/keystore( 1759): 1 0
+12-23 16:53:58.948 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-23 16:53:58.948 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-23 16:53:58.957 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:53:58.958 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:53:58.959 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:53:58.962 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:53:58.962 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:53:59.014 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:53:59.202 I/org.webrtc.Logging( 4302): EglRenderer: Releasing.
+12-23 16:53:59.202 E/libEGL  ( 4302): call to OpenGL ES API with no current context (logged once per thread)
+12-23 16:53:59.202 I/org.webrtc.Logging( 4302): GlShader: Deleting shader.
+12-23 16:53:59.202 I/org.webrtc.Logging( 4302): EglRenderer: eglBase detach and release.
+12-23 16:53:59.206 I/org.webrtc.Logging( 4302): EglRenderer: Releasing done.
+12-23 16:53:59.207 I/org.webrtc.Logging( 4302): EglRenderer: Quitting render thread.
+12-23 16:53:59.782 V/SettingsProvider( 2016): Notifying for 0: content://settings/system/volume_music_speaker
+12-23 16:53:59.916 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d024c37)
+12-23 16:53:59.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d024c37)
+12-23 16:54:00.916 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4746f0d)
+12-23 16:54:00.917 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4746f0d)
+12-23 16:54:00.948 D/AudioFlinger( 1946): mixer(0xe4a03f80) throttle end: throttle time(5)
+12-23 16:54:01.573 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@bfe9111
+12-23 16:54:01.916 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@776ec2)
+12-23 16:54:01.916 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@776ec2)
+12-23 16:54:02.329 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:54:02.911 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:54:02.913 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:02.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2a574d3)
+12-23 16:54:02.918 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2a574d3)
+12-23 16:54:02.928 D/HostConnection( 6434): createUnique: call
+12-23 16:54:02.928 D/HostConnection( 6434): HostConnection::get() New Host Connection established 0x7369e6841640, tid 6434
+12-23 16:54:02.931 D/HostConnection( 6434): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:54:02.931 E/eglCodecCommon( 6434): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:54:03.060 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:54:03.129 D/AndroidRuntime( 6443): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:03.157 W/app_process( 6443): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:03.157 I/app_process( 6443): The ClassLoaderContext is a special shared library.
+12-23 16:54:03.158 I/app_process( 6443): The ClassLoaderContext is a special shared library.
+12-23 16:54:03.170 D/AndroidRuntime( 6443): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:03.185 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:03.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1a5c53c)
+12-23 16:54:03.918 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1a5c53c)
+12-23 16:54:03.983 I/org.webrtc.Logging( 4302): WebRtcAudioRecordExternal: stopRecording
+12-23 16:54:03.983 I/org.webrtc.Logging( 4302): WebRtcAudioRecordExternal: stopThread
+12-23 16:54:04.001 I/Camera2ClientBase( 1973): Closed Camera 1. Client was: com.kakario.homecctv (PID 4302, UID 10086)
+12-23 16:54:04.003 W/System  ( 4302): A resource failed to call release. 
+12-23 16:54:04.005 I/org.webrtc.Logging( 4302): WebRtcAudioEffectsExternal: release
+12-23 16:54:04.005 I/org.webrtc.Logging( 4302): WebRtcAudioRecordExternal: releaseAudioResources
+12-23 16:54:04.027 I/org.webrtc.Logging( 4302): VolumeLogger: stop@[name=worker_thread - 4338, id=178]
+12-23 16:54:04.027 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: stopPlayout
+12-23 16:54:04.027 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: underrun count: 50
+12-23 16:54:04.027 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: stopThread
+12-23 16:54:04.027 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: Stopping the AudioTrackThread...
+12-23 16:54:04.052 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: Calling AudioTrack.stop...
+12-23 16:54:04.052 D/AudioTrack( 4302): stop() called with 5515200 frames delivered
+12-23 16:54:04.053 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: AudioTrack.stop is done.
+12-23 16:54:04.053 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: AudioTrackThread has now been stopped.
+12-23 16:54:04.053 I/org.webrtc.Logging( 4302): WebRtcAudioTrackExternal: releaseAudioResources
+12-23 16:54:04.063 I/org.webrtc.Logging( 4302): NetworkMonitor: Stop monitoring with native observer 125582728445440
+12-23 16:54:04.064 I/org.webrtc.Logging( 4302): NetworkMonitorAutoDetect: Unregister network callback
+12-23 16:54:04.073 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture
+12-23 16:54:04.073 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture: No session open
+12-23 16:54:04.073 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture done
+12-23 16:54:04.073 I/org.webrtc.Logging( 4302): CameraCapturer: dispose
+12-23 16:54:04.073 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture
+12-23 16:54:04.074 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture: No session open
+12-23 16:54:04.074 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture done
+12-23 16:54:04.074 I/org.webrtc.Logging( 4302): SurfaceTextureHelper: dispose()
+12-23 16:54:04.074 I/org.webrtc.Logging( 4302): GlShader: Deleting shader.
+12-23 16:54:04.199 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@2d1b50e
+12-23 16:54:04.200 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:04.203 D/AndroidRuntime( 6443): Shutting down VM
+12-23 16:54:04.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@178141a)
+12-23 16:54:04.918 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@178141a)
+12-23 16:54:05.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c5cab4b)
+12-23 16:54:05.918 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c5cab4b)
+12-23 16:54:06.182 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:54:06.183 I/Vision  ( 2525): Checking for download completion for 233457 -- ocr
+12-23 16:54:06.347 D/AndroidRuntime( 6462): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:06.375 W/app_process( 6462): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:06.377 I/app_process( 6462): The ClassLoaderContext is a special shared library.
+12-23 16:54:06.377 I/app_process( 6462): The ClassLoaderContext is a special shared library.
+12-23 16:54:06.388 D/AndroidRuntime( 6462): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:06.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bec357d)
+12-23 16:54:06.918 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bec357d)
+12-23 16:54:07.110 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 11394244 , only wrote 5698080
+12-23 16:54:07.405 W/AccessibilityNodeInfoDumper( 6462): Fetch time: 3ms
+12-23 16:54:06.395 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:07.406 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@f48b127
+12-23 16:54:07.406 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:07.410 D/AndroidRuntime( 6462): Shutting down VM
+12-23 16:54:07.492 D/AndroidRuntime( 6476): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:07.518 W/app_process( 6476): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:07.519 I/app_process( 6476): The ClassLoaderContext is a special shared library.
+12-23 16:54:07.530 D/AndroidRuntime( 6476): Calling main entry com.android.commands.input.Input
+12-23 16:54:07.532 I/Input   ( 6476): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=961.0, y[0]=876.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=224804, downTime=224804, deviceId=0, source=0x1002 }
+12-23 16:54:07.533 I/Input   ( 6476): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=961.0, y[0]=876.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=224804, downTime=224804, deviceId=0, source=0x1002 }
+12-23 16:54:07.535 D/AndroidRuntime( 6476): Shutting down VM
+12-23 16:54:07.569 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 5698186 , only wrote 5698080
+12-23 16:54:07.603 D/SurfaceFlinger( 1969): duplicate layer name: changing com.kakario.homecctv/com.kakario.homecctv.MainActivity to com.kakario.homecctv/com.kakario.homecctv.MainActivity#1
+12-23 16:54:07.606 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3768320
+12-23 16:54:07.617 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3768320
+12-23 16:54:07.630 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3768320
+12-23 16:54:07.643 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:07.696 I/chatty  ( 4302): uid=10086(com.kakario.homecctv) RenderThread identical 1 line
+12-23 16:54:07.724 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:07.945 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f2a3217)
+12-23 16:54:07.961 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:07.977 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f2a3217)
+12-23 16:54:08.919 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5048604)
+12-23 16:54:08.919 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5048604)
+12-23 16:54:09.310 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:09.648 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:54:09.649 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:09.688 D/HostConnection( 6486): createUnique: call
+12-23 16:54:09.689 D/HostConnection( 6486): HostConnection::get() New Host Connection established 0x7db3c9a41640, tid 6486
+12-23 16:54:09.700 D/HostConnection( 6486): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:54:09.700 E/eglCodecCommon( 6486): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:54:09.811 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:54:09.879 D/AndroidRuntime( 6495): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:09.903 W/app_process( 6495): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:09.904 I/app_process( 6495): The ClassLoaderContext is a special shared library.
+12-23 16:54:09.916 D/AndroidRuntime( 6495): Calling main entry com.android.commands.input.Input
+12-23 16:54:09.917 I/Input   ( 6495): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=227191, downTime=227191, deviceId=-1, source=0x101 }
+12-23 16:54:09.918 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@595d8b3)
+12-23 16:54:09.919 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@595d8b3)
+12-23 16:54:09.921 I/Input   ( 6495): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=227191, downTime=227191, deviceId=-1, source=0x101 }
+12-23 16:54:09.921 D/AutofillManagerService( 2016): onBackKeyPressed()
+12-23 16:54:09.923 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:09.925 D/AndroidRuntime( 6495): Shutting down VM
+12-23 16:54:09.967 W/SurfaceFlinger( 1969): Attempting to set client state on removed layer: com.kakario.homecctv/com.kakario.homecctv.MainActivity#1
+12-23 16:54:09.967 W/SurfaceFlinger( 1969): Attempting to destroy on removed layer: com.kakario.homecctv/com.kakario.homecctv.MainActivity#1
+12-23 16:54:09.969 W/InputEventReceiver( 4302): Attempted to finish an input event but the input event receiver has already been disposed.
+12-23 16:54:09.984 W/SurfaceFlinger( 1969): Attempting to set client state on removed layer: Dim Layer for - Task=7#0
+12-23 16:54:09.984 W/SurfaceFlinger( 1969): Attempting to destroy on removed layer: Dim Layer for - Task=7#0
+12-23 16:54:10.794 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6005664 , only wrote 5852880
+12-23 16:54:10.919 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b772b88)
+12-23 16:54:10.919 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b772b88)
+12-23 16:54:10.960 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:11.002 I/ActivityManager( 2016): START u0 {flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity (has extras)} from uid 2000
+12-23 16:54:11.011 W/ActivityThread( 4302): handleWindowVisibility: no activity for token android.os.BinderProxy@2f03f2a
+12-23 16:54:11.016 I/ActivityManager( 2016): START u0 {cmp=com.kakario.homecctv/.MainActivity} from uid 10086
+12-23 16:54:11.018 D/HostConnection( 4302): HostConnection::get() New Host Connection established 0x723775b31080, tid 6511
+12-23 16:54:11.019 D/HostConnection( 4302): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:54:11.019 I/org.webrtc.Logging( 4302): EglBase14Impl: Using OpenGL ES version 2
+12-23 16:54:11.021 D/eglCodecCommon( 4302): setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 16:54:11.021 D/EGL_emulation( 4302): eglCreateContext: 0x723775b31120: maj 3 min 0 rcv 3
+12-23 16:54:11.025 D/EGL_emulation( 4302): eglMakeCurrent: 0x723775b31120: ver 3 0 (tinfo 0x723776637100)
+12-23 16:54:11.034 E/EGL_emulation( 4302): eglQueryContext 32c0  EGL_BAD_ATTRIBUTE
+12-23 16:54:11.034 E/EGL_emulation( 4302): tid 6511: eglQueryContext(1902): error 0x3004 (EGL_BAD_ATTRIBUTE)
+12-23 16:54:11.035 I/org.webrtc.Logging( 4302): CameraCapturer: startCapture: 1920x1080@20
+12-23 16:54:11.042 I/org.webrtc.Logging( 4302): Camera2Session: Create new camera2 session on camera 1
+12-23 16:54:11.042 I/org.webrtc.Logging( 4302): Camera2Session: start
+12-23 16:54:11.044 I/org.webrtc.Logging( 4302): Camera2Session: Available preview sizes: [320x240, 176x144, 1280x720, 640x480, 1280x720]
+12-23 16:54:11.048 I/org.webrtc.Logging( 4302): Camera2Session: Available fps ranges: [[15.0:30.0], [30.0:30.0]]
+12-23 16:54:11.050 I/org.webrtc.Logging( 4302): Camera2Session: Using capture format: 1280x720@[15.0:30.0]
+12-23 16:54:11.050 I/org.webrtc.Logging( 4302): Camera2Session: Opening camera 1
+12-23 16:54:11.052 I/CameraService( 1973): CameraService::connect call (PID -1 "com.kakario.homecctv", camera ID 1) for HAL version default and Camera API version 2
+12-23 16:54:11.052 I/Camera2ClientBase( 1973): Camera 1: Opened. Client: com.kakario.homecctv (PID 4302, UID 10086)
+12-23 16:54:11.052 I/CameraDeviceClient( 1973): CameraDeviceClient 1: Opened
+12-23 16:54:11.056 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:11.057 E/libc    ( 1599): Access denied finding property "ro.camera.req.fmq.size"
+12-23 16:54:11.057 E/libc    ( 1599): Access denied finding property "ro.camera.res.fmq.size"
+12-23 16:54:11.083 I/org.webrtc.Logging( 4302): Camera2Session: Camera opened.
+12-23 16:54:11.088 W/CameraDeviceClient( 1973): createSurfaceFromGbp: Camera 1 with consumer usage flag: 256: Forcing asynchronous mode for stream
+12-23 16:54:11.088 W/CameraDeviceClient( 1973): createSurfaceFromGbp: Camera 1: Overriding format 0x1 to IMPLEMENTATION_DEFINED
+12-23 16:54:11.089 D/Camera3-Device( 1973): Set real time priority for request queue thread (tid 6515)
+12-23 16:54:11.089 I/org.webrtc.Logging( 4302): Camera2Session: Camera capture session configured.
+12-23 16:54:11.102 I/org.webrtc.Logging( 4302): Camera2Session: Stabilization not available.
+12-23 16:54:11.102 I/org.webrtc.Logging( 4302): Camera2Session: Using continuous video auto-focus.
+12-23 16:54:11.103 I/org.webrtc.Logging( 4302): Camera2Session: Camera device successfully started.
+12-23 16:54:11.103 I/org.webrtc.Logging( 4302): CameraCapturer: Create session done. Switch state: IDLE
+12-23 16:54:11.104 I/org.webrtc.Logging( 4302): SurfaceTextureHelper: Setting listener to org.webrtc.Camera2Session$CaptureSessionCallback$$ExternalSyntheticLambda0@89bd8c9
+12-23 16:54:11.049 W/HwBinder:1599_4( 1599): type=1400 audit(0.0:61): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=1106 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-23 16:54:11.049 W/HwBinder:1599_4( 1599): type=1400 audit(0.0:62): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=1106 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-23 16:54:11.107 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3690496
+12-23 16:54:11.132 W/ActivityThread( 4302): handleWindowVisibility: no activity for token android.os.BinderProxy@adebbce
+12-23 16:54:11.145 D/EGL_emulation( 2194): eglMakeCurrent: 0x723773afce60: ver 3 0 (tinfo 0x723783961a60)
+12-23 16:54:11.149 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3690496
+12-23 16:54:11.161 D/EGL_emulation( 2194): eglMakeCurrent: 0x723773afce60: ver 3 0 (tinfo 0x723783961a60)
+12-23 16:54:11.178 I/keystore( 1759): 1 0
+12-23 16:54:11.183 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-23 16:54:11.183 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-23 16:54:11.192 D/EGL_emulation( 2194): eglMakeCurrent: 0x723773afce60: ver 3 0 (tinfo 0x723783961a60)
+12-23 16:54:11.216 D/EGL_emulation( 2194): eglMakeCurrent: 0x723773afce60: ver 3 0 (tinfo 0x723783961a60)
+12-23 16:54:11.229 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3690496
+12-23 16:54:11.258 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3690496
+12-23 16:54:11.271 D/SurfaceFlinger( 1969): duplicate layer name: changing com.kakario.homecctv/com.kakario.homecctv.MainActivity to com.kakario.homecctv/com.kakario.homecctv.MainActivity#1
+12-23 16:54:11.277 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:11.278 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:11.278 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:11.284 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:11.304 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:11.345 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3690496
+12-23 16:54:11.356 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:54:11.357 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:54:11.559 W/system_server( 2016): Long monitor contention with owner android.anim (2069) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0(com.android.server.wm.WindowSurfacePlacer)(WindowSurfacePlacer.java:117) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 182ms
+12-23 16:54:11.569 I/ActivityManager( 2016): Displayed com.kakario.homecctv/.MainActivity: +317ms (total +407ms)
+12-23 16:54:11.586 I/ActivityManager( 2016): Killing 5175:com.android.cellbroadcastreceiver/u0a36 (adj 906): empty #17
+12-23 16:54:11.586 W/libprocessgroup( 2016): kill(-5175, 9) failed: No such process
+12-23 16:54:11.651 W/SurfaceFlinger( 1969): Attempting to set client state on removed layer: Splash Screen com.kakario.homecctv#0
+12-23 16:54:11.651 W/SurfaceFlinger( 1969): Attempting to destroy on removed layer: Splash Screen com.kakario.homecctv#0
+12-23 16:54:11.651 W/libprocessgroup( 2016): kill(-5175, 9) failed: No such process
+12-23 16:54:11.683 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 3690496
+12-23 16:54:11.687 D/skia    ( 4302): onFlyCompress
+12-23 16:54:11.695 W/libprocessgroup( 2016): kill(-5175, 9) failed: No such process
+12-23 16:54:11.696 I/Zygote  ( 1970): Process 5175 exited due to signal (9)
+12-23 16:54:11.735 W/libprocessgroup( 2016): kill(-5175, 9) failed: No such process
+12-23 16:54:11.735 I/libprocessgroup( 2016): Successfully killed process cgroup uid 10036 pid 5175 in 148ms
+12-23 16:54:11.919 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fa5dcfb)
+12-23 16:54:11.919 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fa5dcfb)
+12-23 16:54:12.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@815c118)
+12-23 16:54:12.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@815c118)
+12-23 16:54:13.135 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 22.
+12-23 16:54:13.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2a8b771)
+12-23 16:54:13.921 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2a8b771)
+12-23 16:54:14.588 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:54:14.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c20b956)
+12-23 16:54:14.921 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c20b956)
+12-23 16:54:15.136 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:15.785 D/skia    ( 4302): onFlyCompress
+12-23 16:54:15.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@eb4dd7)
+12-23 16:54:15.921 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@eb4dd7)
+12-23 16:54:16.186 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:54:16.186 I/Vision  ( 2525): Checking for download completion for 243461 -- ocr
+12-23 16:54:16.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@14059ad)
+12-23 16:54:16.921 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@14059ad)
+12-23 16:54:16.958 W/ChimeraConfigurator( 2525): Error syncing flags: qoq: COMMIT_TIMEOUT
+12-23 16:54:16.958 I/ChmraDebugLogger( 2525): [79] COMMIT_TIMEOUT
+12-23 16:54:16.959 I/ChmraDebugLogger( 2525): [52] null
+12-23 16:54:16.960 W/ChimeraConfigService( 2525): Retry attempt was throttled.
+12-23 16:54:17.136 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:17.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6acf073)
+12-23 16:54:17.921 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6acf073)
+12-23 16:54:18.576 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:54:18.576 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:54:18.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4d79b30)
+12-23 16:54:18.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4d79b30)
+12-23 16:54:19.137 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:19.921 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@835e3a9)
+12-23 16:54:19.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@835e3a9)
+12-23 16:54:20.036 W/metadataservic( 6524): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:20.039 I/ActivityManager( 2016): Start proc 6524:com.google.android.apps.photos:mediametadataservice/u0a66 for service com.google.android.apps.photos/.mediametadataservice.MediaMetadataService
+12-23 16:54:20.051 I/metadataservic( 6524): The ClassLoaderContext is a special shared library.
+12-23 16:54:20.054 W/native  ( 3524): jpeg_io.cc:108 File's first two bytes does not match the sequence �216
+12-23 16:54:20.098 W/FileSource( 6524): offset/length adjusted from 0/576460752303423487 to 0/2063222
+12-23 16:54:20.191 W/FileSource( 6524): offset/length adjusted from 0/576460752303423487 to 0/2063222
+12-23 16:54:20.216 E/oid.apps.photo( 3524): The String#value field is not present on Android versions >= 6.0
+12-23 16:54:20.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a9a1d66)
+12-23 16:54:20.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a9a1d66)
+12-23 16:54:21.138 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:21.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bce4843)
+12-23 16:54:21.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bce4843)
+12-23 16:54:22.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7ab5ec0)
+12-23 16:54:22.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7ab5ec0)
+12-23 16:54:23.138 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:23.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@35607f9)
+12-23 16:54:23.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@35607f9)
+12-23 16:54:24.887 W/DnsTlsSocket( 1980): SSL_connect error 5, errno=111
+12-23 16:54:24.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5a5733e)
+12-23 16:54:24.922 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5a5733e)
+12-23 16:54:25.087 I/metadataservic( 6524): Waiting for a blocking GC ProfileSaver
+12-23 16:54:25.139 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:25.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@83259f)
+12-23 16:54:25.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@83259f)
+12-23 16:54:26.191 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:54:26.192 I/Vision  ( 2525): Exceeded maximum feature download tries for ocr
+12-23 16:54:26.192 W/Vision  ( 2525): Request of optional module download of ocr failed.
+12-23 16:54:26.192 I/Vision  ( 2525): Checking for download completion for 253467 -- ocr
+12-23 16:54:26.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@201854a)
+12-23 16:54:26.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@201854a)
+12-23 16:54:27.139 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:27.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@27e7cbb)
+12-23 16:54:27.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@27e7cbb)
+12-23 16:54:28.922 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d7e45d8)
+12-23 16:54:28.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d7e45d8)
+12-23 16:54:29.139 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:29.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@51bbd31)
+12-23 16:54:29.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@51bbd31)
+12-23 16:54:30.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@55aac16)
+12-23 16:54:30.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@55aac16)
+12-23 16:54:31.140 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:31.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@81c833)
+12-23 16:54:31.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@81c833)
+12-23 16:54:32.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cb3f7f0)
+12-23 16:54:32.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cb3f7f0)
+12-23 16:54:33.140 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:33.835 W/DnsTlsSocket( 1980): SSL_connect error 5, errno=111
+12-23 16:54:33.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1cbe169)
+12-23 16:54:33.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1cbe169)
+12-23 16:54:34.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2b327ee)
+12-23 16:54:34.923 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2b327ee)
+12-23 16:54:35.141 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:35.923 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c86b48f)
+12-23 16:54:35.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c86b48f)
+12-23 16:54:36.198 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:54:36.204 I/Vision  ( 2525): Checking for download completion for 263479 -- ocr
+12-23 16:54:36.204 I/ChimeraConfigurator( 2525): Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-23 16:54:36.443 D/skia    ( 4302): onFlyCompress
+12-23 16:54:36.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7446c6)
+12-23 16:54:36.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@7446c6)
+12-23 16:54:37.142 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:37.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@236a687)
+12-23 16:54:37.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@236a687)
+12-23 16:54:38.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b6c39b4)
+12-23 16:54:38.924 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b6c39b4)
+12-23 16:54:39.143 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:39.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@be199dd)
+12-23 16:54:39.926 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@be199dd)
+12-23 16:54:40.164 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:54:40.164 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:54:40.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9de0952)
+12-23 16:54:40.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9de0952)
+12-23 16:54:41.144 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:41.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1cd2423)
+12-23 16:54:41.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@1cd2423)
+12-23 16:54:42.924 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b6d3d20)
+12-23 16:54:42.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b6d3d20)
+12-23 16:54:43.144 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:43.925 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@ce2f6d9)
+12-23 16:54:43.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@ce2f6d9)
+12-23 16:54:44.925 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@8af689e)
+12-23 16:54:44.926 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@8af689e)
+12-23 16:54:45.144 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:45.925 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cc3df7f)
+12-23 16:54:45.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cc3df7f)
+12-23 16:54:46.041 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:54:46.041 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:46.052 D/HostConnection( 6560): createUnique: call
+12-23 16:54:46.053 D/HostConnection( 6560): HostConnection::get() New Host Connection established 0x7a33b4841640, tid 6560
+12-23 16:54:46.054 D/HostConnection( 6560): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:54:46.054 E/eglCodecCommon( 6560): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:54:46.207 I/ActivityManager( 2016): Killing 4756:com.google.android.apps.maps/u0a52 (adj 906): empty #17
+12-23 16:54:46.208 W/libprocessgroup( 2016): kill(-4756, 9) failed: No such process
+12-23 16:54:46.212 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:54:46.212 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:54:46.212 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:54:46.215 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:54:46.216 I/Vision  ( 2525): Checking for download completion for 273490 -- ocr
+12-23 16:54:46.247 W/libprocessgroup( 2016): kill(-4756, 9) failed: No such process
+12-23 16:54:46.255 I/Zygote  ( 1970): Process 4756 exited due to signal (9)
+12-23 16:54:46.256 D/ConnectivityService( 2016): ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10052] ], android.os.BinderProxy@a41ed76)
+12-23 16:54:46.256 D/ConnectivityService( 2016): ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=19, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10052] ], android.os.BinderProxy@bbba811)
+12-23 16:54:46.256 D/ConnectivityService( 2016): releasing NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Unwanted:  Uid: 10052] ] (release request)
+12-23 16:54:46.290 D/AndroidRuntime( 6570): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:46.292 W/libprocessgroup( 2016): kill(-4756, 9) failed: No such process
+12-23 16:54:46.292 I/libprocessgroup( 2016): Successfully killed process cgroup uid 10052 pid 4756 in 83ms
+12-23 16:54:46.317 W/app_process( 6570): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:46.318 I/app_process( 6570): The ClassLoaderContext is a special shared library.
+12-23 16:54:46.318 I/app_process( 6570): The ClassLoaderContext is a special shared library.
+12-23 16:54:46.329 D/AndroidRuntime( 6570): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:46.336 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:46.925 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4a1b44d)
+12-23 16:54:46.925 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4a1b44d)
+12-23 16:54:47.144 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:47.925 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e576b02)
+12-23 16:54:47.926 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e576b02)
+12-23 16:54:48.353 W/AccessibilityNodeInfoDumper( 6570): Fetch time: 9ms
+12-23 16:54:48.354 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@3b03f77
+12-23 16:54:48.354 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:48.366 D/AndroidRuntime( 6570): Shutting down VM
+12-23 16:54:48.449 D/AndroidRuntime( 6584): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:48.476 W/app_process( 6584): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:48.477 I/app_process( 6584): The ClassLoaderContext is a special shared library.
+12-23 16:54:48.487 D/AndroidRuntime( 6584): Calling main entry com.android.commands.input.Input
+12-23 16:54:48.490 I/Input   ( 6584): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=870.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=265762, downTime=265762, deviceId=0, source=0x1002 }
+12-23 16:54:48.492 I/Input   ( 6584): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=870.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=265762, downTime=265762, deviceId=0, source=0x1002 }
+12-23 16:54:48.493 D/AndroidRuntime( 6584): Shutting down VM
+12-23 16:54:48.516 I/ActivityManager( 2016): START u0 {cmp=com.kakario.homecctv/.EventsActivity} from uid 10086
+12-23 16:54:48.532 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 5853050 , only wrote 5852880
+12-23 16:54:48.546 W/ActivityThread( 4302): handleWindowVisibility: no activity for token android.os.BinderProxy@c8fa0db
+12-23 16:54:48.608 I/keystore( 1759): 1 0
+12-23 16:54:48.611 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-23 16:54:48.611 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-23 16:54:48.667 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:48.669 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:48.670 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:48.693 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:48.728 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:54:48.728 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:54:48.763 I/ActivityManager( 2016): Displayed com.kakario.homecctv/.EventsActivity: +221ms
+12-23 16:54:48.900 I/akario.homecct( 4302): Compiler allocated 4MB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-23 16:54:48.934 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4ea82f1)
+12-23 16:54:48.934 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4ea82f1)
+12-23 16:54:49.145 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 28.
+12-23 16:54:49.776 D/WificondControl( 2016): Scan result ready event
+12-23 16:54:49.928 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3255ed6)
+12-23 16:54:49.929 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3255ed6)
+12-23 16:54:50.481 D/hwcomposer( 1828): hw_composer sent 192 syncs in 60s
+12-23 16:54:50.928 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@952c557)
+12-23 16:54:50.928 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@952c557)
+12-23 16:54:51.023 E/netmgr  ( 1857): Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-23 16:54:51.032 E/netmgr  ( 1857): WifiForwarder unable to open QEMU pipe: Invalid argument
+12-23 16:54:51.146 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 27.
+12-23 16:54:51.599 I/Dialer  ( 3283): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-23 16:54:51.599 I/Dialer  ( 3283): RetryPolicy - discarding deferred status: configuration_state=4
+12-23 16:54:51.600 I/Dialer  ( 3283): VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-23 16:54:51.601 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:54:51.601 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:54:51.603 I/Dialer  ( 3283): VvmTaskReceiver - task received
+12-23 16:54:51.603 I/Dialer  ( 3283): VvmTaskReceiver - TaskExecutor already running
+12-23 16:54:51.603 I/Dialer  ( 3283): Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-23 16:54:51.603 I/Dialer  ( 3283): RetryPolicy - retry #3 for com.android.voicemail.impl.ActivationTask@6b22fd6 queued, executing in 5000
+12-23 16:54:51.603 I/Dialer  ( 3283): VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@6b22fd6 added
+12-23 16:54:51.603 I/Dialer  ( 3283): VvmTaskExecutor - minimal wait time:5000
+12-23 16:54:51.603 I/Dialer  ( 3283): VvmTaskExecutor - sleep for 5000 millis
+12-23 16:54:51.742 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6159010 , only wrote 6006960
+12-23 16:54:51.928 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6d45ff3)
+12-23 16:54:51.928 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6d45ff3)
+12-23 16:54:52.098 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:54:52.928 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@69b14b0)
+12-23 16:54:52.928 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@69b14b0)
+12-23 16:54:53.146 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 30.
+12-23 16:54:53.533 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:54:53.534 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:53.548 D/HostConnection( 6602): createUnique: call
+12-23 16:54:53.548 D/HostConnection( 6602): HostConnection::get() New Host Connection established 0x7d365f841640, tid 6602
+12-23 16:54:53.550 D/HostConnection( 6602): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:54:53.550 E/eglCodecCommon( 6602): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:54:53.652 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:54:53.729 D/AndroidRuntime( 6611): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:53.754 W/app_process( 6611): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:53.755 I/app_process( 6611): The ClassLoaderContext is a special shared library.
+12-23 16:54:53.755 I/app_process( 6611): The ClassLoaderContext is a special shared library.
+12-23 16:54:53.766 D/AndroidRuntime( 6611): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:53.777 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:53.928 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@12004e5)
+12-23 16:54:53.928 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@12004e5)
+12-23 16:54:54.789 W/AccessibilityNodeInfoDumper( 6611): Fetch time: 3ms
+12-23 16:54:54.789 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@fcb084f
+12-23 16:54:54.790 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:54.795 D/AndroidRuntime( 6611): Shutting down VM
+12-23 16:54:54.888 D/AndroidRuntime( 6626): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:54.914 W/app_process( 6626): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:54.915 I/app_process( 6626): The ClassLoaderContext is a special shared library.
+12-23 16:54:54.926 D/AndroidRuntime( 6626): Calling main entry com.android.commands.input.Input
+12-23 16:54:54.928 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fd9da6b)
+12-23 16:54:54.929 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fd9da6b)
+12-23 16:54:54.929 I/Input   ( 6626): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=74.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=272201, downTime=272201, deviceId=0, source=0x1002 }
+12-23 16:54:54.931 I/Input   ( 6626): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=74.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=272201, downTime=272201, deviceId=0, source=0x1002 }
+12-23 16:54:54.932 D/AndroidRuntime( 6626): Shutting down VM
+12-23 16:54:54.977 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6007752 , only wrote 6006960
+12-23 16:54:54.993 I/keystore( 1759): 1 0
+12-23 16:54:55.009 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-23 16:54:55.010 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-23 16:54:55.019 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:55.023 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:55.038 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:55.052 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:55.121 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:54:55.121 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:54:55.164 D/skia    ( 4302): onFlyCompress
+12-23 16:54:55.221 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 28.
+12-23 16:54:55.929 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6e34f8)
+12-23 16:54:55.929 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6e34f8)
+12-23 16:54:56.219 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:54:56.220 I/Vision  ( 2525): Checking for download completion for 283494 -- ocr
+12-23 16:54:56.645 I/Dialer  ( 3283): VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@6b22fd6
+12-23 16:54:56.645 I/Dialer  ( 3283): PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-23 16:54:56.727 I/VoicemailNotifier( 3145): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-23 16:54:56.734 I/Dialer  ( 3283): VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-23 16:54:56.734 I/Dialer  ( 3283): OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-23 16:54:56.740 I/VoicemailNotifier( 3145): receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-23 16:54:56.940 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@667e00e)
+12-23 16:54:56.940 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@667e00e)
+12-23 16:54:56.941 E/storaged( 1766): getDiskStats failed with result NOT_SUPPORTED and size 0
+12-23 16:54:57.029 D/AndroidRuntime( 6640): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:57.054 W/app_process( 6640): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:57.055 I/app_process( 6640): The ClassLoaderContext is a special shared library.
+12-23 16:54:57.056 I/app_process( 6640): The ClassLoaderContext is a special shared library.
+12-23 16:54:57.069 D/AndroidRuntime( 6640): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:57.075 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:57.223 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 1.
+12-23 16:54:57.929 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@dd5d9c5)
+12-23 16:54:57.929 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@dd5d9c5)
+12-23 16:54:58.218 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6316011 , only wrote 6162480
+12-23 16:54:58.231 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:54:58.929 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fc5ef1a)
+12-23 16:54:58.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@fc5ef1a)
+12-23 16:54:59.118 W/AccessibilityNodeInfoDumper( 6640): Fetch time: 3ms
+12-23 16:54:59.119 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@952da2f
+12-23 16:54:59.119 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:54:59.123 D/AndroidRuntime( 6640): Shutting down VM
+12-23 16:54:59.214 D/AndroidRuntime( 6654): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:54:59.225 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 0.
+12-23 16:54:59.240 W/app_process( 6654): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:54:59.240 I/app_process( 6654): The ClassLoaderContext is a special shared library.
+12-23 16:54:59.252 D/AndroidRuntime( 6654): Calling main entry com.android.commands.input.Input
+12-23 16:54:59.256 I/Input   ( 6654): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=996.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=276527, downTime=276527, deviceId=0, source=0x1002 }
+12-23 16:54:59.258 I/Input   ( 6654): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=996.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=276527, downTime=276527, deviceId=0, source=0x1002 }
+12-23 16:54:59.260 D/AndroidRuntime( 6654): Shutting down VM
+12-23 16:54:59.265 I/ActivityManager( 2016): START u0 {cmp=com.kakario.homecctv/.SettingsActivity} from uid 10086
+12-23 16:54:59.269 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6162679 , only wrote 6162480
+12-23 16:54:59.312 W/ActivityThread( 4302): handleWindowVisibility: no activity for token android.os.BinderProxy@4c36d69
+12-23 16:54:59.403 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:59.411 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:59.413 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:54:59.432 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:54:59.558 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:54:59.558 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:54:59.559 I/ActivityManager( 2016): Displayed com.kakario.homecctv/.SettingsActivity: +271ms
+12-23 16:54:59.929 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f792117)
+12-23 16:54:59.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f792117)
+12-23 16:55:00.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9007eed)
+12-23 16:55:00.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9007eed)
+12-23 16:55:01.230 I/org.webrtc.Logging( 4302): CameraStatistics: Camera fps: 0.
+12-23 16:55:01.230 E/org.webrtc.Logging( 4302): CameraStatistics: Camera freezed.
+12-23 16:55:01.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4307122)
+12-23 16:55:01.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4307122)
+12-23 16:55:02.369 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:55:02.370 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:02.383 D/HostConnection( 6666): createUnique: call
+12-23 16:55:02.383 D/HostConnection( 6666): HostConnection::get() New Host Connection established 0x7649ffc41640, tid 6666
+12-23 16:55:02.385 D/HostConnection( 6666): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:55:02.385 E/eglCodecCommon( 6666): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:55:02.480 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6468663 , only wrote 6316560
+12-23 16:55:02.480 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:55:02.552 D/AndroidRuntime( 6675): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:02.577 W/app_process( 6675): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:02.578 I/app_process( 6675): The ClassLoaderContext is a special shared library.
+12-23 16:55:02.579 I/app_process( 6675): The ClassLoaderContext is a special shared library.
+12-23 16:55:02.598 D/AndroidRuntime( 6675): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:55:02.606 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:02.812 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:55:02.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9691c0f)
+12-23 16:55:02.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@9691c0f)
+12-23 16:55:03.619 W/AccessibilityNodeInfoDumper( 6675): Fetch time: 2ms
+12-23 16:55:03.619 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@df31ce9
+12-23 16:55:03.620 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:03.623 D/AndroidRuntime( 6675): Shutting down VM
+12-23 16:55:03.706 D/AndroidRuntime( 6689): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:03.729 W/app_process( 6689): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:03.730 I/app_process( 6689): The ClassLoaderContext is a special shared library.
+12-23 16:55:03.740 D/AndroidRuntime( 6689): Calling main entry com.android.commands.input.Input
+12-23 16:55:03.742 I/Input   ( 6689): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=479.0, y[0]=325.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=281015, downTime=281015, deviceId=0, source=0x1002 }
+12-23 16:55:03.744 I/Input   ( 6689): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=479.0, y[0]=325.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=281015, downTime=281015, deviceId=0, source=0x1002 }
+12-23 16:55:03.744 D/AndroidRuntime( 6689): Shutting down VM
+12-23 16:55:03.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a579ea5)
+12-23 16:55:03.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a579ea5)
+12-23 16:55:04.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@243027a)
+12-23 16:55:04.930 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@243027a)
+12-23 16:55:05.665 E/EmulatedCamera_FakeCamera3( 1599): waitForReadout: Timed out waiting for in-flight queue to shrink
+12-23 16:55:05.665 E/EmulatedCamera_FakeCamera3( 1599): processCaptureRequest: Timeout waiting for previous requests to complete!
+12-23 16:55:05.665 E/CamDevSession@3.2-impl( 1599): processOneCaptureRequest: HAL process_capture_request call failed!
+12-23 16:55:05.665 E/Camera3-Device( 1973): Camera 1: sendRequestsBatch: RequestThread: Unable to submit capture request 1293 to HAL device: Function not implemented (-38)
+12-23 16:55:05.668 W/Camera3-Device( 1973): processCaptureResult: received capture result in error state.
+12-23 16:55:05.670 E/org.webrtc.Logging( 4302): Camera2Session: Error: Camera device has encountered a fatal error.
+12-23 16:55:05.670 I/org.webrtc.Logging( 4302): Camera2Session: Stop internal
+12-23 16:55:05.670 I/org.webrtc.Logging( 4302): SurfaceTextureHelper: stopListening()
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): Session 0: Exception while stopping repeating: 
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): android.hardware.camera2.CameraAccessException: CAMERA_ERROR (3): The camera device has encountered a serious error
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl.checkIfCameraClosedOrInError(CameraDeviceImpl.java:2406)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl.stopRepeating(CameraDeviceImpl.java:1104)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraCaptureSessionImpl.close(CameraCaptureSessionImpl.java:526)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session.stopInternal(Camera2Session.java:380)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session.reportError(Camera2Session.java:401)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session.access$600(Camera2Session.java:35)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at org.webrtc.Camera2Session$CameraStateCallback.onError(Camera2Session.java:114)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.notifyError(CameraDeviceImpl.java:1900)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.lambda$Sm85frAzwGZVMAK-NE_gwckYXVQ(Unknown Source:0)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.hardware.camera2.impl.-$$Lambda$CameraDeviceImpl$CameraDeviceCallbacks$Sm85frAzwGZVMAK-NE_gwckYXVQ.accept(Unknown Source:8)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke(PooledLambdaImpl.java:258)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at com.android.internal.util.function.pooled.PooledLambdaImpl.invoke(PooledLambdaImpl.java:182)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at com.android.internal.util.function.pooled.OmniFunction.run(OmniFunction.java:77)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.os.Handler.handleCallback(Handler.java:873)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.os.Looper.loop(Looper.java:193)
+12-23 16:55:05.671 E/CameraCaptureSession( 4302): 	at android.os.HandlerThread.run(HandlerThread.java:65)
+12-23 16:55:05.672 W/Camera3-Device( 1973): processCaptureResult: received capture result in error state.
+12-23 16:55:05.688 W/CallStack( 1973): update: Failed to unwind callstack.
+12-23 16:55:05.688 E/ProcessCallStack( 1973): getThreadName: Failed to open /proc/self/task/6516/comm
+12-23 16:55:05.688 D/CameraTraces( 1973): Process trace saved. Use dumpsys media.camera to view.
+12-23 16:55:05.688 W/Camera3-OutputStream( 1973): returnBufferCheckedLocked: A frame is dropped for stream 0 due to buffer error.
+12-23 16:55:05.688 E/Camera3-Device( 1973): Camera 1: clearStreamingRequest: Device has encountered a serious error
+12-23 16:55:05.688 I/Camera3-Device( 1973): disconnect: E
+12-23 16:55:05.688 E/Camera3-Device( 1973): Camera 1: disconnect: Shutting down in an error state
+12-23 16:55:05.688 I/CameraLatencyHistogram( 1973): ProcessCaptureRequest latency histogram (1293) samples:
+12-23 16:55:05.688 I/CameraLatencyHistogram( 1973):        40     80    120    160    200    240    280    320    360    inf (max ms)
+12-23 16:55:05.688 I/CameraLatencyHistogram( 1973):      98.99   0.62   0.31   0.00   0.00   0.08   0.00   0.00   0.00   0.00 (%)
+12-23 16:55:05.709 E/Camera3-Stream( 1973): returnBuffer: Stream 0: Returning an unknown buffer.
+12-23 16:55:05.709 E/Camera3-Device( 1973): Can't return buffer to its stream: Invalid argument (-22)
+12-23 16:55:05.710 I/CameraLatencyHistogram( 1973): Stream 0 dequeueBuffer latency histogram (1294) samples:
+12-23 16:55:05.710 I/CameraLatencyHistogram( 1973):         5     10     15     20     25     30     35     40     45    inf (max ms)
+12-23 16:55:05.710 I/CameraLatencyHistogram( 1973):      98.45   0.85   0.54   0.00   0.00   0.00   0.00   0.00   0.00   0.15 (%)
+12-23 16:55:05.710 I/Camera3-Device( 1973): disconnect: X
+12-23 16:55:05.710 I/Camera3-Device( 1973): disconnect: E
+12-23 16:55:05.713 I/CameraService( 1973): disconnect: Disconnected client for camera 1 for PID 4302
+12-23 16:55:05.713 I/org.webrtc.Logging( 4302): Camera2Session: Stop done
+12-23 16:55:05.713 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture
+12-23 16:55:05.713 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture: Nulling session
+12-23 16:55:05.713 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture done
+12-23 16:55:05.714 I/org.webrtc.Logging( 4302): Camera2Session: Camera device closed.
+12-23 16:55:05.714 I/org.webrtc.Logging( 4302): Camera2Session: Stop camera2 session on camera 1
+12-23 16:55:05.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5a56a2b)
+12-23 16:55:05.931 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5a56a2b)
+12-23 16:55:06.221 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:55:06.221 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:55:06.226 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:55:06.227 I/Vision  ( 2525): Checking for download completion for 293501 -- ocr
+12-23 16:55:06.229 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:55:06.229 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:55:06.807 D/AndroidRuntime( 6700): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:06.831 W/app_process( 6700): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:06.832 I/app_process( 6700): The ClassLoaderContext is a special shared library.
+12-23 16:55:06.832 I/app_process( 6700): The ClassLoaderContext is a special shared library.
+12-23 16:55:06.843 D/AndroidRuntime( 6700): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:55:06.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d0e7e07)
+12-23 16:55:06.931 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@d0e7e07)
+12-23 16:55:07.872 W/AccessibilityNodeInfoDumper( 6700): Fetch time: 3ms
+12-23 16:55:06.848 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:07.872 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@bc88021
+12-23 16:55:07.873 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:07.878 D/AndroidRuntime( 6700): Shutting down VM
+12-23 16:55:07.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@50bfd5d)
+12-23 16:55:07.931 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@50bfd5d)
+12-23 16:55:07.958 D/AndroidRuntime( 6714): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:07.982 W/app_process( 6714): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:07.983 I/app_process( 6714): The ClassLoaderContext is a special shared library.
+12-23 16:55:07.993 D/AndroidRuntime( 6714): Calling main entry com.android.commands.input.Input
+12-23 16:55:07.996 I/Input   ( 6714): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=74.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=285268, downTime=285268, deviceId=0, source=0x1002 }
+12-23 16:55:07.997 I/Input   ( 6714): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=74.0, y[0]=147.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=285268, downTime=285268, deviceId=0, source=0x1002 }
+12-23 16:55:07.998 D/AndroidRuntime( 6714): Shutting down VM
+12-23 16:55:08.016 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6316731 , only wrote 6316560
+12-23 16:55:08.039 I/keystore( 1759): 1 0
+12-23 16:55:08.048 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-23 16:55:08.048 W/BroadcastQueue( 2016): Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-23 16:55:08.076 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:08.076 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:08.077 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:08.102 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:55:08.193 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:55:08.194 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:55:08.930 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5700b93)
+12-23 16:55:08.931 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5700b93)
+12-23 16:55:09.937 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@aede7d0)
+12-23 16:55:09.938 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@aede7d0)
+12-23 16:55:10.100 D/AndroidRuntime( 6728): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:10.127 W/app_process( 6728): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:10.127 I/app_process( 6728): The ClassLoaderContext is a special shared library.
+12-23 16:55:10.128 I/app_process( 6728): The ClassLoaderContext is a special shared library.
+12-23 16:55:10.140 D/AndroidRuntime( 6728): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:55:10.146 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:10.932 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@805cdef)
+12-23 16:55:10.932 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@805cdef)
+12-23 16:55:11.241 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6624210 , only wrote 6471360
+12-23 16:55:11.298 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:55:11.758 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:55:11.758 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:55:11.932 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@511b0fc)
+12-23 16:55:11.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@511b0fc)
+12-23 16:55:12.160 W/AccessibilityNodeInfoDumper( 6728): Fetch time: 4ms
+12-23 16:55:12.162 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@ecd43c9
+12-23 16:55:12.162 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:12.168 D/AndroidRuntime( 6728): Shutting down VM
+12-23 16:55:12.252 D/AndroidRuntime( 6742): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:12.276 W/app_process( 6742): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:12.277 I/app_process( 6742): The ClassLoaderContext is a special shared library.
+12-23 16:55:12.288 D/AndroidRuntime( 6742): Calling main entry com.android.commands.input.Input
+12-23 16:55:12.292 I/Input   ( 6742): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1683.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=289563, downTime=289563, deviceId=0, source=0x1002 }
+12-23 16:55:12.293 I/Input   ( 6742): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1683.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=289563, downTime=289563, deviceId=0, source=0x1002 }
+12-23 16:55:12.294 D/AndroidRuntime( 6742): Shutting down VM
+12-23 16:55:12.307 I/ActivityManager( 2016): START u0 {cmp=com.kakario.homecctv/.CameraActivity} from uid 10086
+12-23 16:55:12.314 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6471599 , only wrote 6471360
+12-23 16:55:12.348 W/ActivityThread( 4302): handleWindowVisibility: no activity for token android.os.BinderProxy@5d7744f
+12-23 16:55:12.424 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:12.438 I/chatty  ( 1607): uid=1000(system) allocator@2.0-s identical 1 line
+12-23 16:55:12.443 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:12.458 I/GoogleInputMethod( 2953): onFinishInput() : Dummy InputConnection bound
+12-23 16:55:12.459 I/GoogleInputMethod( 2953): onStartInput() : Dummy InputConnection bound
+12-23 16:55:12.476 D/EGL_emulation( 4302): eglMakeCurrent: 0x72378523dd60: ver 3 0 (tinfo 0x7237852ab280)
+12-23 16:55:12.524 I/ActivityManager( 2016): Displayed com.kakario.homecctv/.CameraActivity: +175ms
+12-23 16:55:12.539 W/SurfaceFlinger( 1969): Attempting to set client state on removed layer: Surface(name=AppWindowToken{146e0e8 token=Token{58b5a0b ActivityRecord{40d45da u0 com.kakario.homecctv/.CameraActivity t7}}})/@0x26c10df - animation-leash#0
+12-23 16:55:12.539 W/SurfaceFlinger( 1969): Attempting to set client state on removed layer: Surface(name=AppWindowToken{e659c91 token=Token{41086b8 ActivityRecord{d9fb51b u0 com.kakario.homecctv/.MainActivity t7}}})/@0x3947eef - animation-leash#0
+12-23 16:55:12.539 W/SurfaceFlinger( 1969): Attempting to destroy on removed layer: Surface(name=AppWindowToken{146e0e8 token=Token{58b5a0b ActivityRecord{40d45da u0 com.kakario.homecctv/.CameraActivity t7}}})/@0x26c10df - animation-leash#0
+12-23 16:55:12.539 W/SurfaceFlinger( 1969): Attempting to destroy on removed layer: Surface(name=AppWindowToken{e659c91 token=Token{41086b8 ActivityRecord{d9fb51b u0 com.kakario.homecctv/.MainActivity t7}}})/@0x3947eef - animation-leash#0
+12-23 16:55:12.695 W/native  ( 3524): jpeg_io.cc:108 File's first two bytes does not match the sequence �216
+12-23 16:55:12.932 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@130482e)
+12-23 16:55:12.932 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@130482e)
+12-23 16:55:13.932 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@920efcf)
+12-23 16:55:13.932 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@920efcf)
+12-23 16:55:14.932 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5315d5c)
+12-23 16:55:14.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@5315d5c)
+12-23 16:55:15.335 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:55:15.335 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:15.348 D/HostConnection( 6758): createUnique: call
+12-23 16:55:15.348 D/HostConnection( 6758): HostConnection::get() New Host Connection established 0x788775c41640, tid 6758
+12-23 16:55:15.350 D/HostConnection( 6758): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:55:15.350 E/eglCodecCommon( 6758): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:55:15.446 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:55:15.525 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6777571 , only wrote 6625440
+12-23 16:55:15.894 E/TaskPersister( 2016): File error accessing recents directory (directory doesn't exist?).
+12-23 16:55:15.932 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@966b9eb)
+12-23 16:55:15.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@966b9eb)
+12-23 16:55:16.231 I/Vision  ( 2525): Requesting optional module download of ocr.
+12-23 16:55:16.231 I/Vision  ( 2525): Checking for download completion for 303506 -- ocr
+12-23 16:55:16.507 W/ChimeraConfigurator( 2525): Error syncing flags: qoq: COMMIT_TIMEOUT
+12-23 16:55:16.507 I/ChmraDebugLogger( 2525): [79] COMMIT_TIMEOUT
+12-23 16:55:16.509 I/ChmraDebugLogger( 2525): [52] null
+12-23 16:55:16.509 W/ChimeraConfigService( 2525): Retry attempt was throttled.
+12-23 16:55:16.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4ed2f06)
+12-23 16:55:16.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4ed2f06)
+12-23 16:55:17.515 D/AndroidRuntime( 6768): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:17.542 W/app_process( 6768): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:17.544 I/app_process( 6768): The ClassLoaderContext is a special shared library.
+12-23 16:55:17.544 I/app_process( 6768): The ClassLoaderContext is a special shared library.
+12-23 16:55:17.556 D/AndroidRuntime( 6768): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:55:17.563 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:17.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@72ccf1d)
+12-23 16:55:17.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@72ccf1d)
+12-23 16:55:18.573 W/AccessibilityNodeInfoDumper( 6768): Fetch time: 3ms
+12-23 16:55:18.574 W/WindowManager( 2016): removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1f509c7
+12-23 16:55:18.574 V/SettingsProvider( 2016): Notifying for 0: content://settings/secure/accessibility_enabled
+12-23 16:55:18.580 D/AndroidRuntime( 6768): Shutting down VM
+12-23 16:55:18.664 D/AndroidRuntime( 6782): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:55:18.685 E/memtrack( 2016): Couldn't load memtrack module
+12-23 16:55:18.685 W/android.os.Debug( 2016): failed to get memory consumption info: -1
+12-23 16:55:18.688 W/app_process( 6782): Unexpected CPU variant for X86 using defaults: x86_64
+12-23 16:55:18.689 I/app_process( 6782): The ClassLoaderContext is a special shared library.
+12-23 16:55:18.700 D/AndroidRuntime( 6782): Calling main entry com.android.commands.input.Input
+12-23 16:55:18.702 I/Input   ( 6782): injectMotionEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1173.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=295975, downTime=295975, deviceId=0, source=0x1002 }
+12-23 16:55:18.704 I/Input   ( 6782): injectMotionEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1173.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=295975, downTime=295975, deviceId=0, source=0x1002 }
+12-23 16:55:18.705 D/AndroidRuntime( 6782): Shutting down VM
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture: No session open
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture done
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: dispose
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture: No session open
+12-23 16:55:18.724 I/org.webrtc.Logging( 4302): CameraCapturer: Stop capture done
+12-23 16:55:18.725 I/org.webrtc.Logging( 4302): SurfaceTextureHelper: dispose()
+12-23 16:55:18.725 I/org.webrtc.Logging( 4302): GlShader: Deleting shader.
+12-23 16:55:18.726 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6625613 , only wrote 6625440
+12-23 16:55:18.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2f4e360)
+12-23 16:55:18.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@2f4e360)
+12-23 16:55:19.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bcc4019)
+12-23 16:55:19.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@bcc4019)
+12-23 16:55:20.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@dd518de)
+12-23 16:55:20.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@dd518de)
+12-23 16:55:21.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b036abf)
+12-23 16:55:21.933 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@b036abf)
+12-23 16:55:21.966 W/audio_hw_generic( 1947): Not supplying enough data to HAL, expected position 6934434 , only wrote 6780960
+12-23 16:55:22.750 E/SurfaceFlinger( 1969): ro.sf.lcd_density must be defined as a build property
+12-23 16:55:22.750 D/gralloc_ranchu( 1607): gralloc_alloc: Creating ashmem region of size 8298496
+12-23 16:55:22.763 D/HostConnection( 6796): createUnique: call
+12-23 16:55:22.763 D/HostConnection( 6796): HostConnection::get() New Host Connection established 0x73cb44441640, tid 6796
+12-23 16:55:22.765 D/HostConnection( 6796): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-23 16:55:22.765 E/eglCodecCommon( 6796): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 16:55:22.855 D/MediaScannerReceiver( 3450): action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /storage/emulated/0/s.png
+12-23 16:55:22.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@215e4ea)
+12-23 16:55:22.934 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@215e4ea)
+12-23 16:55:23.933 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@60df3db)
+12-23 16:55:23.934 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@60df3db)
+12-23 16:55:24.934 I/GnssLocationProvider( 2016): WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a9fbe78)
+12-23 16:55:24.934 I/GnssLocationProvider( 2016): WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@a9fbe78)

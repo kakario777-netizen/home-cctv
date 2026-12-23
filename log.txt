@@ -1,0 +1,40 @@
+storage b'gid=1015,mask=6)\n/mnt/media_rw/0000-0000 on /mnt/runtime/read/0000-0000 type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,mask=18)\n/mnt/media_rw/0000-0000 on /mnt/runtime/write/0000-0000 type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,mask=18)\n'
+install b'Performing Streamed Install\nSuccess\n'
+b'Starting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity }\n'
+tap 보기
+tap 조작
+tap 플래시
+tap 전환
+tap 화질
+tap 야간
+tap 회전
+tap 회전
+tap 회전
+tap 회전
+tap 사진
+tap 녹화
+tap 녹화
+tap 말하기
+tap 소리
+tap 뒤로
+tap 메뉴
+b'Starting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity (has extras) }\n'
+tap 움직임 기록
+tap 뒤로
+tap 설정
+tap 움직임 알림
+tap 뒤로
+tap 이 폰을 카메라로 쓰기
+tap 카메라 끄기
+/sdcard/Movies/HomeCCTV:
+total 2016
+-rw-rw---- 1 root sdcard_rw 2063222 2026-12-23 16:53 CCTV_20261223_165328.mp4
+
+/sdcard/Pictures/HomeCCTV:
+total 32
+-rw-rw---- 1 root sdcard_rw 31629 2026-12-23 16:53 CCTV_20261223_165322.jpg
+
+CRASH FREE
+--------- beginning of main
+--------- beginning of system
+12-23 16:53:48.472 W/cctv    ( 4302): 녹화 끝: 받음 221, 그림 210, 저장 210, 크기 528x960
