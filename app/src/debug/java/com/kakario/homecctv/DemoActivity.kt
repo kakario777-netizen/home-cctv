@@ -17,6 +17,7 @@ class DemoActivity : Activity() {
             Prefs.cameraName = "거실"
             Rtdb.put("cameras/old1", JSONObject().put("name", "현관").put("lastSeen", 1))
         }
+        Rtc.noAudio = intent.getBooleanExtra("noaudio", false)
         val m = intent.getIntExtra("motion", -1)
         if (m >= 0) Rtdb.patch("settings/${Prefs.cameraId}", JSONObject().put("motion", m))
         CameraService.start(this)

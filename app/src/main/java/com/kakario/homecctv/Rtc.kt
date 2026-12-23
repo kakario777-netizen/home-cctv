@@ -12,6 +12,8 @@ object Rtc {
     lateinit var egl: EglBase
     lateinit var factory: PeerConnectionFactory
     private var ready = false
+    /** 자동 점검용: 소리 없이 연결 */
+    var noAudio = false
 
     @Synchronized
     fun init(ctx: Context) {

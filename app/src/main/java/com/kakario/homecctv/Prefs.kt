@@ -61,8 +61,9 @@ object Prefs {
         get() = p().getBoolean("cam_running", false)
         set(v) = p().edit().putBoolean("cam_running", v).apply()
 
+    /** 여러 작업이 동시에 처음 부르면 번호가 두 개 생겨 한 폰이 두 대로 보이므로 잠근다 */
     val cameraId: String
-        get() {
+        @Synchronized get() {
             var id = p().getString("cam_id", null)
             if (id == null) {
                 id = UUID.randomUUID().toString().replace("-", "").take(16)

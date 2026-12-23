@@ -294,8 +294,10 @@ class ViewerActivity : Activity() {
             val mic = Rtc.factory.createAudioTrack("view_mic", ms)
             micSource = ms; micTrack = mic
             mic.setEnabled(talking && hasMic())
-            val audio = conn.addTransceiver(mic, RtpTransceiver.RtpTransceiverInit(RtpTransceiver.RtpTransceiverDirection.SEND_RECV))
-            remoteAudio = audio.receiver.track() as? AudioTrack
+            if (!Rtc.noAudio) {
+                val audio = conn.addTransceiver(mic, RtpTransceiver.RtpTransceiverInit(RtpTransceiver.RtpTransceiverDirection.SEND_RECV))
+                remoteAudio = audio.receiver.track() as? AudioTrack
+            }
             runOnUiThread { if (!closed && gen == my) applyAudio() }
 
             Rtc.setLocal(conn, Rtc.createOffer(conn))

@@ -29,7 +29,13 @@ say('install',sh(['install','-r','-g','app-debug.apk'] if api>=23 else ['install
 def start(*x): say(sh(['shell','am','start','-f','0x10008000','-n',f'{P}/.DemoActivity',*x])[-200:])
 sh(['shell','am','start','-n',f'{P}/.MainActivity']); time.sleep(8); shot('login')
 sh(['shell','am','force-stop',P])
-start(); time.sleep(20); shot('list')
+NA=[]
+if api<21:
+    start(); time.sleep(20); tap('보기'); time.sleep(12); shot('audio_try')
+    d=[l for l in sh(['logcat','-d']).decode('utf8','ignore').splitlines() if 'DEBUG' in l or 'libc' in l or ' rtc' in l or 'E/rtc' in l]
+    say('AUDIO RUN','\n'.join(d[:45])); NA=['--ez','noaudio','true']
+    sh(['shell','am','force-stop',P]); sh(['logcat','-c']); sh(['shell','pm','clear',P])
+start(*NA); time.sleep(20); shot('list')
 tap('보기'); time.sleep(12); shot('view')
 tap('조작'); time.sleep(1); shot('tools')
 tap('플래시'); time.sleep(2); tap('전환'); time.sleep(5); shot('flip')
@@ -40,7 +46,7 @@ tap('녹화'); time.sleep(8); shot('rec'); tap('녹화'); time.sleep(4)
 tap('말하기'); time.sleep(1); tap('소리'); time.sleep(1); shot('talk')
 tap('뒤로'); time.sleep(4); shot('list2')
 tap('메뉴'); time.sleep(2); shot('menu'); sh(['shell','input','keyevent','4']); time.sleep(1)
-start('--ei','motion','3'); time.sleep(35); shot('motion')
+start('--ei','motion','3',*NA); time.sleep(35); shot('motion')
 tap('움직임 기록'); time.sleep(5); shot('events'); tap('뒤로'); time.sleep(2)
 tap('설정'); time.sleep(3); shot('settings'); tap('움직임 알림'); time.sleep(3); tap('뒤로'); time.sleep(2)
 tap('이 폰을 카메라로 쓰기'); time.sleep(3); shot('camera'); tap('카메라 끄기'); time.sleep(3); shot('camera_off')
