@@ -31,11 +31,16 @@ class Recorder(private val file: File, private val done: (Boolean) -> Unit) {
     private var failed = false
     @Volatile private var stopping = false
 
+    private var got = 0
+    private var drawn = 0
+    private fun log(m: String, e: Throwable? = null) { if (BuildConfig.DEBUG) android.util.Log.w("cctv", m, e) }
+
     fun onFrame(f: VideoFrame) {
+        got++
         if (stopping || queued.get() > 3) return
         f.retain()
         queued.incrementAndGet()
-        if (!h.post { try { draw(f) } catch (_: Throwable) { failed = true } finally { f.release(); queued.decrementAndGet() } }) {
+        if (!h.post { try { draw(f) } catch (e: Throwable) { failed = true; log("그리기 실패", e) } finally { f.release(); queued.decrementAndGet() } }) {
             f.release(); queued.decrementAndGet()
         }
     }
@@ -45,6 +50,7 @@ class Recorder(private val file: File, private val done: (Boolean) -> Unit) {
         if (codec == null) open(f.rotatedWidth, f.rotatedHeight)
         frames.drawFrame(f, drawer, null, 0, 0, w, ht)
         egl!!.swapBuffers()
+        drawn++
         drain(false)
     }
 
@@ -107,6 +113,7 @@ class Recorder(private val file: File, private val done: (Boolean) -> Unit) {
             try { codec?.release() } catch (_: Throwable) {}
             try { frames.release(); if (egl != null) drawer.release() } catch (_: Throwable) {}
             try { egl?.release() } catch (_: Throwable) {}
+            log("녹화 끝: 받음 $got, 그림 $drawn, 저장 $written, 크기 ${w}x$ht")
             done(ok)
             thread.quit()
         }

@@ -63,7 +63,7 @@ class CameraActivity : Activity() {
 
     private fun refresh() {
         val on = CameraService.running
-        statusView.text = CameraService.status
+        if (statusView.text.toString() != CameraService.status) statusView.text = CameraService.status
         if (shown == on) return
         shown = on
         iconView.background = round(if (on) C.on else C.off, 64)
