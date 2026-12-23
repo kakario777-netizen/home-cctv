@@ -10,11 +10,11 @@ import android.util.Base64
 import org.webrtc.VideoFrame
 import java.io.ByteArrayOutputStream
 
-/** 카메라 한 장면을 목록용 작은 사진(가로 320 안팎 JPEG)으로 만든다. */
+/** 영상 한 장면을 JPEG 사진으로 */
 object Thumb {
-    fun toBase64Jpeg(frame: VideoFrame, maxW: Int = 320): String {
+    fun jpeg(frame: VideoFrame, maxW: Int, quality: Int = 70): ByteArray {
         val i420 = frame.buffer.toI420()
-        val jpeg: ByteArray
+        val raw: ByteArray
         try {
             val w = i420.width
             val h = i420.height
@@ -38,21 +38,20 @@ object Thumb {
                 }
             }
             val out = ByteArrayOutputStream()
-            YuvImage(nv21, ImageFormat.NV21, ow, oh, null).compressToJpeg(Rect(0, 0, ow, oh), 70, out)
-            jpeg = out.toByteArray()
+            YuvImage(nv21, ImageFormat.NV21, ow, oh, null).compressToJpeg(Rect(0, 0, ow, oh), quality, out)
+            raw = out.toByteArray()
         } finally {
             i420.release()
         }
-        val rot = frame.rotation
-        val bytes = if (rot % 360 == 0) jpeg else {
-            val bmp = BitmapFactory.decodeByteArray(jpeg, 0, jpeg.size)
-            val rotated = Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, Matrix().apply { postRotate(rot.toFloat()) }, true)
-            val out = ByteArrayOutputStream()
-            rotated.compress(Bitmap.CompressFormat.JPEG, 70, out)
-            out.toByteArray()
-        }
-        return Base64.encodeToString(bytes, Base64.NO_WRAP)
+        if (frame.rotation % 360 == 0) return raw
+        val bmp = BitmapFactory.decodeByteArray(raw, 0, raw.size)
+        val turned = Bitmap.createBitmap(bmp, 0, 0, bmp.width, bmp.height, Matrix().apply { postRotate(frame.rotation.toFloat()) }, true)
+        val out = ByteArrayOutputStream()
+        turned.compress(Bitmap.CompressFormat.JPEG, quality, out)
+        return out.toByteArray()
     }
+
+    fun encode(b: ByteArray): String = Base64.encodeToString(b, Base64.NO_WRAP)
 
     fun decode(b64: String): Bitmap? = try {
         val b = Base64.decode(b64, Base64.NO_WRAP)

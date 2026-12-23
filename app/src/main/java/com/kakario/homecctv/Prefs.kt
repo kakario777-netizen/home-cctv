@@ -42,6 +42,21 @@ object Prefs {
     var viewerMuted: Boolean
         get() = p().getBoolean("viewer_muted", false)
         set(v) = p().edit().putBoolean("viewer_muted", v).apply()
+    var nameDirty: Boolean
+        get() = p().getBoolean("name_dirty", false)
+        set(v) = p().edit().putBoolean("name_dirty", v).apply()
+    var frontCamera: Boolean
+        get() = p().getBoolean("front", false)
+        set(v) = p().edit().putBoolean("front", v).apply()
+    var resolution: Int
+        get() = p().getInt("res", 720)
+        set(v) = p().edit().putInt("res", v).apply()
+    var alerts: Boolean
+        get() = p().getBoolean("alerts", false)
+        set(v) = p().edit().putBoolean("alerts", v).apply()
+    var lastAlert: Long
+        get() = p().getLong("last_alert", 0)
+        set(v) = p().edit().putLong("last_alert", v).apply()
     var cameraRunning: Boolean
         get() = p().getBoolean("cam_running", false)
         set(v) = p().edit().putBoolean("cam_running", v).apply()

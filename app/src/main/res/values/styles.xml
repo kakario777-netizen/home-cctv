@@ -1,0 +1,11 @@
+<resources>
+    <color name="launcher_bg">#1A212E</color>
+    <style name="AppTheme" parent="@android:style/Theme.Holo.Light.NoActionBar">
+        <item name="android:windowBackground">@color/page</item>
+    </style>
+    <style name="DarkTheme" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <color name="page">#F4F5F7</color>
+    <color name="accent">#1F6FEB</color>
+</resources>
