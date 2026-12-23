@@ -1,0 +1,37 @@
+storage b'lrw-r--r-- 1 root root 21 2024-07-11 18:27 /sdcard -> /storage/self/primary\n'
+install b'Performing Streamed Install\nSuccess\n'
+b'Starting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity }\n'
+tap 보기
+tap 조작
+tap 플래시
+tap 전환
+tap 화질
+tap 야간
+tap 회전
+tap 회전
+tap 회전
+tap 회전
+tap 사진
+tap 녹화
+tap 녹화
+tap 말하기
+tap 소리
+tap 뒤로
+tap 메뉴
+b'Starting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity (has extras) }\n'
+tap 움직임 기록
+tap 뒤로
+tap 설정
+tap 움직임 알림
+tap 뒤로
+tap 이 폰을 카메라로 쓰기
+tap 카메라 끄기
+/sdcard/Movies/HomeCCTV:
+total 232
+-rwxrwx--- 1 u0_a173 media_rw 232029 2026-12-23 16:12 CCTV_20261223_161211.mp4
+
+/sdcard/Pictures/HomeCCTV:
+total 16
+-rwxrwx--- 1 u0_a173 media_rw 10190 2026-12-23 16:12 CCTV_20261223_161206.jpg
+
+CRASH FREE
