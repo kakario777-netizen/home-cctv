@@ -42,7 +42,7 @@ class Motion(private val level: Int, private val onMotion: (ByteArray) -> Unit) 
         val mean = sum / a.size
         var n = 0
         for (i in a.indices) if (Math.abs(b[i] - a[i] - mean) > cellDiff) n++
-        return if (n > a.size * 85 / 100) 0 else n
+        return n
     }
 
     private fun grid(frame: VideoFrame): IntArray {
