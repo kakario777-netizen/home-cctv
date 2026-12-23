@@ -1,0 +1,1500 @@
+12-23 16:52:14.200 D/dalvikvm( 2911): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:14.230 E/memtrack( 2911): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:14.230 E/android.os.Debug( 2911): failed to load memtrack module: -2
+12-23 16:52:14.250 D/AndroidRuntime( 2911): Calling main entry com.android.commands.input.Input
+12-23 16:52:14.250 I/Input   ( 2911): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=117171, downTime=117171, deviceId=0, source=0x1002 }
+12-23 16:52:14.260 I/Input   ( 2911): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=117171, downTime=117171, deviceId=0, source=0x1002 }
+12-23 16:52:14.260 D/AndroidRuntime( 2911): Shutting down VM
+12-23 16:52:14.260 D/dalvikvm( 2911): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+1ms, total 1ms
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:14.260 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:14.260 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:14.260 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:14.260 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : Reporting frame resolution changed to 640x480 with rotation 180
+12-23 16:52:14.260 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 640x480, requested surface size: 300x480, old surface size: 400x640
+12-23 16:52:14.280 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : onMeasure(). New size: 1080x1728
+12-23 16:52:14.300 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 300x480
+12-23 16:52:14.300 I/org.webrtc.Logging( 2592): EglRenderer: setLayoutAspectRatio: 0.625
+12-23 16:52:14.300 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 640x480, requested surface size: 300x480, old surface size: 300x480
+12-23 16:52:14.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:52:16.490 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:52:16.490 D/        ( 2926): HostConnection::get() New Host Connection established 0xb8be2130, tid 2926
+12-23 16:52:16.790 D/AndroidRuntime( 2931): 
+12-23 16:52:16.790 D/AndroidRuntime( 2931): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:16.790 W/linker  ( 2931): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:16.800 D/AndroidRuntime( 2931): CheckJNI is ON
+12-23 16:52:16.800 D/dalvikvm( 2931): Trying to load lib libjavacore.so 0x0
+12-23 16:52:16.800 D/dalvikvm( 2931): Added shared lib libjavacore.so 0x0
+12-23 16:52:16.800 D/dalvikvm( 2931): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:16.800 D/dalvikvm( 2931): Added shared lib libnativehelper.so 0x0
+12-23 16:52:16.800 D/dalvikvm( 2931): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:16.800 D/dalvikvm( 2931): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:16.840 E/memtrack( 2931): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:16.840 E/android.os.Debug( 2931): failed to load memtrack module: -2
+12-23 16:52:16.860 D/AndroidRuntime( 2931): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:16.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:52:17.100 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4000 ms. Frames received: 84. Dropped: 0. Rendered: 84. Render fps: 21.0. Average render time: 4967 us. Average swapBuffer time: 3389 us.
+12-23 16:52:17.920 I/AccessibilityNodeInfoDumper( 2931): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:17.960 W/AccessibilityNodeInfoDumper( 2931): Fetch time: 59ms
+12-23 16:52:17.960 D/AndroidRuntime( 2931): Shutting down VM
+12-23 16:52:17.960 D/dalvikvm( 2931): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 2ms
+12-23 16:52:18.210 D/AndroidRuntime( 2945): 
+12-23 16:52:18.210 D/AndroidRuntime( 2945): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:18.210 W/linker  ( 2945): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:18.210 D/AndroidRuntime( 2945): CheckJNI is ON
+12-23 16:52:18.210 D/dalvikvm( 2945): Trying to load lib libjavacore.so 0x0
+12-23 16:52:18.210 D/dalvikvm( 2945): Added shared lib libjavacore.so 0x0
+12-23 16:52:18.220 D/dalvikvm( 2945): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:18.220 D/dalvikvm( 2945): Added shared lib libnativehelper.so 0x0
+12-23 16:52:18.220 D/dalvikvm( 2945): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:18.230 D/dalvikvm( 2945): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:18.260 E/memtrack( 2945): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:18.260 E/android.os.Debug( 2945): failed to load memtrack module: -2
+12-23 16:52:18.280 D/AndroidRuntime( 2945): Calling main entry com.android.commands.input.Input
+12-23 16:52:18.280 I/Input   ( 2945): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=121207, downTime=121207, deviceId=0, source=0x1002 }
+12-23 16:52:18.280 I/Input   ( 2945): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=121207, downTime=121207, deviceId=0, source=0x1002 }
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:18.290 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:18.290 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:18.290 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:18.290 D/AndroidRuntime( 2945): Shutting down VM
+12-23 16:52:18.290 D/dalvikvm( 2945): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:18.290 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : Reporting frame resolution changed to 640x480 with rotation 270
+12-23 16:52:18.290 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 480x640, requested surface size: 400x640, old surface size: 300x480
+12-23 16:52:18.310 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : onMeasure(). New size: 1080x1728
+12-23 16:52:18.340 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 400x640
+12-23 16:52:18.340 I/org.webrtc.Logging( 2592): EglRenderer: setLayoutAspectRatio: 0.625
+12-23 16:52:18.340 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 480x640, requested surface size: 400x640, old surface size: 400x640
+12-23 16:52:18.530 D/AndroidRuntime( 2959): 
+12-23 16:52:18.530 D/AndroidRuntime( 2959): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:18.530 W/linker  ( 2959): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:18.540 D/AndroidRuntime( 2959): CheckJNI is ON
+12-23 16:52:18.540 D/dalvikvm( 2959): Trying to load lib libjavacore.so 0x0
+12-23 16:52:18.540 D/dalvikvm( 2959): Added shared lib libjavacore.so 0x0
+12-23 16:52:18.540 D/dalvikvm( 2959): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:18.540 D/dalvikvm( 2959): Added shared lib libnativehelper.so 0x0
+12-23 16:52:18.540 D/dalvikvm( 2959): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:18.550 D/dalvikvm( 2959): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:18.580 E/memtrack( 2959): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:18.580 E/android.os.Debug( 2959): failed to load memtrack module: -2
+12-23 16:52:18.590 D/AndroidRuntime( 2959): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:18.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:52:19.640 I/AccessibilityNodeInfoDumper( 2959): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:19.650 W/AccessibilityNodeInfoDumper( 2959): Fetch time: 30ms
+12-23 16:52:19.660 D/AndroidRuntime( 2959): Shutting down VM
+12-23 16:52:19.660 D/dalvikvm( 2959): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 0ms
+12-23 16:52:19.900 D/AndroidRuntime( 2973): 
+12-23 16:52:19.900 D/AndroidRuntime( 2973): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:19.900 W/linker  ( 2973): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:19.900 D/AndroidRuntime( 2973): CheckJNI is ON
+12-23 16:52:19.900 D/dalvikvm( 2973): Trying to load lib libjavacore.so 0x0
+12-23 16:52:19.900 D/dalvikvm( 2973): Added shared lib libjavacore.so 0x0
+12-23 16:52:19.900 D/dalvikvm( 2973): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:19.900 D/dalvikvm( 2973): Added shared lib libnativehelper.so 0x0
+12-23 16:52:19.900 D/dalvikvm( 2973): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:19.920 D/dalvikvm( 2973): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:19.950 E/memtrack( 2973): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:19.950 E/android.os.Debug( 2973): failed to load memtrack module: -2
+12-23 16:52:19.960 D/AndroidRuntime( 2973): Calling main entry com.android.commands.input.Input
+12-23 16:52:19.960 I/Input   ( 2973): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=122882, downTime=122882, deviceId=0, source=0x1002 }
+12-23 16:52:19.960 I/Input   ( 2973): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=122882, downTime=122882, deviceId=0, source=0x1002 }
+12-23 16:52:19.960 D/AndroidRuntime( 2973): Shutting down VM
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:19.960 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:19.960 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:19.960 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:19.960 D/dalvikvm( 2973): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+1ms, total 1ms
+12-23 16:52:19.980 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : Reporting frame resolution changed to 640x480 with rotation 0
+12-23 16:52:19.980 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 640x480, requested surface size: 300x480, old surface size: 400x640
+12-23 16:52:19.990 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : onMeasure(). New size: 1080x1728
+12-23 16:52:20.020 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 300x480
+12-23 16:52:20.020 I/org.webrtc.Logging( 2592): EglRenderer: setLayoutAspectRatio: 0.625
+12-23 16:52:20.020 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 640x480, requested surface size: 300x480, old surface size: 300x480
+12-23 16:52:20.200 D/AndroidRuntime( 2986): 
+12-23 16:52:20.200 D/AndroidRuntime( 2986): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:20.200 W/linker  ( 2986): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:20.200 D/AndroidRuntime( 2986): CheckJNI is ON
+12-23 16:52:20.200 D/dalvikvm( 2986): Trying to load lib libjavacore.so 0x0
+12-23 16:52:20.200 D/dalvikvm( 2986): Added shared lib libjavacore.so 0x0
+12-23 16:52:20.210 D/dalvikvm( 2986): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:20.210 D/dalvikvm( 2986): Added shared lib libnativehelper.so 0x0
+12-23 16:52:20.210 D/dalvikvm( 2986): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:20.220 D/dalvikvm( 2986): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:20.250 E/memtrack( 2986): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:20.250 E/android.os.Debug( 2986): failed to load memtrack module: -2
+12-23 16:52:20.260 D/AndroidRuntime( 2986): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:20.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:52:21.100 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4000 ms. Frames received: 82. Dropped: 0. Rendered: 82. Render fps: 20.5. Average render time: 5682 us. Average swapBuffer time: 3756 us.
+12-23 16:52:21.310 I/AccessibilityNodeInfoDumper( 2986): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:21.320 W/AccessibilityNodeInfoDumper( 2986): Fetch time: 32ms
+12-23 16:52:21.320 D/AndroidRuntime( 2986): Shutting down VM
+12-23 16:52:21.320 D/dalvikvm( 2986): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 1ms
+12-23 16:52:21.560 D/AndroidRuntime( 3000): 
+12-23 16:52:21.560 D/AndroidRuntime( 3000): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:21.560 W/linker  ( 3000): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:21.560 D/AndroidRuntime( 3000): CheckJNI is ON
+12-23 16:52:21.560 D/dalvikvm( 3000): Trying to load lib libjavacore.so 0x0
+12-23 16:52:21.570 D/dalvikvm( 3000): Added shared lib libjavacore.so 0x0
+12-23 16:52:21.570 D/dalvikvm( 3000): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:21.570 D/dalvikvm( 3000): Added shared lib libnativehelper.so 0x0
+12-23 16:52:21.570 D/dalvikvm( 3000): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:21.580 D/dalvikvm( 3000): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:21.620 E/memtrack( 3000): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:21.620 E/android.os.Debug( 3000): failed to load memtrack module: -2
+12-23 16:52:21.630 D/AndroidRuntime( 3000): Calling main entry com.android.commands.input.Input
+12-23 16:52:21.640 I/Input   ( 3000): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=124560, downTime=124560, deviceId=0, source=0x1002 }
+12-23 16:52:21.640 I/Input   ( 3000): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=690.0, y[0]=1540.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=124560, downTime=124560, deviceId=0, source=0x1002 }
+12-23 16:52:21.640 D/AndroidRuntime( 3000): Shutting down VM
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:21.640 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:21.640 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:21.640 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:21.640 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : Reporting frame resolution changed to 640x480 with rotation 90
+12-23 16:52:21.640 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 480x640, requested surface size: 400x640, old surface size: 300x480
+12-23 16:52:21.640 D/dalvikvm( 3000): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:21.640 I/AndroidRuntime( 3000): NOTE: attach of thread 'Binder_2' failed
+12-23 16:52:21.640 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : onMeasure(). New size: 1080x1728
+12-23 16:52:21.660 I/org.webrtc.Logging( 2592): SurfaceEglRenderer: : surfaceChanged: format: 4 size: 400x640
+12-23 16:52:21.660 I/org.webrtc.Logging( 2592): EglRenderer: setLayoutAspectRatio: 0.625
+12-23 16:52:21.660 I/org.webrtc.Logging( 2592): SurfaceViewRenderer: : updateSurfaceSize. Layout size: 1080x1728, frame size: 480x640, requested surface size: 400x640, old surface size: 400x640
+12-23 16:52:21.880 D/AndroidRuntime( 3014): 
+12-23 16:52:21.880 D/AndroidRuntime( 3014): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:21.880 W/linker  ( 3014): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:21.880 D/AndroidRuntime( 3014): CheckJNI is ON
+12-23 16:52:21.880 D/dalvikvm( 3014): Trying to load lib libjavacore.so 0x0
+12-23 16:52:21.880 D/dalvikvm( 3014): Added shared lib libjavacore.so 0x0
+12-23 16:52:21.880 D/dalvikvm( 3014): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:21.880 D/dalvikvm( 3014): Added shared lib libnativehelper.so 0x0
+12-23 16:52:21.880 D/dalvikvm( 3014): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:21.890 D/dalvikvm( 3014): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:21.930 E/memtrack( 3014): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:21.930 E/android.os.Debug( 3014): failed to load memtrack module: -2
+12-23 16:52:21.950 D/AndroidRuntime( 3014): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:22.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:52:22.980 I/AccessibilityNodeInfoDumper( 3014): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:23.000 W/AccessibilityNodeInfoDumper( 3014): Fetch time: 34ms
+12-23 16:52:23.010 D/AndroidRuntime( 3014): Shutting down VM
+12-23 16:52:23.010 D/dalvikvm( 3014): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 0ms
+12-23 16:52:23.250 D/AndroidRuntime( 3028): 
+12-23 16:52:23.250 D/AndroidRuntime( 3028): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:23.250 W/linker  ( 3028): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:23.250 D/AndroidRuntime( 3028): CheckJNI is ON
+12-23 16:52:23.250 D/dalvikvm( 3028): Trying to load lib libjavacore.so 0x0
+12-23 16:52:23.250 D/dalvikvm( 3028): Added shared lib libjavacore.so 0x0
+12-23 16:52:23.260 D/dalvikvm( 3028): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:23.260 D/dalvikvm( 3028): Added shared lib libnativehelper.so 0x0
+12-23 16:52:23.260 D/dalvikvm( 3028): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:23.270 D/dalvikvm( 3028): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:23.300 E/memtrack( 3028): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:23.300 E/android.os.Debug( 3028): failed to load memtrack module: -2
+12-23 16:52:23.310 D/AndroidRuntime( 3028): Calling main entry com.android.commands.input.Input
+12-23 16:52:23.310 I/Input   ( 3028): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=539.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=126235, downTime=126235, deviceId=0, source=0x1002 }
+12-23 16:52:23.310 I/Input   ( 3028): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=539.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=126235, downTime=126235, deviceId=0, source=0x1002 }
+12-23 16:52:23.310 D/AndroidRuntime( 3028): Shutting down VM
+12-23 16:52:23.310 I/AndroidRuntime( 3028): NOTE: attach of thread 'Binder_2' failed
+12-23 16:52:23.310 D/dalvikvm( 3028): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:23.310 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.310 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.310 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.310 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.310 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.310 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:23.320 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:23.320 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:23.320 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:23.360 D/dalvikvm( 2592): GC_FOR_ALLOC freed 947K, 22% free 7826K/9948K, paused 4ms, total 4ms
+12-23 16:52:23.360 I/dalvikvm-heap( 2592): Grow heap (frag case) to 8.262MB for 460812-byte allocation
+12-23 16:52:23.360 D/dalvikvm( 2592): GC_FOR_ALLOC freed 73K, 22% free 8203K/10400K, paused 3ms, total 3ms
+12-23 16:52:23.420 D/skia    ( 2592): onFlyCompress
+12-23 16:52:23.430 D/dalvikvm( 2592): GC_FOR_ALLOC freed 128K, 22% free 8164K/10400K, paused 3ms, total 3ms
+12-23 16:52:23.430 I/dalvikvm-heap( 2592): Grow heap (frag case) to 9.325MB for 1228812-byte allocation
+12-23 16:52:23.430 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 20% free 9364K/11604K, paused 3ms, total 3ms
+12-23 16:52:23.440 D/dalvikvm( 2592): GC_FOR_ALLOC freed 481K, 24% free 8883K/11604K, paused 2ms, total 2ms
+12-23 16:52:23.440 I/dalvikvm-heap( 2592): Grow heap (frag case) to 10.027MB for 1228812-byte allocation
+12-23 16:52:23.440 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 22% free 10083K/12808K, paused 3ms, total 3ms
+12-23 16:52:23.470 D/dalvikvm( 1562): GC_EXPLICIT freed 513K, 31% free 9724K/14040K, paused 0ms+1ms, total 8ms
+12-23 16:52:23.470 W/JavaBinder( 1562): BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: android.media.AudioService$SetModeDeathHandler
+12-23 16:52:23.540 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 102400
+12-23 16:52:23.590 D/Documents( 2565): Updating roots due to change at content://com.android.providers.media.documents/root
+12-23 16:52:23.600 D/Documents( 2565): Used cached roots for com.android.providers.downloads.documents
+12-23 16:52:23.600 D/Documents( 2565): Used cached roots for com.android.externalstorage.documents
+12-23 16:52:23.600 D/Documents( 2565): Loading roots for com.android.providers.media.documents
+12-23 16:52:23.610 D/Documents( 2565): Update found 6 roots in 16ms
+12-23 16:52:24.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:25.100 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4000 ms. Frames received: 81. Dropped: 0. Rendered: 81. Render fps: 20.2. Average render time: 7789 us. Average swapBuffer time: 4623 us.
+12-23 16:52:26.550 D/AndroidRuntime( 3045): 
+12-23 16:52:26.550 D/AndroidRuntime( 3045): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:26.550 W/linker  ( 3045): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:26.560 D/AndroidRuntime( 3045): CheckJNI is ON
+12-23 16:52:26.560 D/dalvikvm( 3045): Trying to load lib libjavacore.so 0x0
+12-23 16:52:26.560 D/dalvikvm( 3045): Added shared lib libjavacore.so 0x0
+12-23 16:52:26.560 D/dalvikvm( 3045): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:26.560 D/dalvikvm( 3045): Added shared lib libnativehelper.so 0x0
+12-23 16:52:26.560 D/dalvikvm( 3045): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:26.580 D/dalvikvm( 3045): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:26.610 E/memtrack( 3045): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:26.610 E/android.os.Debug( 3045): failed to load memtrack module: -2
+12-23 16:52:26.620 D/AndroidRuntime( 3045): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:26.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:27.660 I/AccessibilityNodeInfoDumper( 3045): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:27.690 W/AccessibilityNodeInfoDumper( 3045): Fetch time: 39ms
+12-23 16:52:27.690 D/AndroidRuntime( 3045): Shutting down VM
+12-23 16:52:27.690 D/dalvikvm( 3045): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 0ms
+12-23 16:52:27.930 D/AndroidRuntime( 3059): 
+12-23 16:52:27.930 D/AndroidRuntime( 3059): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:27.930 W/linker  ( 3059): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:27.930 D/AndroidRuntime( 3059): CheckJNI is ON
+12-23 16:52:27.930 D/dalvikvm( 3059): Trying to load lib libjavacore.so 0x0
+12-23 16:52:27.930 D/dalvikvm( 3059): Added shared lib libjavacore.so 0x0
+12-23 16:52:27.930 D/dalvikvm( 3059): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:27.930 D/dalvikvm( 3059): Added shared lib libnativehelper.so 0x0
+12-23 16:52:27.930 D/dalvikvm( 3059): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:27.940 D/dalvikvm( 3059): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:27.970 E/memtrack( 3059): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:27.970 E/android.os.Debug( 3059): failed to load memtrack module: -2
+12-23 16:52:27.990 D/AndroidRuntime( 3059): Calling main entry com.android.commands.input.Input
+12-23 16:52:27.990 I/Input   ( 3059): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=130912, downTime=130912, deviceId=0, source=0x1002 }
+12-23 16:52:28.000 I/Input   ( 3059): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=130912, downTime=130912, deviceId=0, source=0x1002 }
+12-23 16:52:28.000 D/AndroidRuntime( 3059): Shutting down VM
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 D/dalvikvm( 3059): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:28.000 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:28.000 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:28.000 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:28.050 I/OMXClient( 2592): Using client-side OMX mux.
+12-23 16:52:28.050 I/SoftAVCEncoder( 2592): Construct SoftAVCEncoder
+12-23 16:52:28.050 E/SoftAVCEncoder( 2592): internalSetParameter: StoreMetadataInBuffersParams.nPortIndex not zero!
+12-23 16:52:28.050 E/OMXNodeInstance( 2592): OMX_SetParameter() failed for StoreMetaDataInBuffers: 0x80001001
+12-23 16:52:28.050 E/ACodec  ( 2592): [OMX.google.h264.encoder] storeMetaDataInBuffers (output) failed w/ err -2147483648
+12-23 16:52:28.050 I/ACodec  ( 2592): setupVideoEncoder succeeded
+12-23 16:52:28.050 E/OMXNodeInstance( 2592): createInputSurface requires COLOR_FormatSurface (AndroidOpaque) color format
+12-23 16:52:28.050 E/ACodec  ( 2592): [OMX.google.h264.encoder] onCreateInputSurface returning error -38
+12-23 16:52:28.050 W/MediaCodec( 2592): createInputSurface failed, err=-38
+12-23 16:52:28.060 W/cctv    ( 2592): 그리기 실패
+12-23 16:52:28.060 W/cctv    ( 2592): java.lang.IllegalStateException
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.media.MediaCodec.createInputSurface(Native Method)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.open(Recorder.kt:68)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.draw(Recorder.kt:50)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.onFrame$lambda$1(Recorder.kt:43)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.$r8$lambda$C8YY3GYa9sFUKvQw4D1yF2M1-SI(Recorder.kt)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.Handler.handleCallback(Handler.java:733)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.Handler.dispatchMessage(Handler.java:95)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.Looper.loop(Looper.java:136)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.HandlerThread.run(HandlerThread.java:61)
+12-23 16:52:28.920 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:29.110 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4005 ms. Frames received: 79. Dropped: 0. Rendered: 79. Render fps: 19.7. Average render time: 8383 us. Average swapBuffer time: 5163 us.
+12-23 16:52:30.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:32.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:33.110 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 3999 ms. Frames received: 79. Dropped: 0. Rendered: 79. Render fps: 19.8. Average render time: 6156 us. Average swapBuffer time: 4410 us.
+12-23 16:52:34.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:36.220 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:52:36.230 D/        ( 3078): HostConnection::get() New Host Connection established 0xb77db130, tid 3078
+12-23 16:52:36.530 D/AndroidRuntime( 3083): 
+12-23 16:52:36.530 D/AndroidRuntime( 3083): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:36.530 W/linker  ( 3083): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:36.530 D/AndroidRuntime( 3083): CheckJNI is ON
+12-23 16:52:36.540 D/dalvikvm( 3083): Trying to load lib libjavacore.so 0x0
+12-23 16:52:36.540 D/dalvikvm( 3083): Added shared lib libjavacore.so 0x0
+12-23 16:52:36.540 D/dalvikvm( 3083): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:36.540 D/dalvikvm( 3083): Added shared lib libnativehelper.so 0x0
+12-23 16:52:36.540 D/dalvikvm( 3083): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:36.560 D/dalvikvm( 3083): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:36.590 E/memtrack( 3083): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:36.590 E/android.os.Debug( 3083): failed to load memtrack module: -2
+12-23 16:52:36.610 D/AndroidRuntime( 3083): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:36.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:37.110 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4000 ms. Frames received: 79. Dropped: 0. Rendered: 79. Render fps: 19.7. Average render time: 7626 us. Average swapBuffer time: 4696 us.
+12-23 16:52:38.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:40.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:41.110 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4001 ms. Frames received: 79. Dropped: 0. Rendered: 79. Render fps: 19.7. Average render time: 6260 us. Average swapBuffer time: 4596 us.
+12-23 16:52:42.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:44.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:52:45.110 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4001 ms. Frames received: 80. Dropped: 0. Rendered: 80. Render fps: 20.0. Average render time: 5777 us. Average swapBuffer time: 4367 us.
+12-23 16:52:45.810 D/dalvikvm( 2592): GC_CONCURRENT freed 4034K, 20% free 7971K/9948K, paused 0ms+1ms, total 9ms
+12-23 16:52:46.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:47.050 D/AndroidRuntime( 3083): Shutting down VM
+12-23 16:52:47.050 D/dalvikvm( 3083): GC_CONCURRENT freed 102K, 16% free 579K/684K, paused 0ms+0ms, total 0ms
+12-23 16:52:47.290 D/AndroidRuntime( 3097): 
+12-23 16:52:47.290 D/AndroidRuntime( 3097): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:47.290 W/linker  ( 3097): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:47.290 D/AndroidRuntime( 3097): CheckJNI is ON
+12-23 16:52:47.290 D/dalvikvm( 3097): Trying to load lib libjavacore.so 0x0
+12-23 16:52:47.290 D/dalvikvm( 3097): Added shared lib libjavacore.so 0x0
+12-23 16:52:47.290 D/dalvikvm( 3097): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:47.290 D/dalvikvm( 3097): Added shared lib libnativehelper.so 0x0
+12-23 16:52:47.290 D/dalvikvm( 3097): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:47.310 D/dalvikvm( 3097): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:47.340 E/memtrack( 3097): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:47.340 E/android.os.Debug( 3097): failed to load memtrack module: -2
+12-23 16:52:47.350 D/AndroidRuntime( 3097): Calling main entry com.android.commands.input.Input
+12-23 16:52:47.350 I/Input   ( 3097): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=150275, downTime=150275, deviceId=0, source=0x1002 }
+12-23 16:52:47.360 I/Input   ( 3097): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=751.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=150275, downTime=150275, deviceId=0, source=0x1002 }
+12-23 16:52:47.360 D/AndroidRuntime( 3097): Shutting down VM
+12-23 16:52:47.360 D/dalvikvm( 3097): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:47.360 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:47.360 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:47.360 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:47.370 W/cctv    ( 2592): 녹화 끝: 받음 383, 그림 0, 저장 0, 크기 480x640
+12-23 16:52:47.460 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 98304
+12-23 16:52:48.930 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 19.
+12-23 16:52:49.120 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4001 ms. Frames received: 78. Dropped: 0. Rendered: 78. Render fps: 19.5. Average render time: 9276 us. Average swapBuffer time: 5345 us.
+12-23 16:52:50.940 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:51.600 D/AndroidRuntime( 3111): 
+12-23 16:52:51.600 D/AndroidRuntime( 3111): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:51.600 W/linker  ( 3111): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:51.600 D/AndroidRuntime( 3111): CheckJNI is ON
+12-23 16:52:51.600 D/dalvikvm( 3111): Trying to load lib libjavacore.so 0x0
+12-23 16:52:51.600 D/dalvikvm( 3111): Added shared lib libjavacore.so 0x0
+12-23 16:52:51.600 D/dalvikvm( 3111): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:51.600 D/dalvikvm( 3111): Added shared lib libnativehelper.so 0x0
+12-23 16:52:51.600 D/dalvikvm( 3111): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:51.610 D/dalvikvm( 3111): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:51.660 E/memtrack( 3111): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:51.660 E/android.os.Debug( 3111): failed to load memtrack module: -2
+12-23 16:52:51.670 D/AndroidRuntime( 3111): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:52.720 I/AccessibilityNodeInfoDumper( 3111): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:52.740 W/AccessibilityNodeInfoDumper( 3111): Fetch time: 43ms
+12-23 16:52:52.740 D/AndroidRuntime( 3111): Shutting down VM
+12-23 16:52:52.750 D/dalvikvm( 3111): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 1ms
+12-23 16:52:52.940 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:53.000 D/AndroidRuntime( 3125): 
+12-23 16:52:53.000 D/AndroidRuntime( 3125): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:53.000 W/linker  ( 3125): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:53.000 D/AndroidRuntime( 3125): CheckJNI is ON
+12-23 16:52:53.010 D/dalvikvm( 3125): Trying to load lib libjavacore.so 0x0
+12-23 16:52:53.010 D/dalvikvm( 3125): Added shared lib libjavacore.so 0x0
+12-23 16:52:53.010 D/dalvikvm( 3125): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:53.010 D/dalvikvm( 3125): Added shared lib libnativehelper.so 0x0
+12-23 16:52:53.010 D/dalvikvm( 3125): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:53.020 D/dalvikvm( 3125): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:53.060 E/memtrack( 3125): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:53.060 E/android.os.Debug( 3125): failed to load memtrack module: -2
+12-23 16:52:53.070 D/AndroidRuntime( 3125): Calling main entry com.android.commands.input.Input
+12-23 16:52:53.070 I/Input   ( 3125): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=116.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=155999, downTime=155999, deviceId=0, source=0x1002 }
+12-23 16:52:53.080 I/Input   ( 3125): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=116.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=155999, downTime=155999, deviceId=0, source=0x1002 }
+12-23 16:52:53.080 E/JavaBinder( 1562): *** Uncaught remote exception!  (Exceptions are not yet supported across processes.)
+12-23 16:52:53.080 E/JavaBinder( 1562): java.util.NoSuchElementException: Death link does not exist
+12-23 16:52:53.080 E/JavaBinder( 1562): 	at android.os.BinderProxy.unlinkToDeath(Native Method)
+12-23 16:52:53.080 E/JavaBinder( 1562): 	at android.media.AudioService.setModeInt(AudioService.java:1606)
+12-23 16:52:53.080 E/JavaBinder( 1562): 	at android.media.AudioService.setMode(AudioService.java:1579)
+12-23 16:52:53.080 E/JavaBinder( 1562): 	at android.media.IAudioService$Stub.onTransact(IAudioService.java:326)
+12-23 16:52:53.080 E/JavaBinder( 1562): 	at android.os.Binder.execTransact(Binder.java:404)
+12-23 16:52:53.080 E/JavaBinder( 1562): 	at dalvik.system.NativeStart.run(Native Method)
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:53.080 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:53.080 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:53.080 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:53.080 D/AndroidRuntime( 3125): Shutting down VM
+12-23 16:52:53.080 D/dalvikvm( 3125): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:53.120 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4000 ms. Frames received: 78. Dropped: 0. Rendered: 78. Render fps: 19.5. Average render time: 6485 us. Average swapBuffer time: 4271 us.
+12-23 16:52:54.310 D/AndroidRuntime( 3139): 
+12-23 16:52:54.310 D/AndroidRuntime( 3139): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:54.310 W/linker  ( 3139): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:54.310 D/AndroidRuntime( 3139): CheckJNI is ON
+12-23 16:52:54.320 D/dalvikvm( 3139): Trying to load lib libjavacore.so 0x0
+12-23 16:52:54.320 D/dalvikvm( 3139): Added shared lib libjavacore.so 0x0
+12-23 16:52:54.320 D/dalvikvm( 3139): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:54.320 D/dalvikvm( 3139): Added shared lib libnativehelper.so 0x0
+12-23 16:52:54.320 D/dalvikvm( 3139): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:54.340 D/dalvikvm( 3139): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:54.390 E/memtrack( 3139): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:54.390 E/android.os.Debug( 3139): failed to load memtrack module: -2
+12-23 16:52:54.410 D/AndroidRuntime( 3139): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:54.940 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:55.460 I/AccessibilityNodeInfoDumper( 3139): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:55.470 W/AccessibilityNodeInfoDumper( 3139): Fetch time: 30ms
+12-23 16:52:55.470 D/AndroidRuntime( 3139): Shutting down VM
+12-23 16:52:55.480 D/dalvikvm( 3139): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 0ms
+12-23 16:52:55.710 D/AndroidRuntime( 3153): 
+12-23 16:52:55.710 D/AndroidRuntime( 3153): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:55.710 W/linker  ( 3153): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:55.720 D/AndroidRuntime( 3153): CheckJNI is ON
+12-23 16:52:55.720 D/dalvikvm( 3153): Trying to load lib libjavacore.so 0x0
+12-23 16:52:55.720 D/dalvikvm( 3153): Added shared lib libjavacore.so 0x0
+12-23 16:52:55.720 D/dalvikvm( 3153): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:55.720 D/dalvikvm( 3153): Added shared lib libnativehelper.so 0x0
+12-23 16:52:55.720 D/dalvikvm( 3153): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:55.730 D/dalvikvm( 3153): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:55.770 E/memtrack( 3153): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:55.770 E/android.os.Debug( 3153): failed to load memtrack module: -2
+12-23 16:52:55.780 D/AndroidRuntime( 3153): Calling main entry com.android.commands.input.Input
+12-23 16:52:55.780 I/Input   ( 3153): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=327.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=158709, downTime=158709, deviceId=0, source=0x1002 }
+12-23 16:52:55.790 I/Input   ( 3153): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=327.0, y[0]=1695.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=158709, downTime=158709, deviceId=0, source=0x1002 }
+12-23 16:52:55.790 D/AndroidRuntime( 3153): Shutting down VM
+12-23 16:52:55.790 D/dalvikvm( 3153): GC_CONCURRENT freed 98K, 16% free 557K/656K, paused 0ms+0ms, total 0ms
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:55.790 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:55.790 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:55.790 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:55.790 I/AndroidRuntime( 3153): NOTE: attach of thread 'Binder_1' failed
+12-23 16:52:56.940 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:57.040 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:52:57.040 D/        ( 3166): HostConnection::get() New Host Connection established 0xb8252130, tid 3166
+12-23 16:52:57.120 I/org.webrtc.Logging( 2592): EglRenderer: Duration: 4001 ms. Frames received: 80. Dropped: 0. Rendered: 80. Render fps: 20.0. Average render time: 5773 us. Average swapBuffer time: 4387 us.
+12-23 16:52:57.380 D/AndroidRuntime( 3171): 
+12-23 16:52:57.380 D/AndroidRuntime( 3171): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:57.380 W/linker  ( 3171): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:57.380 D/AndroidRuntime( 3171): CheckJNI is ON
+12-23 16:52:57.380 D/dalvikvm( 3171): Trying to load lib libjavacore.so 0x0
+12-23 16:52:57.380 D/dalvikvm( 3171): Added shared lib libjavacore.so 0x0
+12-23 16:52:57.380 D/dalvikvm( 3171): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:57.380 D/dalvikvm( 3171): Added shared lib libnativehelper.so 0x0
+12-23 16:52:57.380 D/dalvikvm( 3171): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:57.390 D/dalvikvm( 3171): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:57.430 E/memtrack( 3171): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:57.430 E/android.os.Debug( 3171): failed to load memtrack module: -2
+12-23 16:52:57.450 D/AndroidRuntime( 3171): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:52:58.500 I/AccessibilityNodeInfoDumper( 3171): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@ec6e; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(1038, 115 - 1038, 164); packageName: com.kakario.homecctv; className: android.widget.TextView; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:52:58.510 W/AccessibilityNodeInfoDumper( 3171): Fetch time: 32ms
+12-23 16:52:58.510 D/AndroidRuntime( 3171): Shutting down VM
+12-23 16:52:58.520 D/dalvikvm( 3171): GC_CONCURRENT freed 380K, 38% free 641K/1024K, paused 0ms+0ms, total 3ms
+12-23 16:52:58.530 D/dalvikvm( 3171): Compiler shutdown in progress - discarding request
+12-23 16:52:58.530 D/dalvikvm( 3171): Compiler shutdown in progress - discarding request
+12-23 16:52:58.760 D/AndroidRuntime( 3185): 
+12-23 16:52:58.760 D/AndroidRuntime( 3185): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:52:58.760 W/linker  ( 3185): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:52:58.760 D/AndroidRuntime( 3185): CheckJNI is ON
+12-23 16:52:58.770 D/dalvikvm( 3185): Trying to load lib libjavacore.so 0x0
+12-23 16:52:58.780 D/dalvikvm( 3185): Added shared lib libjavacore.so 0x0
+12-23 16:52:58.780 D/dalvikvm( 3185): Trying to load lib libnativehelper.so 0x0
+12-23 16:52:58.780 D/dalvikvm( 3185): Added shared lib libnativehelper.so 0x0
+12-23 16:52:58.780 D/dalvikvm( 3185): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:52:58.790 D/dalvikvm( 3185): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:52:58.820 E/memtrack( 3185): Couldn't load memtrack module (No such file or directory)
+12-23 16:52:58.820 E/android.os.Debug( 3185): failed to load memtrack module: -2
+12-23 16:52:58.840 D/AndroidRuntime( 3185): Calling main entry com.android.commands.input.Input
+12-23 16:52:58.840 I/Input   ( 3185): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=74.0, y[0]=140.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=161767, downTime=161767, deviceId=0, source=0x1002 }
+12-23 16:52:58.840 I/Input   ( 3185): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=74.0, y[0]=140.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=161767, downTime=161767, deviceId=0, source=0x1002 }
+12-23 16:52:58.850 D/AndroidRuntime( 3185): Shutting down VM
+12-23 16:52:58.850 D/dalvikvm( 3185): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:52:58.870 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:58.870 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:52:58.870 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:52:58.910 D/dalvikvm( 2592): GC_FOR_ALLOC freed 1243K, 21% free 7889K/9948K, paused 11ms, total 12ms
+12-23 16:52:58.920 D/dalvikvm( 2592): GC_FOR_ALLOC freed 203K, 23% free 7729K/9948K, paused 10ms, total 10ms
+12-23 16:52:58.930 D/dalvikvm( 2592): GC_FOR_ALLOC freed 94K, 23% free 7730K/9948K, paused 8ms, total 8ms
+12-23 16:52:58.940 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:52:58.960 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:52:59.080 D/dalvikvm( 2592): GC_FOR_ALLOC freed 420K, 23% free 7729K/9948K, paused 5ms, total 5ms
+12-23 16:52:59.080 I/dalvikvm-heap( 2592): Grow heap (frag case) to 8.167MB for 460812-byte allocation
+12-23 16:52:59.090 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 22% free 8179K/10400K, paused 10ms, total 10ms
+12-23 16:52:59.170 D/skia    ( 2592): onFlyCompress
+12-23 16:52:59.170 D/dalvikvm( 2592): GC_FOR_ALLOC freed 86K, 22% free 8175K/10400K, paused 4ms, total 4ms
+12-23 16:52:59.170 I/dalvikvm-heap( 2592): Grow heap (frag case) to 9.335MB for 1228812-byte allocation
+12-23 16:52:59.180 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 20% free 9374K/11604K, paused 4ms, total 4ms
+12-23 16:52:59.190 D/dalvikvm( 2592): GC_FOR_ALLOC freed 480K, 24% free 8894K/11604K, paused 3ms, total 3ms
+12-23 16:52:59.190 I/dalvikvm-heap( 2592): Grow heap (frag case) to 10.038MB for 1228812-byte allocation
+12-23 16:52:59.190 D/dalvikvm( 2592): GC_FOR_ALLOC freed 0K, 22% free 10094K/12808K, paused 7ms, total 7ms
+12-23 16:52:59.520 D/dalvikvm( 2592): GC_FOR_ALLOC freed 3230K, 23% free 7713K/9948K, paused 3ms, total 3ms
+12-23 16:52:59.520 I/dalvikvm-heap( 2592): Grow heap (frag case) to 8.884MB for 1228812-byte allocation
+12-23 16:52:59.520 D/dalvikvm( 2592): GC_FOR_ALLOC freed 4K, 21% free 8909K/11152K, paused 3ms, total 3ms
+12-23 16:52:59.550 I/org.webrtc.Logging( 2592): EglRenderer: Dropping frame - No surface
+12-23 16:52:59.550 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:52:59.550 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:52:59.580 I/org.webrtc.Logging( 2592): EglRenderer: Dropping frame - No surface
+12-23 16:52:59.580 I/org.webrtc.Logging( 2592): EglRenderer: Releasing.
+12-23 16:52:59.580 E/libEGL  ( 2592): call to OpenGL ES API with no current context (logged once per thread)
+12-23 16:52:59.580 I/org.webrtc.Logging( 2592): GlShader: Deleting shader.
+12-23 16:52:59.580 I/org.webrtc.Logging( 2592): EglRenderer: eglBase detach and release.
+12-23 16:52:59.580 I/org.webrtc.Logging( 2592): EglRenderer: Quitting render thread.
+12-23 16:52:59.580 I/org.webrtc.Logging( 2592): EglRenderer: Releasing done.
+12-23 16:52:59.590 D/dalvikvm( 2592): threadid=24: thread exiting, not yet detached (count=0)
+12-23 16:52:59.600 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:52:59.630 D/dalvikvm( 2592): threadid=23: thread exiting, not yet detached (count=0)
+12-23 16:52:59.630 I/org.webrtc.Logging( 2592): NetworkMonitor: Stop monitoring with native observer -1189593120
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): setParameters
+12-23 16:52:59.640 D/EmulatedCamera_Camera( 1150): === Value changed: exposure-compensation: 6 -> 0
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): setExposureCompensation
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): New exposure compensation is 1.000000
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture: Nulling session
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture done
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: dispose
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture: No session open
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture done
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): Camera1Session: Stop camera1 session on camera 1
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): Camera1Session: Stop internal
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): SurfaceTextureHelper: stopListening()
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150): disableMessage: msg_type = 0x10
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_FRAME
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): stopDeliveringFrames
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): stopWorkerThread
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): Stopping emulated camera device's worker thread...
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): SurfaceTextureHelper: dispose()
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): Select: THREAD_STOP message is received
+12-23 16:52:59.640 V/EmulatedCamera_FakeDevice( 1150): inWorkerThread: Worker thread has been terminated.
+12-23 16:52:59.640 V/EmulatedCamera_Device( 1150): Emulated camera device's worker thread has been stopped.
+12-23 16:52:59.640 V/EmulatedCamera_FakeDevice( 1150): stopDevice
+12-23 16:52:59.640 V/EmulatedCamera_Preview( 1150): stopPreview
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150): disableMessage: msg_type = 0x10
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_FRAME
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150): disableMessage: msg_type = 0xffff
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_SHUTTER
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_FRAME
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_VIDEO_FRAME
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_POSTVIEW_FRAME
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_RAW_IMAGE
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_COMPRESSED_IMAGE
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_RAW_IMAGE_NOTIFY
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:52:59.640 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): cancelPicture
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): releaseCamera
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:52:59.640 V/EmulatedCamera_FakeDevice( 1150): disconnectDevice
+12-23 16:52:59.640 V/EmulatedCamera_Preview( 1150): setPreviewWindow: current: 0xb8d65880 -> new: 0x0
+12-23 16:52:59.640 I/CameraClient( 1150): Destroying camera 1
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): closeCamera
+12-23 16:52:59.640 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): Camera1Session: Stop done
+12-23 16:52:59.640 I/org.webrtc.Logging( 2592): GlShader: Deleting shader.
+12-23 16:52:59.660 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:03.060 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:53:03.070 D/        ( 3204): HostConnection::get() New Host Connection established 0xb905a130, tid 3204
+12-23 16:53:03.240 D/AndroidRuntime( 3209): 
+12-23 16:53:03.240 D/AndroidRuntime( 3209): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:03.240 W/linker  ( 3209): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:03.240 D/AndroidRuntime( 3209): CheckJNI is ON
+12-23 16:53:03.240 D/dalvikvm( 3209): Trying to load lib libjavacore.so 0x0
+12-23 16:53:03.240 D/dalvikvm( 3209): Added shared lib libjavacore.so 0x0
+12-23 16:53:03.240 D/dalvikvm( 3209): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:03.240 D/dalvikvm( 3209): Added shared lib libnativehelper.so 0x0
+12-23 16:53:03.240 D/dalvikvm( 3209): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:03.250 D/dalvikvm( 3209): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:03.270 E/memtrack( 3209): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:03.270 E/android.os.Debug( 3209): failed to load memtrack module: -2
+12-23 16:53:03.280 D/AndroidRuntime( 3209): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:04.310 I/AccessibilityNodeInfoDumper( 3209): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@dd69; boundsInParent: Rect(0, 0 - 816, 61); boundsInScreen: Rect(82, 1596 - 898, 1657); packageName: com.kakario.homecctv; className: android.widget.LinearLayout; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:53:04.310 W/AccessibilityNodeInfoDumper( 3209): Fetch time: 20ms
+12-23 16:53:04.310 D/AndroidRuntime( 3209): Shutting down VM
+12-23 16:53:04.310 D/dalvikvm( 3209): GC_CONCURRENT freed 284K, 32% free 635K/924K, paused 0ms+1ms, total 1ms
+12-23 16:53:04.540 D/AndroidRuntime( 3223): 
+12-23 16:53:04.540 D/AndroidRuntime( 3223): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:04.540 W/linker  ( 3223): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:04.540 D/AndroidRuntime( 3223): CheckJNI is ON
+12-23 16:53:04.540 D/dalvikvm( 3223): Trying to load lib libjavacore.so 0x0
+12-23 16:53:04.540 D/dalvikvm( 3223): Added shared lib libjavacore.so 0x0
+12-23 16:53:04.550 D/dalvikvm( 3223): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:04.550 D/dalvikvm( 3223): Added shared lib libnativehelper.so 0x0
+12-23 16:53:04.550 D/dalvikvm( 3223): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:04.550 D/dalvikvm( 3223): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:04.580 E/memtrack( 3223): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:04.580 E/android.os.Debug( 3223): failed to load memtrack module: -2
+12-23 16:53:04.590 D/AndroidRuntime( 3223): Calling main entry com.android.commands.input.Input
+12-23 16:53:04.590 I/Input   ( 3223): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=961.0, y[0]=879.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=167511, downTime=167511, deviceId=0, source=0x1002 }
+12-23 16:53:04.590 I/Input   ( 3223): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=961.0, y[0]=879.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=167511, downTime=167511, deviceId=0, source=0x1002 }
+12-23 16:53:04.590 D/AndroidRuntime( 3223): Shutting down VM
+12-23 16:53:04.590 D/dalvikvm( 3223): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:04.600 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:04.600 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:04.600 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:53:04.660 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:04.720 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:05.830 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:06.810 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:53:06.810 D/        ( 3237): HostConnection::get() New Host Connection established 0xb9506130, tid 3237
+12-23 16:53:06.990 D/AndroidRuntime( 3242): 
+12-23 16:53:06.990 D/AndroidRuntime( 3242): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:06.990 W/linker  ( 3242): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:06.990 D/AndroidRuntime( 3242): CheckJNI is ON
+12-23 16:53:06.990 D/dalvikvm( 3242): Trying to load lib libjavacore.so 0x0
+12-23 16:53:06.990 D/dalvikvm( 3242): Added shared lib libjavacore.so 0x0
+12-23 16:53:06.990 D/dalvikvm( 3242): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:06.990 D/dalvikvm( 3242): Added shared lib libnativehelper.so 0x0
+12-23 16:53:06.990 D/dalvikvm( 3242): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:07.000 D/dalvikvm( 3242): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:07.020 E/memtrack( 3242): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:07.020 E/android.os.Debug( 3242): failed to load memtrack module: -2
+12-23 16:53:07.030 D/AndroidRuntime( 3242): Calling main entry com.android.commands.input.Input
+12-23 16:53:07.030 I/Input   ( 3242): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=169951, downTime=169951, deviceId=-1, source=0x101 }
+12-23 16:53:07.030 I/Input   ( 3242): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=169951, downTime=169951, deviceId=-1, source=0x101 }
+12-23 16:53:07.030 D/AndroidRuntime( 3242): Shutting down VM
+12-23 16:53:07.030 D/dalvikvm( 3242): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+12-23 16:53:07.030 W/InputEventReceiver( 2592): Attempted to finish an input event but the input event receiver has already been disposed.
+12-23 16:53:07.030 W/InputMethodManagerService( 1562): Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@91026a78 attribute=null, token = android.os.BinderProxy@914fc020
+12-23 16:53:07.910 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:08.260 D/AndroidRuntime( 3253): 
+12-23 16:53:08.260 D/AndroidRuntime( 3253): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:08.260 W/linker  ( 3253): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:08.260 D/AndroidRuntime( 3253): CheckJNI is ON
+12-23 16:53:08.260 D/dalvikvm( 3253): Trying to load lib libjavacore.so 0x0
+12-23 16:53:08.260 D/dalvikvm( 3253): Added shared lib libjavacore.so 0x0
+12-23 16:53:08.260 D/dalvikvm( 3253): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:08.260 D/dalvikvm( 3253): Added shared lib libnativehelper.so 0x0
+12-23 16:53:08.260 D/dalvikvm( 3253): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:08.270 D/dalvikvm( 3253): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:08.290 E/memtrack( 3253): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:08.290 E/android.os.Debug( 3253): failed to load memtrack module: -2
+12-23 16:53:08.300 D/AndroidRuntime( 3253): Calling main entry com.android.commands.am.Am
+12-23 16:53:08.310 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 1323008
+12-23 16:53:08.310 D/        ( 1562): HostConnection::get() New Host Connection established 0xb91ad0a0, tid 1689
+12-23 16:53:08.310 I/ActivityManager( 1562): START u0 {flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity (has extras)} from pid 3253
+12-23 16:53:08.320 D/dalvikvm( 1562): GC_FOR_ALLOC freed 306K, 32% free 9677K/14040K, paused 5ms, total 5ms
+12-23 16:53:08.320 I/dalvikvm-heap( 1562): Grow heap (frag case) to 10.262MB for 656856-byte allocation
+12-23 16:53:08.320 D/dalvikvm( 1562): GC_FOR_ALLOC freed 7K, 30% free 10311K/14684K, paused 4ms, total 4ms
+12-23 16:53:08.330 D/dalvikvm( 1562): GC_FOR_ALLOC freed 31K, 30% free 10279K/14684K, paused 3ms, total 3ms
+12-23 16:53:08.330 I/dalvikvm-heap( 1562): Grow heap (frag case) to 10.851MB for 656856-byte allocation
+12-23 16:53:08.330 D/dalvikvm( 1562): GC_FOR_ALLOC freed <1K, 29% free 10921K/15328K, paused 3ms, total 3ms
+12-23 16:53:08.330 D/AndroidRuntime( 3253): Shutting down VM
+12-23 16:53:08.330 D/dalvikvm( 3253): GC_CONCURRENT freed 94K, 15% free 576K/676K, paused 0ms+0ms, total 1ms
+12-23 16:53:08.330 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.330 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.330 I/org.webrtc.Logging( 2592): Camera1Enumerator: Index: 0. Camera 0, Facing back, Orientation 90
+12-23 16:53:08.330 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.330 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.330 I/ActivityManager( 1562): START u0 {cmp=com.kakario.homecctv/.MainActivity} from pid 2592
+12-23 16:53:08.340 I/org.webrtc.Logging( 2592): Camera1Enumerator: Index: 1. Camera 1, Facing front, Orientation 90
+12-23 16:53:08.340 I/org.webrtc.Logging( 2592): Camera1Enumerator: getCameraIndex: Camera 0, Facing back, Orientation 90
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 I/org.webrtc.Logging( 2592): Camera1Enumerator: getCameraIndex: Camera 1, Facing front, Orientation 90
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 D/dalvikvm( 2592): GC_FOR_ALLOC freed 2104K, 28% free 8050K/11152K, paused 3ms, total 3ms
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 I/org.webrtc.Logging( 2592): Camera1Enumerator: Index: 0. Camera 0, Facing back, Orientation 90
+12-23 16:53:08.340 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.340 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.340 I/org.webrtc.Logging( 2592): Camera1Enumerator: Index: 1. Camera 1, Facing front, Orientation 90
+12-23 16:53:08.340 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:08.350 D/        ( 2592): HostConnection::get() New Host Connection established 0xb9144cd0, tid 3266
+12-23 16:53:08.350 I/org.webrtc.Logging( 2592): EglBase14Impl: Using OpenGL ES version 2
+12-23 16:53:08.350 D/EGL_emulation( 2592): eglCreateContext: 0xb919bea0: maj 3 min 0 rcv 3
+12-23 16:53:08.350 D/EGL_emulation( 2592): eglMakeCurrent: 0xb919bea0: ver 3 0
+12-23 16:53:08.350 E/eglCodecCommon( 2592): glUtilsParamSize: unknow param 0x00008cdf
+12-23 16:53:08.350 E/eglCodecCommon( 2592): glUtilsParamSize: unknow param 0x00008824
+12-23 16:53:08.360 D/dalvikvm( 2592): GC_FOR_ALLOC freed 1001K, 33% free 7566K/11152K, paused 4ms, total 4ms
+12-23 16:53:08.360 I/org.webrtc.Logging( 2592): CameraCapturer: startCapture: 1920x1080@20
+12-23 16:53:08.360 I/org.webrtc.Logging( 2592): Camera1Enumerator: getCameraIndex: Camera 1, Facing front, Orientation 90
+12-23 16:53:08.360 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.360 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.360 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.360 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.360 I/org.webrtc.Logging( 2592): Camera1Session: Open camera 1
+12-23 16:53:08.360 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.360 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.360 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.360 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.360 I/AwesomePlayer( 1150): setDataSource_l(URL suppressed)
+12-23 16:53:08.360 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 7753728
+12-23 16:53:08.360 I/AwesomePlayer( 1150): setDataSource_l(URL suppressed)
+12-23 16:53:08.370 I/CameraClient( 1150): Opening camera 1
+12-23 16:53:08.370 V/EmulatedCamera_Camera( 1150): connectCamera
+12-23 16:53:08.370 V/EmulatedCamera_FakeDevice( 1150): connectDevice
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150): setCallbacks: 0xb6dbd620, 0xb6dbdf70, 0xb6dbe090, 0xb6dc0c80 (0xb8d67460)
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150): enableMessage: msg_type = 0xc0d
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:53:08.370 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:53:08.370 V/EmulatedCamera_Camera( 1150): getCameraInfo
+12-23 16:53:08.370 V/EmulatedCamera_BaseCamera( 1150): getCameraInfo
+12-23 16:53:08.370 I/org.webrtc.Logging( 2592): Camera1Session: Available fps ranges: [[0.005:0.03]]
+12-23 16:53:08.370 V/EmulatedCamera_Camera( 1150): setParameters
+12-23 16:53:08.370 I/org.webrtc.Logging( 2592): Camera1Session: Create new camera1 session on camera 1
+12-23 16:53:08.370 I/org.webrtc.Logging( 2592): Camera1Session: Start capturing
+12-23 16:53:08.370 V/EmulatedCamera_Preview( 1150): setPreviewWindow: current: 0x0 -> new: 0xb8d67470
+12-23 16:53:08.370 V/EmulatedCamera_Camera( 1150): doStartPreview
+12-23 16:53:08.370 V/EmulatedCamera_Preview( 1150): startPreview
+12-23 16:53:08.370 D/EmulatedCamera_Camera( 1150): Starting camera: 640x480 -> NV21(yuv420sp)
+12-23 16:53:08.370 V/EmulatedCamera_FakeDevice( 1150): startDevice
+12-23 16:53:08.370 V/EmulatedCamera_Device( 1150): commonStartDevice: Allocated 0xb54a8010 460800 bytes for 307200 pixels in NV21[640x480] frame
+12-23 16:53:08.370 V/EmulatedCamera_Device( 1150): startDeliveringFrames
+12-23 16:53:08.370 V/EmulatedCamera_Device( 1150): startWorkerThread
+12-23 16:53:08.370 I/org.webrtc.Logging( 2592): CameraCapturer: Create session done. Switch state: IDLE
+12-23 16:53:08.370 I/org.webrtc.Logging( 2592): SurfaceTextureHelper: Setting listener to org.webrtc.Camera1Session$$ExternalSyntheticLambda0@9107bc60
+12-23 16:53:08.370 V/EmulatedCamera_Device( 1150): Starting emulated camera device worker thread...
+12-23 16:53:08.370 V/EmulatedCamera_Device( 1150): Emulated device's worker thread has been started.
+12-23 16:53:08.400 V/EmulatedCamera_Preview( 1150): onNextFrameAvailable: Adjusting preview windows 0xb8d67470 geometry to 640x480
+12-23 16:53:08.400 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 1228800
+12-23 16:53:08.400 D/        ( 1150): HostConnection::get() New Host Connection established 0xb8d5f720, tid 3274
+12-23 16:53:08.460 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 1228800
+12-23 16:53:08.500 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:08.510 I/ActivityManager( 1562): Displayed com.kakario.homecctv/.MainActivity: +171ms (total +174ms)
+12-23 16:53:08.510 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 1228800
+12-23 16:53:08.690 D/        ( 2592): HostConnection::get() New Host Connection established 0xb911ba30, tid 2925
+12-23 16:53:08.770 D/dalvikvm( 2592): GC_FOR_ALLOC freed 173K, 22% free 8789K/11152K, paused 9ms, total 13ms
+12-23 16:53:08.770 I/dalvikvm-heap( 2592): Grow heap (frag case) to 9.203MB for 460812-byte allocation
+12-23 16:53:08.780 D/dalvikvm( 2592): GC_FOR_ALLOC freed 0K, 21% free 9239K/11604K, paused 2ms, total 2ms
+12-23 16:53:08.840 D/skia    ( 2592): onFlyCompress
+12-23 16:53:08.840 D/dalvikvm( 2592): GC_FOR_ALLOC freed 28K, 20% free 9287K/11604K, paused 2ms, total 5ms
+12-23 16:53:08.850 I/dalvikvm-heap( 2592): Grow heap (frag case) to 10.421MB for 1228812-byte allocation
+12-23 16:53:08.860 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 19% free 10487K/12808K, paused 4ms, total 4ms
+12-23 16:53:08.860 D/dalvikvm( 2592): GC_FOR_ALLOC freed 480K, 22% free 10007K/12808K, paused 3ms, total 3ms
+12-23 16:53:08.860 I/dalvikvm-heap( 2592): Grow heap (frag case) to 11.125MB for 1228812-byte allocation
+12-23 16:53:08.860 D/dalvikvm( 2592): GC_FOR_ALLOC freed 0K, 21% free 11207K/14012K, paused 3ms, total 3ms
+12-23 16:53:09.170 D/dalvikvm( 2592): GC_FOR_ALLOC freed 3326K, 22% free 8797K/11148K, paused 3ms, total 3ms
+12-23 16:53:09.170 I/dalvikvm-heap( 2592): Grow heap (frag case) to 9.943MB for 1228812-byte allocation
+12-23 16:53:09.180 D/dalvikvm( 2592): GC_FOR_ALLOC freed 3K, 20% free 9994K/12352K, paused 5ms, total 5ms
+12-23 16:53:09.190 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:09.220 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:09.560 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:10.370 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 17.
+12-23 16:53:12.370 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:12.980 D/dalvikvm( 2592): GC_FOR_ALLOC freed 2421K, 29% free 8798K/12352K, paused 3ms, total 3ms
+12-23 16:53:13.010 D/skia    ( 2592): onFlyCompress
+12-23 16:53:13.020 D/dalvikvm( 2592): GC_FOR_ALLOC freed 1459K, 37% free 7864K/12352K, paused 2ms, total 2ms
+12-23 16:53:13.020 D/dalvikvm( 2592): GC_FOR_ALLOC freed 480K, 31% free 8584K/12352K, paused 2ms, total 2ms
+12-23 16:53:14.370 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:14.460 D/dalvikvm( 2592): GC_CONCURRENT freed 2900K, 40% free 7424K/12352K, paused 1ms+0ms, total 4ms
+12-23 16:53:16.370 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:17.020 D/dalvikvm( 2592): GC_CONCURRENT freed 1425K, 40% free 7438K/12352K, paused 0ms+1ms, total 5ms
+12-23 16:53:18.370 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:20.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:21.500 D/dalvikvm( 2592): GC_CONCURRENT freed 1357K, 40% free 7446K/12352K, paused 0ms+0ms, total 3ms
+12-23 16:53:22.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:24.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:26.260 D/dalvikvm( 2592): GC_CONCURRENT freed 1360K, 40% free 7446K/12352K, paused 0ms+1ms, total 4ms
+12-23 16:53:26.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:28.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:30.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:30.820 D/dalvikvm( 2592): GC_CONCURRENT freed 1374K, 40% free 7453K/12352K, paused 2ms+0ms, total 7ms
+12-23 16:53:32.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:33.660 D/dalvikvm( 2592): GC_CONCURRENT freed 972K, 37% free 7886K/12352K, paused 2ms+2ms, total 6ms
+12-23 16:53:33.690 D/skia    ( 2592): onFlyCompress
+12-23 16:53:33.710 D/dalvikvm( 2592): GC_FOR_ALLOC freed 527K, 31% free 8632K/12352K, paused 3ms, total 3ms
+12-23 16:53:34.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:35.270 D/dalvikvm( 2592): GC_CONCURRENT freed 2996K, 40% free 7479K/12352K, paused 0ms+1ms, total 3ms
+12-23 16:53:36.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:38.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:40.130 D/dalvikvm( 2592): GC_CONCURRENT freed 1383K, 40% free 7506K/12352K, paused 0ms+0ms, total 6ms
+12-23 16:53:40.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:42.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:43.540 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:53:43.550 D/        ( 3275): HostConnection::get() New Host Connection established 0xb7cd2130, tid 3275
+12-23 16:53:43.730 D/AndroidRuntime( 3280): 
+12-23 16:53:43.730 D/AndroidRuntime( 3280): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:43.730 W/linker  ( 3280): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:43.730 D/AndroidRuntime( 3280): CheckJNI is ON
+12-23 16:53:43.730 D/dalvikvm( 3280): Trying to load lib libjavacore.so 0x0
+12-23 16:53:43.730 D/dalvikvm( 3280): Added shared lib libjavacore.so 0x0
+12-23 16:53:43.730 D/dalvikvm( 3280): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:43.730 D/dalvikvm( 3280): Added shared lib libnativehelper.so 0x0
+12-23 16:53:43.730 D/dalvikvm( 3280): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:43.740 D/dalvikvm( 3280): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:43.760 E/memtrack( 3280): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:43.760 E/android.os.Debug( 3280): failed to load memtrack module: -2
+12-23 16:53:43.770 D/AndroidRuntime( 3280): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:44.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:44.590 D/dalvikvm( 2592): GC_CONCURRENT freed 1442K, 40% free 7493K/12352K, paused 0ms+0ms, total 4ms
+12-23 16:53:45.430 I/AccessibilityNodeInfoDumper( 3280): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2420f; boundsInParent: Rect(0, 0 - 816, 61); boundsInScreen: Rect(82, 1596 - 898, 1657); packageName: com.kakario.homecctv; className: android.widget.LinearLayout; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:53:45.440 W/AccessibilityNodeInfoDumper( 3280): Fetch time: 35ms
+12-23 16:53:45.440 D/AndroidRuntime( 3280): Shutting down VM
+12-23 16:53:45.440 D/dalvikvm( 3280): GC_CONCURRENT freed 289K, 32% free 636K/928K, paused 0ms+0ms, total 1ms
+12-23 16:53:45.670 D/AndroidRuntime( 3294): 
+12-23 16:53:45.670 D/AndroidRuntime( 3294): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:45.670 W/linker  ( 3294): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:45.670 D/AndroidRuntime( 3294): CheckJNI is ON
+12-23 16:53:45.670 D/dalvikvm( 3294): Trying to load lib libjavacore.so 0x0
+12-23 16:53:45.670 D/dalvikvm( 3294): Added shared lib libjavacore.so 0x0
+12-23 16:53:45.670 D/dalvikvm( 3294): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:45.670 D/dalvikvm( 3294): Added shared lib libnativehelper.so 0x0
+12-23 16:53:45.670 D/dalvikvm( 3294): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:45.680 D/dalvikvm( 3294): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:45.700 E/memtrack( 3294): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:45.700 E/android.os.Debug( 3294): failed to load memtrack module: -2
+12-23 16:53:45.710 D/AndroidRuntime( 3294): Calling main entry com.android.commands.input.Input
+12-23 16:53:45.710 I/Input   ( 3294): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=870.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=208635, downTime=208635, deviceId=0, source=0x1002 }
+12-23 16:53:45.710 I/Input   ( 3294): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=870.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=208635, downTime=208635, deviceId=0, source=0x1002 }
+12-23 16:53:45.710 D/AndroidRuntime( 3294): Shutting down VM
+12-23 16:53:45.710 D/dalvikvm( 3294): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:45.730 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:45.730 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:45.730 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:53:45.730 I/ActivityManager( 1562): START u0 {cmp=com.kakario.homecctv/.EventsActivity} from pid 2592
+12-23 16:53:45.820 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:45.830 D/dalvikvm( 2592): GC_FOR_ALLOC freed 363K, 39% free 7612K/12352K, paused 4ms, total 4ms
+12-23 16:53:45.840 D/dalvikvm( 2592): GC_FOR_ALLOC freed 45K, 29% free 8827K/12352K, paused 6ms, total 6ms
+12-23 16:53:45.880 I/ActivityManager( 1562): Displayed com.kakario.homecctv/.EventsActivity: +148ms
+12-23 16:53:45.900 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:46.250 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:46.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:47.890 D/dalvikvm( 2592): GC_CONCURRENT freed 643K, 20% free 10004K/12352K, paused 2ms+0ms, total 5ms
+12-23 16:53:48.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:50.380 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:53:50.930 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:53:50.930 D/        ( 3311): HostConnection::get() New Host Connection established 0xb7b37130, tid 3311
+12-23 16:53:51.100 D/AndroidRuntime( 3316): 
+12-23 16:53:51.100 D/AndroidRuntime( 3316): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:51.100 W/linker  ( 3316): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:51.100 D/AndroidRuntime( 3316): CheckJNI is ON
+12-23 16:53:51.110 D/dalvikvm( 3316): Trying to load lib libjavacore.so 0x0
+12-23 16:53:51.110 D/dalvikvm( 3316): Added shared lib libjavacore.so 0x0
+12-23 16:53:51.110 D/dalvikvm( 3316): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:51.110 D/dalvikvm( 3316): Added shared lib libnativehelper.so 0x0
+12-23 16:53:51.110 D/dalvikvm( 3316): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:51.110 D/dalvikvm( 3316): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:51.130 E/memtrack( 3316): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:51.130 E/android.os.Debug( 3316): failed to load memtrack module: -2
+12-23 16:53:51.140 D/AndroidRuntime( 3316): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:52.160 W/AccessibilityNodeInfoDumper( 3316): Fetch time: 6ms
+12-23 16:53:52.170 D/AndroidRuntime( 3316): Shutting down VM
+12-23 16:53:52.170 D/dalvikvm( 3316): GC_CONCURRENT freed 241K, 28% free 632K/876K, paused 0ms+0ms, total 1ms
+12-23 16:53:52.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:52.400 D/AndroidRuntime( 3330): 
+12-23 16:53:52.400 D/AndroidRuntime( 3330): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:52.400 W/linker  ( 3330): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:52.400 D/AndroidRuntime( 3330): CheckJNI is ON
+12-23 16:53:52.400 D/dalvikvm( 3330): Trying to load lib libjavacore.so 0x0
+12-23 16:53:52.400 D/dalvikvm( 3330): Added shared lib libjavacore.so 0x0
+12-23 16:53:52.400 D/dalvikvm( 3330): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:52.400 D/dalvikvm( 3330): Added shared lib libnativehelper.so 0x0
+12-23 16:53:52.400 D/dalvikvm( 3330): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:52.410 D/dalvikvm( 3330): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:52.430 E/memtrack( 3330): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:52.430 E/android.os.Debug( 3330): failed to load memtrack module: -2
+12-23 16:53:52.440 D/AndroidRuntime( 3330): Calling main entry com.android.commands.input.Input
+12-23 16:53:52.440 I/Input   ( 3330): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=74.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=215363, downTime=215363, deviceId=0, source=0x1002 }
+12-23 16:53:52.440 I/Input   ( 3330): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=74.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=215363, downTime=215363, deviceId=0, source=0x1002 }
+12-23 16:53:52.440 D/AndroidRuntime( 3330): Shutting down VM
+12-23 16:53:52.440 D/dalvikvm( 3330): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:52.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:52.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:52.450 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:53:52.480 D/dalvikvm( 2592): GC_CONCURRENT freed 1870K, 19% free 10083K/12352K, paused 1ms+0ms, total 7ms
+12-23 16:53:52.480 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 7753728
+12-23 16:53:52.530 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:52.600 D/dalvikvm( 2592): GC_FOR_ALLOC freed 219K, 20% free 9997K/12352K, paused 6ms, total 6ms
+12-23 16:53:52.600 I/dalvikvm-heap( 2592): Grow heap (frag case) to 10.382MB for 460812-byte allocation
+12-23 16:53:52.600 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 19% free 10447K/12804K, paused 2ms, total 2ms
+12-23 16:53:52.630 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:52.660 D/skia    ( 2592): onFlyCompress
+12-23 16:53:52.670 D/dalvikvm( 2592): GC_FOR_ALLOC freed 28K, 19% free 10496K/12804K, paused 3ms, total 3ms
+12-23 16:53:52.670 I/dalvikvm-heap( 2592): Grow heap (frag case) to 11.602MB for 1228812-byte allocation
+12-23 16:53:52.670 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 17% free 11696K/14008K, paused 3ms, total 3ms
+12-23 16:53:52.670 D/dalvikvm( 2592): GC_FOR_ALLOC freed 480K, 20% free 11216K/14008K, paused 2ms, total 2ms
+12-23 16:53:52.670 I/dalvikvm-heap( 2592): Grow heap (frag case) to 12.305MB for 1228812-byte allocation
+12-23 16:53:52.680 D/dalvikvm( 2592): GC_FOR_ALLOC freed 0K, 19% free 12416K/15212K, paused 3ms, total 3ms
+12-23 16:53:52.700 D/dalvikvm( 2592): GC_FOR_ALLOC freed 3218K, 19% free 10013K/12348K, paused 3ms, total 3ms
+12-23 16:53:52.700 I/dalvikvm-heap( 2592): Grow heap (frag case) to 11.130MB for 1228812-byte allocation
+12-23 16:53:52.710 D/dalvikvm( 2592): GC_FOR_ALLOC freed 1K, 18% free 11212K/13552K, paused 8ms, total 8ms
+12-23 16:53:52.980 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:53.000 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:54.230 D/dalvikvm( 2592): GC_FOR_ALLOC freed 1704K, 27% free 10006K/13552K, paused 3ms, total 3ms
+12-23 16:53:54.270 D/skia    ( 2592): onFlyCompress
+12-23 16:53:54.270 D/dalvikvm( 2592): GC_FOR_ALLOC freed 2550K, 42% free 7980K/13552K, paused 2ms, total 2ms
+12-23 16:53:54.270 D/dalvikvm( 2592): GC_FOR_ALLOC freed 480K, 36% free 8700K/13552K, paused 2ms, total 2ms
+12-23 16:53:54.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:53:54.670 D/AndroidRuntime( 3346): 
+12-23 16:53:54.670 D/AndroidRuntime( 3346): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:54.670 W/linker  ( 3346): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:54.670 D/AndroidRuntime( 3346): CheckJNI is ON
+12-23 16:53:54.670 D/dalvikvm( 3346): Trying to load lib libjavacore.so 0x0
+12-23 16:53:54.670 D/dalvikvm( 3346): Added shared lib libjavacore.so 0x0
+12-23 16:53:54.670 D/dalvikvm( 3346): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:54.670 D/dalvikvm( 3346): Added shared lib libnativehelper.so 0x0
+12-23 16:53:54.670 D/dalvikvm( 3346): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:54.680 D/dalvikvm( 3346): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:54.700 E/memtrack( 3346): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:54.700 E/android.os.Debug( 3346): failed to load memtrack module: -2
+12-23 16:53:54.700 D/AndroidRuntime( 3346): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:53:55.850 D/dalvikvm( 2592): GC_CONCURRENT freed 3011K, 45% free 7547K/13552K, paused 1ms+2ms, total 7ms
+12-23 16:53:56.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:53:56.490 I/AccessibilityNodeInfoDumper( 3346): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2420f; boundsInParent: Rect(0, 0 - 816, 61); boundsInScreen: Rect(82, 1596 - 898, 1657); packageName: com.kakario.homecctv; className: android.widget.LinearLayout; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:53:56.490 W/AccessibilityNodeInfoDumper( 3346): Fetch time: 18ms
+12-23 16:53:56.490 D/AndroidRuntime( 3346): Shutting down VM
+12-23 16:53:56.490 D/dalvikvm( 3346): GC_CONCURRENT freed 288K, 32% free 637K/928K, paused 0ms+0ms, total 0ms
+12-23 16:53:56.720 D/AndroidRuntime( 3360): 
+12-23 16:53:56.720 D/AndroidRuntime( 3360): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:53:56.720 W/linker  ( 3360): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:53:56.720 D/AndroidRuntime( 3360): CheckJNI is ON
+12-23 16:53:56.720 D/dalvikvm( 3360): Trying to load lib libjavacore.so 0x0
+12-23 16:53:56.720 D/dalvikvm( 3360): Added shared lib libjavacore.so 0x0
+12-23 16:53:56.720 D/dalvikvm( 3360): Trying to load lib libnativehelper.so 0x0
+12-23 16:53:56.720 D/dalvikvm( 3360): Added shared lib libnativehelper.so 0x0
+12-23 16:53:56.720 D/dalvikvm( 3360): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:53:56.730 D/dalvikvm( 3360): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:53:56.750 E/memtrack( 3360): Couldn't load memtrack module (No such file or directory)
+12-23 16:53:56.750 E/android.os.Debug( 3360): failed to load memtrack module: -2
+12-23 16:53:56.760 D/AndroidRuntime( 3360): Calling main entry com.android.commands.input.Input
+12-23 16:53:56.760 I/Input   ( 3360): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=996.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=219683, downTime=219683, deviceId=0, source=0x1002 }
+12-23 16:53:56.760 I/Input   ( 3360): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=996.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=219683, downTime=219683, deviceId=0, source=0x1002 }
+12-23 16:53:56.760 D/AndroidRuntime( 3360): Shutting down VM
+12-23 16:53:56.760 D/dalvikvm( 3360): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:53:56.780 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:56.780 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:53:56.780 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:53:56.780 I/ActivityManager( 1562): START u0 {cmp=com.kakario.homecctv/.SettingsActivity} from pid 2592
+12-23 16:53:56.800 I/dalvikvm( 2592): Could not find method com.kakario.homecctv.SettingsActivity.requestPermissions, referenced from method com.kakario.homecctv.SettingsActivity.onCreate$lambda$2$lambda$1
+12-23 16:53:56.800 W/dalvikvm( 2592): VFY: unable to resolve virtual method 11955: Lcom/kakario/homecctv/SettingsActivity;.requestPermissions ([Ljava/lang/String;I)V
+12-23 16:53:56.800 D/dalvikvm( 2592): VFY: replacing opcode 0x6e at 0x001b
+12-23 16:53:56.860 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:56.910 I/ActivityManager( 1562): Displayed com.kakario.homecctv/.SettingsActivity: +122ms
+12-23 16:53:56.950 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:58.040 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:53:58.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 20.
+12-23 16:53:59.620 D/dalvikvm( 2592): GC_CONCURRENT freed 1119K, 43% free 7822K/13552K, paused 2ms+0ms, total 5ms
+12-23 16:53:59.980 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:53:59.980 D/        ( 3375): HostConnection::get() New Host Connection established 0xb92a9130, tid 3375
+12-23 16:54:00.180 D/AndroidRuntime( 3380): 
+12-23 16:54:00.180 D/AndroidRuntime( 3380): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:00.180 W/linker  ( 3380): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:00.180 D/AndroidRuntime( 3380): CheckJNI is ON
+12-23 16:54:00.180 D/dalvikvm( 3380): Trying to load lib libjavacore.so 0x0
+12-23 16:54:00.180 D/dalvikvm( 3380): Added shared lib libjavacore.so 0x0
+12-23 16:54:00.180 D/dalvikvm( 3380): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:00.180 D/dalvikvm( 3380): Added shared lib libnativehelper.so 0x0
+12-23 16:54:00.180 D/dalvikvm( 3380): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:00.190 D/dalvikvm( 3380): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:00.220 E/memtrack( 3380): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:00.220 E/android.os.Debug( 3380): failed to load memtrack module: -2
+12-23 16:54:00.230 D/AndroidRuntime( 3380): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:00.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:54:01.250 W/AccessibilityNodeInfoDumper( 3380): Fetch time: 12ms
+12-23 16:54:01.270 D/AndroidRuntime( 3380): Shutting down VM
+12-23 16:54:01.270 D/dalvikvm( 3380): GC_CONCURRENT freed 231K, 28% free 629K/864K, paused 1ms+0ms, total 1ms
+12-23 16:54:01.490 D/AndroidRuntime( 3394): 
+12-23 16:54:01.490 D/AndroidRuntime( 3394): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:01.490 W/linker  ( 3394): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:01.490 D/AndroidRuntime( 3394): CheckJNI is ON
+12-23 16:54:01.490 D/dalvikvm( 3394): Trying to load lib libjavacore.so 0x0
+12-23 16:54:01.490 D/dalvikvm( 3394): Added shared lib libjavacore.so 0x0
+12-23 16:54:01.500 D/dalvikvm( 3394): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:01.500 D/dalvikvm( 3394): Added shared lib libnativehelper.so 0x0
+12-23 16:54:01.500 D/dalvikvm( 3394): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:01.500 D/dalvikvm( 3394): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:01.520 E/memtrack( 3394): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:01.520 E/android.os.Debug( 3394): failed to load memtrack module: -2
+12-23 16:54:01.530 D/AndroidRuntime( 3394): Calling main entry com.android.commands.input.Input
+12-23 16:54:01.530 I/Input   ( 3394): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=401.0, y[0]=328.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=224459, downTime=224459, deviceId=0, source=0x1002 }
+12-23 16:54:01.540 I/Input   ( 3394): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=401.0, y[0]=328.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=224459, downTime=224459, deviceId=0, source=0x1002 }
+12-23 16:54:01.540 D/AndroidRuntime( 3394): Shutting down VM
+12-23 16:54:01.540 D/dalvikvm( 3394): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:54:02.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:54:04.390 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:54:04.470 D/dalvikvm( 2592): GC_CONCURRENT freed 1473K, 43% free 7834K/13552K, paused 0ms+1ms, total 4ms
+12-23 16:54:04.760 D/AndroidRuntime( 3405): 
+12-23 16:54:04.760 D/AndroidRuntime( 3405): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:04.760 W/linker  ( 3405): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:04.760 D/AndroidRuntime( 3405): CheckJNI is ON
+12-23 16:54:04.760 D/dalvikvm( 3405): Trying to load lib libjavacore.so 0x0
+12-23 16:54:04.760 D/dalvikvm( 3405): Added shared lib libjavacore.so 0x0
+12-23 16:54:04.760 D/dalvikvm( 3405): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:04.760 D/dalvikvm( 3405): Added shared lib libnativehelper.so 0x0
+12-23 16:54:04.760 D/dalvikvm( 3405): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:04.770 D/dalvikvm( 3405): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:04.790 E/memtrack( 3405): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:04.790 E/android.os.Debug( 3405): failed to load memtrack module: -2
+12-23 16:54:04.800 D/AndroidRuntime( 3405): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:05.820 W/AccessibilityNodeInfoDumper( 3405): Fetch time: 10ms
+12-23 16:54:05.830 D/AndroidRuntime( 3405): Shutting down VM
+12-23 16:54:05.830 D/dalvikvm( 3405): GC_CONCURRENT freed 229K, 27% free 628K/860K, paused 0ms+0ms, total 1ms
+12-23 16:54:06.060 D/AndroidRuntime( 3419): 
+12-23 16:54:06.060 D/AndroidRuntime( 3419): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:06.060 W/linker  ( 3419): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:06.060 D/AndroidRuntime( 3419): CheckJNI is ON
+12-23 16:54:06.060 D/dalvikvm( 3419): Trying to load lib libjavacore.so 0x0
+12-23 16:54:06.060 D/dalvikvm( 3419): Added shared lib libjavacore.so 0x0
+12-23 16:54:06.060 D/dalvikvm( 3419): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:06.060 D/dalvikvm( 3419): Added shared lib libnativehelper.so 0x0
+12-23 16:54:06.060 D/dalvikvm( 3419): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:06.070 D/dalvikvm( 3419): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:06.090 E/memtrack( 3419): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:06.090 E/android.os.Debug( 3419): failed to load memtrack module: -2
+12-23 16:54:06.100 D/AndroidRuntime( 3419): Calling main entry com.android.commands.input.Input
+12-23 16:54:06.100 I/Input   ( 3419): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=74.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=229024, downTime=229024, deviceId=0, source=0x1002 }
+12-23 16:54:06.100 I/Input   ( 3419): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=74.0, y[0]=150.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=229024, downTime=229024, deviceId=0, source=0x1002 }
+12-23 16:54:06.100 D/AndroidRuntime( 3419): Shutting down VM
+12-23 16:54:06.100 D/dalvikvm( 3419): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:54:06.120 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:54:06.120 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:54:06.120 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:54:06.150 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 7753728
+12-23 16:54:06.180 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:06.280 D/dalvikvm( 2592): GC_CONCURRENT freed 1118K, 40% free 8265K/13552K, paused 2ms+2ms, total 9ms
+12-23 16:54:06.340 D/skia    ( 2592): onFlyCompress
+12-23 16:54:06.360 D/dalvikvm( 2592): GC_FOR_ALLOC freed 519K, 34% free 9021K/13552K, paused 7ms, total 7ms
+12-23 16:54:06.400 D/dalvikvm( 2592): GC_FOR_ALLOC freed 3105K, 43% free 7814K/13552K, paused 8ms, total 8ms
+12-23 16:54:06.400 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:54:06.410 D/dalvikvm( 2592): GC_CONCURRENT freed 1K, 34% free 9013K/13552K, paused 2ms+0ms, total 7ms
+12-23 16:54:06.410 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:06.630 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:06.650 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:08.330 D/AndroidRuntime( 3434): 
+12-23 16:54:08.330 D/AndroidRuntime( 3434): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:08.330 W/linker  ( 3434): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:08.330 D/AndroidRuntime( 3434): CheckJNI is ON
+12-23 16:54:08.330 D/dalvikvm( 3434): Trying to load lib libjavacore.so 0x0
+12-23 16:54:08.330 D/dalvikvm( 3434): Added shared lib libjavacore.so 0x0
+12-23 16:54:08.330 D/dalvikvm( 3434): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:08.330 D/dalvikvm( 3434): Added shared lib libnativehelper.so 0x0
+12-23 16:54:08.330 D/dalvikvm( 3434): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:08.340 D/dalvikvm( 3434): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:08.370 E/memtrack( 3434): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:08.370 E/android.os.Debug( 3434): failed to load memtrack module: -2
+12-23 16:54:08.380 D/AndroidRuntime( 3434): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:08.400 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:54:10.160 I/AccessibilityNodeInfoDumper( 3434): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2420f; boundsInParent: Rect(0, 0 - 816, 61); boundsInScreen: Rect(82, 1596 - 898, 1657); packageName: com.kakario.homecctv; className: android.widget.LinearLayout; text: null; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; enabled: true; password: false; scrollable: false; [ACTION_SELECT, ACTION_CLEAR_SELECTION, ACTION_ACCESSIBILITY_FOCUS]
+12-23 16:54:10.160 W/AccessibilityNodeInfoDumper( 3434): Fetch time: 17ms
+12-23 16:54:10.160 D/AndroidRuntime( 3434): Shutting down VM
+12-23 16:54:10.160 D/dalvikvm( 3434): GC_CONCURRENT freed 288K, 32% free 636K/928K, paused 0ms+0ms, total 1ms
+12-23 16:54:10.390 D/AndroidRuntime( 3448): 
+12-23 16:54:10.390 D/AndroidRuntime( 3448): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:10.390 W/linker  ( 3448): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:10.390 D/AndroidRuntime( 3448): CheckJNI is ON
+12-23 16:54:10.390 D/dalvikvm( 3448): Trying to load lib libjavacore.so 0x0
+12-23 16:54:10.390 D/dalvikvm( 3448): Added shared lib libjavacore.so 0x0
+12-23 16:54:10.390 D/dalvikvm( 3448): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:10.390 D/dalvikvm( 3448): Added shared lib libnativehelper.so 0x0
+12-23 16:54:10.390 D/dalvikvm( 3448): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:10.400 D/dalvikvm( 3448): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:10.400 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:54:10.420 E/memtrack( 3448): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:10.420 E/android.os.Debug( 3448): failed to load memtrack module: -2
+12-23 16:54:10.430 D/AndroidRuntime( 3448): Calling main entry com.android.commands.input.Input
+12-23 16:54:10.430 I/Input   ( 3448): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=540.0, y[0]=1683.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=233353, downTime=233353, deviceId=0, source=0x1002 }
+12-23 16:54:10.430 I/Input   ( 3448): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=540.0, y[0]=1683.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=233353, downTime=233353, deviceId=0, source=0x1002 }
+12-23 16:54:10.430 D/AndroidRuntime( 3448): Shutting down VM
+12-23 16:54:10.430 D/dalvikvm( 3448): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 1ms
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:54:10.450 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:54:10.450 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:54:10.450 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:54:10.450 I/ActivityManager( 1562): START u0 {cmp=com.kakario.homecctv/.CameraActivity} from pid 2592
+12-23 16:54:10.460 I/dalvikvm( 2592): Could not find method com.kakario.homecctv.CameraActivity.requestPermissions, referenced from method com.kakario.homecctv.CameraActivity.ask
+12-23 16:54:10.460 W/dalvikvm( 2592): VFY: unable to resolve virtual method 11362: Lcom/kakario/homecctv/CameraActivity;.requestPermissions ([Ljava/lang/String;I)V
+12-23 16:54:10.460 D/dalvikvm( 2592): VFY: replacing opcode 0x6e at 0x002f
+12-23 16:54:10.470 I/dalvikvm( 2592): Could not find method com.kakario.homecctv.CameraActivity.checkSelfPermission, referenced from method com.kakario.homecctv.CameraActivity.hasPermissions
+12-23 16:54:10.470 W/dalvikvm( 2592): VFY: unable to resolve virtual method 11349: Lcom/kakario/homecctv/CameraActivity;.checkSelfPermission (Ljava/lang/String;)I
+12-23 16:54:10.470 D/dalvikvm( 2592): VFY: replacing opcode 0x6e at 0x0039
+12-23 16:54:10.470 I/dalvikvm( 2592): Could not find method android.os.PowerManager.isIgnoringBatteryOptimizations, referenced from method com.kakario.homecctv.CameraActivity.start
+12-23 16:54:10.470 W/dalvikvm( 2592): VFY: unable to resolve virtual method 1733: Landroid/os/PowerManager;.isIgnoringBatteryOptimizations (Ljava/lang/String;)Z
+12-23 16:54:10.470 D/dalvikvm( 2592): VFY: replacing opcode 0x6e at 0x006c
+12-23 16:54:10.520 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:10.600 I/ActivityManager( 1562): Displayed com.kakario.homecctv/.CameraActivity: +152ms
+12-23 16:54:10.610 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:11.400 D/dalvikvm( 2592): GC_CONCURRENT freed 2808K, 19% free 8137K/9944K, paused 0ms+1ms, total 4ms
+12-23 16:54:12.400 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 21.
+12-23 16:54:13.650 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:54:13.650 D/        ( 3463): HostConnection::get() New Host Connection established 0xb7aef130, tid 3463
+12-23 16:54:14.400 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 23.
+12-23 16:54:15.040 D/dalvikvm( 2592): GC_FOR_ALLOC freed 1608K, 24% free 7634K/9944K, paused 3ms, total 3ms
+12-23 16:54:15.040 I/dalvikvm-heap( 2592): Grow heap (frag case) to 8.075MB for 460812-byte allocation
+12-23 16:54:15.040 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 23% free 8084K/10396K, paused 1ms, total 1ms
+12-23 16:54:15.070 D/skia    ( 2592): onFlyCompress
+12-23 16:54:15.080 D/dalvikvm( 2592): GC_FOR_ALLOC freed 37K, 23% free 8084K/10396K, paused 2ms, total 2ms
+12-23 16:54:15.080 I/dalvikvm-heap( 2592): Grow heap (frag case) to 9.247MB for 1228812-byte allocation
+12-23 16:54:15.080 D/dalvikvm( 2592): GC_FOR_ALLOC freed <1K, 20% free 9284K/11600K, paused 2ms, total 2ms
+12-23 16:54:15.080 D/dalvikvm( 2592): GC_FOR_ALLOC freed 464K, 24% free 8821K/11600K, paused 2ms, total 2ms
+12-23 16:54:15.080 I/dalvikvm-heap( 2592): Grow heap (frag case) to 9.966MB for 1228812-byte allocation
+12-23 16:54:15.080 D/dalvikvm( 2592): GC_FOR_ALLOC freed 0K, 22% free 10021K/12804K, paused 1ms, total 1ms
+12-23 16:54:15.820 D/AndroidRuntime( 3468): 
+12-23 16:54:15.820 D/AndroidRuntime( 3468): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:15.820 W/linker  ( 3468): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:15.820 D/AndroidRuntime( 3468): CheckJNI is ON
+12-23 16:54:15.820 D/dalvikvm( 3468): Trying to load lib libjavacore.so 0x0
+12-23 16:54:15.820 D/dalvikvm( 3468): Added shared lib libjavacore.so 0x0
+12-23 16:54:15.820 D/dalvikvm( 3468): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:15.820 D/dalvikvm( 3468): Added shared lib libnativehelper.so 0x0
+12-23 16:54:15.820 D/dalvikvm( 3468): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:15.830 D/dalvikvm( 3468): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:15.850 E/memtrack( 3468): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:15.850 E/android.os.Debug( 3468): failed to load memtrack module: -2
+12-23 16:54:15.860 D/AndroidRuntime( 3468): Calling main entry com.android.commands.uiautomator.Launcher
+12-23 16:54:16.400 I/org.webrtc.Logging( 2592): CameraStatistics: Camera fps: 22.
+12-23 16:54:16.880 D/EGL_emulation( 2592): eglMakeCurrent: 0xb910f5a0: ver 3 0
+12-23 16:54:16.880 W/AccessibilityNodeInfoDumper( 3468): Fetch time: 8ms
+12-23 16:54:16.900 D/AndroidRuntime( 3468): Shutting down VM
+12-23 16:54:16.900 D/dalvikvm( 3468): GC_CONCURRENT freed 200K, 25% free 626K/828K, paused 0ms+0ms, total 0ms
+12-23 16:54:17.130 D/AndroidRuntime( 3482): 
+12-23 16:54:17.130 D/AndroidRuntime( 3482): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-23 16:54:17.130 W/linker  ( 3482): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+12-23 16:54:17.130 D/AndroidRuntime( 3482): CheckJNI is ON
+12-23 16:54:17.130 D/dalvikvm( 3482): Trying to load lib libjavacore.so 0x0
+12-23 16:54:17.130 D/dalvikvm( 3482): Added shared lib libjavacore.so 0x0
+12-23 16:54:17.130 D/dalvikvm( 3482): Trying to load lib libnativehelper.so 0x0
+12-23 16:54:17.130 D/dalvikvm( 3482): Added shared lib libnativehelper.so 0x0
+12-23 16:54:17.130 D/dalvikvm( 3482): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-23 16:54:17.140 D/dalvikvm( 3482): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-23 16:54:17.160 E/memtrack( 3482): Couldn't load memtrack module (No such file or directory)
+12-23 16:54:17.160 E/android.os.Debug( 3482): failed to load memtrack module: -2
+12-23 16:54:17.170 D/AndroidRuntime( 3482): Calling main entry com.android.commands.input.Input
+12-23 16:54:17.170 I/Input   ( 3482): injectMotionEvent: MotionEvent { action=ACTION_DOWN, id[0]=0, x[0]=540.0, y[0]=1175.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=240094, downTime=240094, deviceId=0, source=0x1002 }
+12-23 16:54:17.170 I/Input   ( 3482): injectMotionEvent: MotionEvent { action=ACTION_UP, id[0]=0, x[0]=540.0, y[0]=1175.0, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=240094, downTime=240094, deviceId=0, source=0x1002 }
+12-23 16:54:17.170 D/AndroidRuntime( 3482): Shutting down VM
+12-23 16:54:17.170 D/dalvikvm( 3482): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/Effect_Tick.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressStandard.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressSpacebar.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressDelete.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressReturn.ogg
+12-23 16:54:17.190 E/SoundPool( 1562): error loading /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:54:17.190 W/AudioService( 1562): Soundpool could not load file: /system/media/audio/ui/KeypressInvalid.ogg
+12-23 16:54:17.190 W/AudioService( 1562): onLoadSoundEffects(), Error -1 while loading samples
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture: Nulling session
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture done
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: dispose
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture: No session open
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): CameraCapturer: Stop capture done
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): SurfaceTextureHelper: dispose()
+12-23 16:54:17.190 W/org.webrtc.Logging( 2592): CameraCapturer: onFrameCaptured from another session.
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): Camera1Session: Stop camera1 session on camera 1
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): Camera1Session: Stop internal
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): SurfaceTextureHelper: stopListening()
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150): disableMessage: msg_type = 0x10
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_FRAME
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:54:17.190 V/EmulatedCamera_Device( 1150): stopDeliveringFrames
+12-23 16:54:17.190 V/EmulatedCamera_Device( 1150): stopWorkerThread
+12-23 16:54:17.190 V/EmulatedCamera_Device( 1150): Stopping emulated camera device's worker thread...
+12-23 16:54:17.190 V/EmulatedCamera_Device( 1150): Select: THREAD_STOP message is received
+12-23 16:54:17.190 V/EmulatedCamera_FakeDevice( 1150): inWorkerThread: Worker thread has been terminated.
+12-23 16:54:17.190 V/EmulatedCamera_Device( 1150): Emulated camera device's worker thread has been stopped.
+12-23 16:54:17.190 V/EmulatedCamera_FakeDevice( 1150): stopDevice
+12-23 16:54:17.190 V/EmulatedCamera_Preview( 1150): stopPreview
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150): disableMessage: msg_type = 0x10
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_FRAME
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150): disableMessage: msg_type = 0xffff
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ERROR
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_SHUTTER
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_FOCUS
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_ZOOM
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_FRAME
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_VIDEO_FRAME
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_POSTVIEW_FRAME
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_RAW_IMAGE
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_COMPRESSED_IMAGE
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_RAW_IMAGE_NOTIFY
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150):     CAMERA_MSG_PREVIEW_METADATA
+12-23 16:54:17.190 V/EmulatedCamera_CallbackNotifier( 1150): **** Currently enabled messages:
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): cancelPicture
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): releaseCamera
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:54:17.190 V/EmulatedCamera_FakeDevice( 1150): disconnectDevice
+12-23 16:54:17.190 V/EmulatedCamera_Preview( 1150): setPreviewWindow: current: 0xb8d67470 -> new: 0x0
+12-23 16:54:17.190 I/CameraClient( 1150): Destroying camera 1
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): closeCamera
+12-23 16:54:17.190 V/EmulatedCamera_Camera( 1150): doStopPreview
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): Camera1Session: Stop done
+12-23 16:54:17.190 I/org.webrtc.Logging( 2592): GlShader: Deleting shader.
+12-23 16:54:21.390 D/gralloc_ranchu( 1147): gralloc_alloc: Creating ashmem region of size 8294400
+12-23 16:54:21.390 D/        ( 3500): HostConnection::get() New Host Connection established 0xb9217130, tid 3500

@@ -1,0 +1,113 @@
+storage b' vfat rw,dirsync,nosuid,nodev,noexec,relatime,uid=1023,gid=1023,fmask=0007,dmask=0007,allow_utime=0020,codepage=437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro 0 0\r\n/dev/fuse /storage/sdcard fuse rw,nosuid,nodev,relatime,user_id=1023,group_id=1023,default_permissions,allow_other 0 0\r\n'
+install b'Performing Push Install\nWARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\n\tpkg: /data/local/tmp/app-debug.apk\r\nSuccess\r\n'
+cameras 2
+b'WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\nStarting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity }\r\n'
+tap 보기
+AUDIO RUN D/dalvikvm( 2245): Trying to load lib /data/app-lib/com.kakario.homecctv-1/libconscrypt_jni.so 0x910009b8
+D/dalvikvm( 2245): Added shared lib /data/app-lib/com.kakario.homecctv-1/libconscrypt_jni.so 0x910009b8
+D/dalvikvm( 2315): Trying to load lib /data/app-lib/com.kakario.homecctv-1/libconscrypt_jni.so 0x91001778
+D/dalvikvm( 2315): Added shared lib /data/app-lib/com.kakario.homecctv-1/libconscrypt_jni.so 0x91001778
+F/libc    ( 2315): Fatal signal 11 (SIGSEGV) at 0x00000000 (code=128), thread 2438 (AudioTrackJavaT)
+I/DEBUG   ( 1145): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+I/DEBUG   ( 1145): Build fingerprint: 'generic_x86/sdk_x86/generic_x86:4.4.2/KK/4174703:eng/test-keys'
+I/DEBUG   ( 1145): Revision: '0'
+I/DEBUG   ( 1145): pid: 2315, tid: 2438, name: AudioTrackJavaT  >>> com.kakario.homecctv <<<
+I/DEBUG   ( 1145): signal 11 (SIGSEGV), code 128 (SI_KERNEL), fault addr 00000000
+I/DEBUG   ( 1145):     eax 00000000  ebx 7adf2720  ecx 76d6c7c7  edx 09864001
+I/DEBUG   ( 1145):     esi b9170bf0  edi b9170bf0
+I/DEBUG   ( 1145):     xcs 00000073  xds 0000007b  xes 0000007b  xfs 00000000  xss 0000007b
+I/DEBUG   ( 1145):     eip 7acc7c78  ebp 76d68aa4  esp 76d689ac  flags 00210246
+I/DEBUG   ( 1145): 
+I/DEBUG   ( 1145): backtrace:
+I/DEBUG   ( 1145):     #00  pc 00627c78  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #01  pc 00627b8a  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #02  pc 0061ab4f  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #03  pc 0061c4e3  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #04  pc 006167fd  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #05  pc 00611cdd  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #06  pc 0065fc6a  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #07  pc 0065fb0c  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #08  pc 00615430  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #09  pc 00265b6e  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #10  pc 002c3c78  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):     #11  pc 002c3c45  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so (Java_org_webrtc_audio_WebRtcAudioTrack_nativeGetPlayoutData+29)
+I/DEBUG   ( 1145):     #12  pc 0002a0eb  /system/lib/libdvm.so (dvmPlatformInvoke+79)
+I/DEBUG   ( 1145):     #13  pc 0023e33f  [heap]
+I/DEBUG   ( 1145):     #14  pc 0008688d  /system/lib/libdvm.so (dvmCallJNIMethod(unsigned int const*, JValue*, Method const*, Thread*)+285)
+I/DEBUG   ( 1145):     #15  pc 0004c0d2  /system/lib/libdvm.so (dvmCheckCallJNIMethod(unsigned int const*, JValue*, Method const*, Thread*)+66)
+I/DEBUG   ( 1145):     #16  pc 0000011e  /dev/ashmem/dalvik-jit-code-cache (deleted)
+I/DEBUG   ( 1145):     #17  pc 0003b582  /system/lib/libdvm.so (dvmMterpStd(Thread*)+66)
+I/DEBUG   ( 1145):     #18  pc 00036c49  /system/lib/libdvm.so (dvmInterpret(Thread*, Method const*, JValue*)+217)
+I/DEBUG   ( 1145):     #19  pc 000bcba7  /system/lib/libdvm.so (dvmCallMethodV(Thread*, Method const*, Object*, bool, JValue*, char*)+759)
+I/DEBUG   ( 1145):     #20  pc 000bcfb7  /system/lib/libdvm.so (dvmCallMethod(Thread*, Method const*, Object*, JValue*, ...)+55)
+I/DEBUG   ( 1145):     #21  pc 00098f40  /system/lib/libdvm.so (interpThreadStart(void*)+992)
+I/DEBUG   ( 1145):     #22  pc 0000bc0c  /system/lib/libc.so (__thread_entry+236)
+I/DEBUG   ( 1145):     #23  pc 0003e075  /system/lib/libc.so (__pthread_clone+69)
+I/DEBUG   ( 1145):     #24  pc 00098b5f  /system/lib/libdvm.so (internalThreadStart(void*)+655)
+I/DEBUG   ( 1145): 
+I/DEBUG   ( 1145): stack:
+I/DEBUG   ( 1145):          76d6896c  7a8a4efa  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):          76d68970  b92d4b50  [heap]
+I/DEBUG   ( 1145):          76d68974  7adf2720  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):          76d68978  76d68998  [stack:2438]
+I/DEBUG   ( 1145):          76d6897c  7a8a4bbf  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):          76d68980  76d68988  [stack:2438]
+I/DEBUG   ( 1145):          76d68984  76d68988  [stack:2438]
+I/DEBUG   ( 1145):          76d68988  00000000  
+I/DEBUG   ( 1145):          76d6898c  7acc479e  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):          76d68990  b92d4b1c  [heap]
+I/DEBUG   ( 1145):          76d68994  b9271bc0  [heap]
+I/DEBUG   ( 1145):          76d68998  b9271a60  [heap]
+I/DEBUG   ( 1145):          76d6899c  7accaed2  /data/app-lib/com.kakario.homecctv-1/libjingle_peerconnection_so.so
+I/DEBUG   ( 1145):          76d689a0  b9271bc0  [heap]
+I/DEBUG   ( 1145):          76d689a4  000000a0  
+I/DEBUG   ( 1145):          76d689a8  00000000  
+I/DEBUG   ( 1145):     #00  76d689ac  76d68a80  [stack:2438]
+tap OK
+b'WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\nStarting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity (has extras) }\r\n'
+tap 보기
+tap 조작
+tap 플래시
+tap 전환
+tap 화질
+tap 야간
+tap 회전
+tap 회전
+tap 회전
+tap 회전
+tap 사진
+tap 녹화
+tap 녹화
+tap 말하기
+tap 소리
+tap 뒤로
+tap 메뉴
+b'WARNING: linker: libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.\r\nStarting: Intent { flg=0x10008000 cmp=com.kakario.homecctv/.DemoActivity (has extras) }\r\n'
+tap 움직임 기록
+tap 뒤로
+tap 설정
+tap 움직임 알림
+tap 뒤로
+tap 이 폰을 카메라로 쓰기
+tap 카메라 끄기
+
+/sdcard/Pictures/HomeCCTV:
+-rwxrwx--- root     sdcard_r    27848 2026-12-23 16:52 CCTV_20261223_165223.jpg
+/sdcard/Movies/HomeCCTV: No such file or directory
+
+CRASH FREE
+--------- beginning of /dev/log/system
+--------- beginning of /dev/log/main
+12-23 16:52:28.060 W/cctv    ( 2592): 그리기 실패
+12-23 16:52:28.060 W/cctv    ( 2592): java.lang.IllegalStateException
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.media.MediaCodec.createInputSurface(Native Method)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.open(Recorder.kt:68)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.draw(Recorder.kt:50)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.onFrame$lambda$1(Recorder.kt:43)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder.$r8$lambda$C8YY3GYa9sFUKvQw4D1yF2M1-SI(Recorder.kt)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at com.kakario.homecctv.Recorder$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.Handler.handleCallback(Handler.java:733)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.Handler.dispatchMessage(Handler.java:95)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.Looper.loop(Looper.java:136)
+12-23 16:52:28.060 W/cctv    ( 2592): 	at android.os.HandlerThread.run(HandlerThread.java:61)
+12-23 16:52:47.370 W/cctv    ( 2592): 녹화 끝: 받음 383, 그림 0, 저장 0, 크기 480x640
