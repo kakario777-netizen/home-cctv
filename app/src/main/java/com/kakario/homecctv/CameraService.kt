@@ -69,6 +69,7 @@ class CameraService : Service() {
     private var zoom = 0
     private var siren: ToneGenerator? = null
     private var sirenRun = 0
+    private var noCamera = false
 
     private var capturer: CameraVideoCapturer? = null
     private var texHelper: SurfaceTextureHelper? = null
@@ -172,9 +173,8 @@ class CameraService : Service() {
         off = s.optBoolean("off", false)
         motionLevel = s.optInt("motion", 0)
         if (off) for (sid in sessions.keys.toList()) closeSession(sid, true)
-        setMotion()
         push()
-        updateStatus()
+        try { setMotion() } finally { updateStatus() }
     }
 
     private fun checkPing() {
@@ -372,6 +372,7 @@ class CameraService : Service() {
             if (Build.VERSION.SDK_INT >= 21 && Camera2Enumerator.isSupported(this)) Camera2Enumerator(this)
             else Camera1Enumerator(true)
         val names = e.deviceNames
+        noCamera = names.isEmpty()
         val want = names.firstOrNull { if (Prefs.frontCamera) e.isFrontFacing(it) else e.isBackFacing(it) }
             ?: names.firstOrNull() ?: throw Exception("no camera")
         return e.createCapturer(want, object : CameraVideoCapturer.CameraEventsHandler {
@@ -450,6 +451,7 @@ class CameraService : Service() {
     private fun updateStatus() {
         val s = when {
             off -> "원격으로 꺼 둠"
+            noCamera -> "카메라를 찾을 수 없음"
             sessions.isNotEmpty() -> "${sessions.size}명이 보는 중"
             motionLevel > 0 -> "움직임 감시 중"
             else -> "대기 중"

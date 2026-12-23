@@ -36,7 +36,7 @@ jobs:
       matrix:
         include:
           - { api: 19, arch: x86, target: default }
-          - { api: 34, arch: x86_64, target: google_apis }
+          - { api: 28, arch: x86_64, target: google_apis }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4

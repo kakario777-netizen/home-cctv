@@ -31,9 +31,15 @@ sh(['shell','am','start','-n',f'{P}/.MainActivity']); time.sleep(8); shot('login
 sh(['shell','am','force-stop',P])
 NA=[]
 if api<21:
+    sh(['root']); time.sleep(3)
+    for _ in range(6):
+        c=sh(['shell','dumpsys','media.camera']).decode('utf8','ignore'); k=re.search(r'Number of camera devices: (\d+)',c)
+        say('cameras',k and k[1])
+        if k and int(k[1])>0: break
+        sh(['shell','stop','media']); time.sleep(2); sh(['shell','start','media']); time.sleep(12)
     start(); time.sleep(20); tap('보기'); time.sleep(12); shot('audio_try')
     d=[l for l in sh(['logcat','-d']).decode('utf8','ignore').splitlines() if 'DEBUG' in l or 'libc' in l or ' rtc' in l or 'E/rtc' in l]
-    say('AUDIO RUN','\n'.join(d[:45])); NA=['--ez','noaudio','true']
+    say('AUDIO RUN','\n'.join(d[:60])); NA=['--ez','noaudio','true']
     sh(['shell','am','force-stop',P]); sh(['logcat','-c']); sh(['shell','pm','clear',P])
 start(*NA); time.sleep(20); shot('list')
 tap('보기'); time.sleep(12); shot('view')
